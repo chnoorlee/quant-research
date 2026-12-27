@@ -1,0 +1,71 @@
+{
+  "provider": "yfinance",
+  "yfinance_version": "1.5.2",
+  "downloaded_at_utc": "2026-08-08T09:44:10.766620+00:00",
+  "requested_start": "1998-12-01",
+  "requested_end_exclusive": "2026-08-09",
+  "actual_start": "2002-07-30",
+  "actual_end": "2026-08-07",
+  "requested_symbols": [
+    "XLB",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLY",
+    "SPY",
+    "SHY"
+  ],
+  "included_symbols": [
+    "XLB",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLY",
+    "SPY",
+    "SHY"
+  ],
+  "dropped_symbols": [],
+  "benchmark": "SPY",
+  "bars": 6045,
+  "config_fingerprint": "2cc085bc1bc1e781aa1bf75e07d37d86b6e9394e213788c0ea7c0ebc87c2db0b",
+  "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+  "known_limitations": [
+    "current frozen universe creates survivorship and selection bias",
+    "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+    "delisting returns, borrow availability, and historical borrow fees are absent"
+  ],
+  "cache_files": {
+    "open.parquet": {
+      "sha256": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+      "bytes": 699031
+    },
+    "high.parquet": {
+      "sha256": "0f7097bbf3bd9e3e8b5ed41b5f8fd3a3afe2e81161f664c3b65a09aa140cc536",
+      "bytes": 696982
+    },
+    "low.parquet": {
+      "sha256": "45d36ae0a8dd0301c5b9c68f4887dbb072b6f13e523c6bdf19367477dbb48cf8",
+      "bytes": 697374
+    },
+    "close.parquet": {
+      "sha256": "bbc3e5916f86cb8f96ac8d008133ca81e3a3687b58e77e78e5991659519bb960",
+      "bytes": 526076
+    },
+    "volume.parquet": {
+      "sha256": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b",
+      "bytes": 523352
+    },
+    "benchmark.parquet": {
+      "sha256": "7f55b18768c4d7f87c1e0a4168cb05387d2ed88e07d8879ea3f5f27107fd056e",
+      "bytes": 100109
+    }
+  }
+}

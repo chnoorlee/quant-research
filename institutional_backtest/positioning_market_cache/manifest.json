@@ -1,0 +1,55 @@
+{
+  "provider": "yfinance",
+  "yfinance_version": "1.5.2",
+  "downloaded_at_utc": "2026-08-08T10:52:14.575518+00:00",
+  "requested_start": "2010-01-01",
+  "requested_end_exclusive": "2026-08-09",
+  "actual_start": "2010-01-04",
+  "actual_end": "2026-08-07",
+  "requested_symbols": [
+    "SPY",
+    "IEF",
+    "SHY"
+  ],
+  "included_symbols": [
+    "SPY",
+    "IEF",
+    "SHY"
+  ],
+  "dropped_symbols": [],
+  "benchmark": "SPY",
+  "bars": 4174,
+  "config_fingerprint": "b744eab422895b47f42b32e5ba970fd8bff2a0f2e9c4558bb885672e7db140f0",
+  "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+  "known_limitations": [
+    "current frozen universe creates survivorship and selection bias",
+    "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+    "delisting returns, borrow availability, and historical borrow fees are absent"
+  ],
+  "cache_files": {
+    "open.parquet": {
+      "sha256": "f5c11ad5d0831aa7e968520d7ddc80b978e011fa9b0925f2e9a81d8a1f2900a1",
+      "bytes": 158759
+    },
+    "high.parquet": {
+      "sha256": "b571c20cbb99d712bb0da6693c1b92153daaed48f18f1a06f776a9fa0c75465c",
+      "bytes": 157455
+    },
+    "low.parquet": {
+      "sha256": "801c60918487d60a9529edfefb7b0d8d3ad22d890d3796f8135c8657dcbca825",
+      "bytes": 157640
+    },
+    "close.parquet": {
+      "sha256": "eae3e04261fa3fc201220ec2d6369b5f79ca9c2604e37a82eaf13c225a751641",
+      "bytes": 137481
+    },
+    "volume.parquet": {
+      "sha256": "c4dbb441fcc1eb37b5d5367826119986896017b08f656010e951275292f76882",
+      "bytes": 126131
+    },
+    "benchmark.parquet": {
+      "sha256": "3be3c36820933bac95fd2aa7cdc88a4aec49d6735eb98dc56a5c55da2daca53f",
+      "bytes": 69403
+    }
+  }
+}

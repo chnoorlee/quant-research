@@ -1,0 +1,95 @@
+protocol:
+  name: orthogonal_ohlcv_discovery_v2
+  status: preregistered_before_candidate_run
+  frozen_at: "2026-08-08T17:05:00+08:00"
+  development_start: "2015-01-05"
+  development_end: "2022-12-30"
+  validation_start: "2023-01-03"
+  validation_end: "2024-12-31"
+  confirmation_start: "2025-01-02"
+  costs_bps_one_way: [0.0, 10.0, 25.0]
+  prior_nonbaseline_trials: 5
+  selection_metric: development_sharpe_25bps
+  note: "只允许开发段筛选；验证段与确认段只可否决。候选均为单一固定公式，不搜索窗口或阈值。"
+  amendments:
+    - at: "2026-08-08T17:48:00+08:00"
+      scope: stricter_execution_invariant_after_run
+      detail: "补入零拒单硬门槛。开发期预选候选原始拒单为 0，因此不改变本批裁决。"
+    - at: "2026-08-08T17:55:00+08:00"
+      scope: stricter_global_multiplicity_gate_after_review
+      detail: "把已计算的全局 Bonferroni p<=0.10 纳入开发硬门槛。所有候选此前已因其他开发门槛失败，因此不改变裁决。"
+
+shared_strategy:
+  factor_weighting: equal
+  portfolio_rebalance_bars: 21
+  tail_fraction: 0.20
+  rank_exit_fraction: 0.20
+  gross_exposure: 1.00
+
+development_gates:
+  min_sharpe_25bps: 0.30
+  max_drawdown_pct_10bps: 25.0
+  max_annual_turnover: 20.0
+  max_abs_incumbent_return_correlation: 0.70
+  max_bh_fdr_q_value: 0.10
+  max_global_bonferroni_p: 0.10
+
+validation_gates:
+  min_sharpe_10bps: 0.30
+  min_sharpe_25bps: 0.00
+  max_drawdown_pct_10bps: 25.0
+
+confirmation_gates:
+  min_sharpe_10bps: 0.30
+  min_sharpe_25bps: 0.00
+  max_drawdown_pct_10bps: 25.0
+
+batch_gates:
+  max_pbo: 0.50
+  min_engine_return_correlation: 0.98
+  max_engine_equity_gap_pct: 3.0
+  max_rejected_orders: 0
+
+incumbent:
+  name: monthly_positive_icir
+  strategy:
+    factors: [rev_5, mom_12_1, lowvol_20, illiq_20]
+    factor_weighting: positive_icir
+    portfolio_rebalance_bars: 21
+    rank_exit_fraction: 0.20
+
+candidates:
+  residual_momentum:
+    description: "先用滚动市场模型剔除市场收益，再计算 12-1 残差动量。"
+    hypothesis: "公司特异信息扩散慢于市场共同波动，残差趋势应比总收益动量更独立。"
+    factor: resmom_12_1
+
+  idiosyncratic_lowvol:
+    description: "做多低 60 日特质波动、做空高特质波动。"
+    hypothesis: "高特质波动证券可能受彩票偏好与约束投资者高估。"
+    factor: idio_lowvol_60
+
+  high_52week:
+    description: "按收盘价距离过去 252 日高点的接近程度排序。"
+    hypothesis: "高点锚定导致信息反应不足，接近历史高点的证券趋势延续。"
+    factor: high_252
+
+  trend_efficiency:
+    description: "用跳过最近 21 日的 105 日净收益除以路径绝对收益。"
+    hypothesis: "路径平滑的趋势比由少数跳跃驱动的同幅度动量更可持续。"
+    factor: trend_eff_126_21
+
+  overnight_reversal:
+    description: "过去 5 日隔夜缺口累计收益取反。"
+    hypothesis: "隔夜价格压力与开盘流动性不平衡在随后交易中部分回归。"
+    factor: overnight_rev_5
+
+  intraday_reversal:
+    description: "过去 5 日日内开收到收盘收益取反。"
+    hypothesis: "短期日内需求冲击在下一交易阶段回归。"
+    factor: intraday_rev_5
+
+  volume_shock_reversal:
+    description: "5 日收益反转乘以相对过去 20 日均量的当日成交量冲击。"
+    hypothesis: "伴随异常成交量的短期价格压力比普通反转具有更强的流动性补偿。"
+    factor: volume_rev_5

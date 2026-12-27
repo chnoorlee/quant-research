@@ -1,0 +1,91 @@
+project:
+  name: yfinance_cross_sectional_alpha
+  seed: 20260808
+data:
+  provider: yfinance
+  start: '2013-01-01'
+  end_exclusive: '2026-08-09'
+  benchmark: SPY
+  min_history_bars: 756
+  min_assets: 20
+  cache_dir: data_cache
+  universe:
+  - AAPL
+  - MSFT
+  - AMZN
+  - GOOGL
+  - META
+  - NVDA
+  - TSLA
+  - BRK-B
+  - JPM
+  - V
+  - MA
+  - UNH
+  - XOM
+  - JNJ
+  - PG
+  - HD
+  - COST
+  - ABBV
+  - BAC
+  - KO
+  - PEP
+  - MRK
+  - AVGO
+  - WMT
+  - CRM
+  - CSCO
+  - ORCL
+  - ADBE
+  - NFLX
+  - AMD
+strategy:
+  factors:
+  - rev_5
+  - mom_12_1
+  - lowvol_20
+  - illiq_20
+  unavailable_factors:
+    quality: yfinance 不提供可审计的历史 PIT 基本面，禁止用当前基本面回填历史
+  winsor_quantile: 0.01
+  beta_window: 60
+  size_window: 20
+  min_ic_history: 252
+  factor_rebalance_bars: 21
+  factor_weighting: maxir
+  portfolio_rebalance_bars: 5
+  maxir_shrinkage: 0.3
+  tail_fraction: 0.2
+  rank_exit_fraction: 0.2
+  gross_exposure: 1.0
+execution:
+  initial_cash: 1000000.0
+  commission_bps: 5.0
+  slippage_bps: 5.0
+  short_borrow_annual: 0.0
+  signal_time: close
+  fill_time: next_open
+validation:
+  train_fraction: 0.6
+  validation_fraction: 0.2
+  test_fraction: 0.2
+  cost_stress_total_bps:
+  - 0.0
+  - 5.0
+  - 10.0
+  - 25.0
+  - 50.0
+  block_bootstrap_simulations: 2000
+  block_length: 20
+  min_full_year_bars: 200
+  capacity_adv_fraction: 0.05
+  parity_min_daily_return_correlation: 0.98
+  parity_max_final_equity_gap_pct: 3.0
+gates:
+  min_test_sharpe: 0.5
+  max_test_drawdown_pct: 25.0
+  min_profitable_year_fraction: 0.55
+  min_cost_25bps_sharpe: 0.0
+  require_survivorship_free_data_for_production: true
+  require_point_in_time_fundamentals_for_production: true

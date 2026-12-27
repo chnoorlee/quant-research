@@ -1,0 +1,26 @@
+{
+  "candidate_scorecard.csv": {
+    "sha256": "bb08906c4c9800ba289ebbadd7bdaac7257a397712b369f80689a543e8939929",
+    "bytes": 3247
+  },
+  "development_candidate_returns_25bps.csv": {
+    "sha256": "270d18db0a4a288f30c1bdf9dd95d5f063a2bf0d05532418873e0a6bba36b65a",
+    "bytes": 251440
+  },
+  "selected_vs_benchmarks_equity.csv": {
+    "sha256": "d62f207f173d6d48a46dfe3c8da42cab2f99275b3486e3fe6448b89242ad5b30",
+    "bytes": 270147
+  },
+  "volatility_dashboard.png": {
+    "sha256": "47012b6ed46b0a96832c5da59ad08c251f7e98eab34f7bd42c7ecab0114458ec",
+    "bytes": 246483
+  },
+  "volatility_report.json": {
+    "sha256": "ff3d3a88227cbf9c57db8f9eaf1fd4d48d2ddfc23bd22d0868d085048160b40f",
+    "bytes": 18761
+  },
+  "volatility_report.md": {
+    "sha256": "43ccee8d318d0ebeba24ab154960d684468cd9efbee8bd90fdb2467634db8c6f",
+    "bytes": 2536
+  }
+}

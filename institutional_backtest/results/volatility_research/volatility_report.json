@@ -1,0 +1,452 @@
+{
+  "verdict": "BATCH_REJECT",
+  "live_ready": false,
+  "historical_survivor": false,
+  "selected_by_development_only": "vix_curve_hysteresis",
+  "protocol": {
+    "name": "vix_term_structure_timing_discovery_v1",
+    "status": "preregistered_before_signal_download_and_run",
+    "frozen_at": "2026-08-08T18:04:00+08:00",
+    "development_start": "2008-01-02",
+    "development_end": "2018-12-31",
+    "validation_start": "2019-01-02",
+    "validation_end": "2022-12-30",
+    "confirmation_start": "2023-01-03",
+    "costs_bps_one_way": [
+      5.0,
+      10.0,
+      25.0
+    ],
+    "prior_global_trials": 22,
+    "selection_metric": "development_sharpe_25bps",
+    "target_gross_exposure": 0.98,
+    "risk_asset": "SPY",
+    "defensive_asset": "SHY",
+    "signal_assets_are_never_traded": [
+      "VIX",
+      "VIX3M"
+    ],
+    "signal_close_to_execution_lag_sessions": 1,
+    "binary_target_emission": "on_regime_change_and_first_valid_day",
+    "continuous_target_emission": "daily",
+    "note": "VIX/VIX3M 当日官方收盘值只能生成下一交易日开盘目标。候选、阈值、日期在下载两份 Cboe 历史 CSV 前冻结。此前日历区间已用于其他机制，故全局 Bonferroni 与前瞻验证仍为必要门槛。",
+    "amendments": [
+      {
+        "at": "2026-08-08T18:07:21+08:00",
+        "scope": "pre_download_execution_clarification",
+        "detail": "官方信号尚未下载；明确二元状态仅在首次有效日或状态变化时发出目标，连续波动目标每日发出，避免把维持仓位误写成每日再平衡。候选公式、阈值和日期未改变。"
+      }
+    ],
+    "literature_basis": [
+      {
+        "url": "https://www.cboe.com/us/indices/dashboard/vix3m/",
+        "use": "VIX3M 的官方定义与历史数据来源。"
+      },
+      {
+        "doi": "10.21314/jor.2022.031",
+        "use": "VIX 期限结构只用于提出事前风险状态假设。"
+      },
+      {
+        "doi": "10.1111/jofi.12513",
+        "use": "隐含波动缩放只用于提出固定目标波动候选。"
+      }
+    ],
+    "effective_development_start": "2010-09-20",
+    "actual_end": "2026-08-07",
+    "candidate_count": 5,
+    "global_trial_count": 27
+  },
+  "gates": {
+    "development": {
+      "min_sharpe_25bps": 0.65,
+      "min_annual_capm_alpha": 0.0,
+      "max_capm_alpha_bh_q_value": 0.1,
+      "max_global_bonferroni_p": 0.1,
+      "max_drawdown_pct_10bps": 25.0,
+      "max_annual_turnover": 20.0
+    },
+    "holdout": {
+      "min_sharpe_10bps": 0.5,
+      "min_cagr_10bps": 0.03,
+      "min_annual_capm_alpha": 0.0,
+      "max_drawdown_pct_10bps": 25.0
+    },
+    "batch": {
+      "max_pbo": 0.5,
+      "max_probability_selected_oos_loss": 0.5,
+      "min_engine_return_correlation": 0.98,
+      "max_engine_equity_gap_pct": 3.0,
+      "max_rejected_orders": 0
+    }
+  },
+  "candidate_scorecard": [
+    {
+      "candidate": "vix_curve_contango",
+      "description": "VIX/VIX3M 小于 1 时持有 SPY，否则持有 SHY。",
+      "development_sharpe_10bps": 0.6854886498483499,
+      "development_sharpe_25bps": 0.34376838662399717,
+      "development_cagr_10bps": 0.07558336433504365,
+      "development_max_drawdown_10bps": -0.18401107485953117,
+      "development_annual_turnover": 26.295021582733813,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.0431485736144534,
+      "development_capm_beta_25bps": 0.656429134628658,
+      "development_capm_alpha_t": -1.6228382110357977,
+      "development_capm_alpha_p": 0.10477531628333056,
+      "validation_sharpe_10bps": 0.6450613527162062,
+      "validation_cagr_10bps": 0.0955535196271804,
+      "validation_max_drawdown_10bps": -0.31836981351992744,
+      "validation_capm_annual_alpha_10bps": 0.028610483391785232,
+      "confirmation_sharpe_10bps": 1.3000849768245855,
+      "confirmation_cagr_10bps": 0.16789004963147747,
+      "confirmation_max_drawdown_10bps": -0.12360655209674154,
+      "confirmation_capm_annual_alpha_10bps": 0.011977070744023682,
+      "development_capm_alpha_bh_q": 0.2619382907083264,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "vix_curve_hysteresis",
+      "description": "VIX/VIX3M 不高于 0.97 进入风险状态，不低于 1.03 退出，中间保持上一状态。",
+      "development_sharpe_10bps": 0.6544544664202925,
+      "development_sharpe_25bps": 0.5378903517799305,
+      "development_cagr_10bps": 0.0746916047078452,
+      "development_max_drawdown_10bps": -0.20554192180294906,
+      "development_annual_turnover": 9.238791366906474,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.024474960988977855,
+      "development_capm_beta_25bps": 0.7101694048225626,
+      "development_capm_alpha_t": -1.0140077879653915,
+      "development_capm_alpha_p": 0.3106968020172381,
+      "validation_sharpe_10bps": 0.7560839945121967,
+      "validation_cagr_10bps": 0.1184750940892112,
+      "validation_max_drawdown_10bps": -0.24151436752329958,
+      "validation_capm_annual_alpha_10bps": 0.0444249556548506,
+      "confirmation_sharpe_10bps": 1.440274796551336,
+      "confirmation_cagr_10bps": 0.19079881400743925,
+      "confirmation_max_drawdown_10bps": -0.1347247091673366,
+      "confirmation_capm_annual_alpha_10bps": 0.02437175665794778,
+      "development_capm_alpha_bh_q": 0.3106968020172381,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": true,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "vix_curve_and_equity_trend",
+      "description": "VIX/VIX3M 小于 1 且 SPY 高于 200 日均线时持有 SPY，否则持有 SHY。",
+      "development_sharpe_10bps": 0.6800717051268516,
+      "development_sharpe_25bps": 0.33358377004579853,
+      "development_cagr_10bps": 0.06521190193620341,
+      "development_max_drawdown_10bps": -0.15673672668896876,
+      "development_annual_turnover": 22.97853237410072,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.02883503981502316,
+      "development_capm_beta_25bps": 0.49327396288162356,
+      "development_capm_alpha_t": -1.0519695882042355,
+      "development_capm_alpha_p": 0.29293552153960184,
+      "validation_sharpe_10bps": 0.7787537762798827,
+      "validation_cagr_10bps": 0.08740629887749152,
+      "validation_max_drawdown_10bps": -0.17849839977571413,
+      "validation_capm_annual_alpha_10bps": 0.0514725878627062,
+      "confirmation_sharpe_10bps": 1.0153342844093987,
+      "confirmation_cagr_10bps": 0.11895149427392027,
+      "confirmation_max_drawdown_10bps": -0.11042653803990443,
+      "confirmation_capm_annual_alpha_10bps": -0.009134376305618771,
+      "development_capm_alpha_bh_q": 0.3106968020172381,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": true,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "vix_percentile_and_trend",
+      "description": "VIX 低于过去 252 日的 80% 分位且 SPY 高于 200 日均线时持有 SPY，否则持有 SHY。",
+      "development_sharpe_10bps": 0.5731095649809645,
+      "development_sharpe_25bps": 0.16001019621819407,
+      "development_cagr_10bps": 0.05100734181225741,
+      "development_max_drawdown_10bps": -0.16543020233396966,
+      "development_annual_turnover": 25.82123741007194,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.03948842092904835,
+      "development_capm_beta_25bps": 0.4318022281143032,
+      "development_capm_alpha_t": -1.3965986126792964,
+      "development_capm_alpha_p": 0.1626830939640799,
+      "validation_sharpe_10bps": 0.3712567674571139,
+      "validation_cagr_10bps": 0.03555541282522556,
+      "validation_max_drawdown_10bps": -0.1607307252309368,
+      "validation_capm_annual_alpha_10bps": 0.005184196877368813,
+      "confirmation_sharpe_10bps": 1.089027362168924,
+      "confirmation_cagr_10bps": 0.11446196954316479,
+      "confirmation_max_drawdown_10bps": -0.10904185277911194,
+      "confirmation_capm_annual_alpha_10bps": 0.009942449610375782,
+      "development_capm_alpha_bh_q": 0.2711384899401332,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "vix_implied_vol_target",
+      "description": "以 VIX/100 作为风险估计，将 SPY 仓位固定缩放至 10% 目标波动，上限 98%，余额持有 SHY。",
+      "development_sharpe_10bps": 0.6990802580190101,
+      "development_sharpe_25bps": 0.37988540635447493,
+      "development_cagr_10bps": 0.051271158827303376,
+      "development_max_drawdown_10bps": -0.11296273283689595,
+      "development_annual_turnover": 16.397379905010183,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.03404890785446582,
+      "development_capm_beta_25bps": 0.49392837025238445,
+      "development_capm_alpha_t": -3.914337115160776,
+      "development_capm_alpha_p": 9.356566316650901e-05,
+      "validation_sharpe_10bps": 0.6010905396165256,
+      "validation_cagr_10bps": 0.046382902619044764,
+      "validation_max_drawdown_10bps": -0.15171718985168925,
+      "validation_capm_annual_alpha_10bps": 0.0003346797456654422,
+      "confirmation_sharpe_10bps": 1.4176172506320526,
+      "confirmation_cagr_10bps": 0.11337461387238523,
+      "confirmation_max_drawdown_10bps": -0.09219351819845056,
+      "confirmation_capm_annual_alpha_10bps": 0.003956461389142253,
+      "development_capm_alpha_bh_q": 0.00046782831583254506,
+      "development_capm_alpha_global_bonferroni_p": 0.0025262729054957435,
+      "development_pass": false,
+      "validation_pass": true,
+      "confirmation_pass": true
+    }
+  ],
+  "batch_pbo": {
+    "pbo": 0.3412698412698413,
+    "combinations": 252,
+    "blocks": 10,
+    "candidate_count": 5,
+    "probability_selected_oos_loss": 0.12301587301587301,
+    "median_selected_oos_period_sharpe": 0.029583751183678494,
+    "is_to_oos_slope": -1.095264756651774
+  },
+  "selected_engine_parity": {
+    "daily_return_correlation": 0.9999968638181441,
+    "final_equity_gap_pct": 0.7013155125657097
+  },
+  "selected_backtrader_diagnostics": {
+    "engine_version": "1.9.78.123",
+    "commission_bps": 2.0,
+    "slippage_bps": 3.0,
+    "order_count": 153,
+    "rejected_order_count": 0
+  },
+  "benchmarks": {
+    "development_spy": {
+      "start": "2010-09-20",
+      "end": "2018-12-31",
+      "bars": 2085,
+      "total_return": 1.625585587264529,
+      "cagr": 0.12374834063759543,
+      "annual_volatility": 0.14426314517252334,
+      "sharpe": 0.8811959418964542,
+      "sortino": 1.236460034717749,
+      "max_drawdown": -0.19348899418751997,
+      "calmar": 0.6395626849848868,
+      "daily_var_95": -0.014648253786063626,
+      "daily_cvar_95": -0.02245910672224667,
+      "hit_rate": 0.5534682080924855,
+      "skew": -0.45142431828200524,
+      "excess_kurtosis": 4.821674857952795
+    },
+    "validation_spy": {
+      "start": "2019-01-02",
+      "end": "2022-12-30",
+      "bars": 1008,
+      "total_return": 0.635585988196647,
+      "cagr": 0.13088474401438854,
+      "annual_volatility": 0.22527241221712543,
+      "sharpe": 0.659330851346101,
+      "sortino": 0.9148199391693784,
+      "max_drawdown": -0.33717272637674867,
+      "calmar": 0.3881830699086292,
+      "daily_var_95": -0.02124707672090425,
+      "daily_cvar_95": -0.03495162544417753,
+      "hit_rate": 0.5471698113207547,
+      "skew": -0.5471635666750316,
+      "excess_kurtosis": 10.618311016287647
+    },
+    "confirmation_spy": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 1.1146188889894013,
+      "cagr": 0.23271611116276203,
+      "annual_volatility": 0.15114733376159264,
+      "sharpe": 1.45990490706772,
+      "sortino": 2.1973812137762008,
+      "max_drawdown": -0.1875522626062266,
+      "calmar": 1.2408067379669991,
+      "daily_var_95": -0.014351438053086535,
+      "daily_cvar_95": -0.020546382958996936,
+      "hit_rate": 0.5682574916759157,
+      "skew": 0.7816090964304752,
+      "excess_kurtosis": 18.42599717144187
+    },
+    "confirmation_balanced": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 0.5683873458540494,
+      "cagr": 0.13398050022638897,
+      "annual_volatility": 0.07632603285078093,
+      "sharpe": 1.6857565279637137,
+      "sortino": 2.5770427965798963,
+      "max_drawdown": -0.09138558856675505,
+      "calmar": 1.4661009720205427,
+      "daily_var_95": -0.007063618828754539,
+      "daily_cvar_95": -0.010166581437924038,
+      "hit_rate": 0.5687361419068736,
+      "skew": 0.7562956526717368,
+      "excess_kurtosis": 17.181756018970475
+    }
+  },
+  "decision_rationale": "开发期预选的 vix_curve_hysteresis 未通过完整证据链：development。不得用留出期表现改选本批其他 VIX 公式。",
+  "next_step": "冻结本批失败；下一轮只能转向带滚动台账的连续期货或真正 PIT 宏观数据，不能继续修改 VIX 阈值。",
+  "market_data_manifest": {
+    "provider": "yfinance",
+    "yfinance_version": "1.5.2",
+    "downloaded_at_utc": "2026-08-08T10:13:21.930283+00:00",
+    "requested_start": "2007-01-01",
+    "requested_end_exclusive": "2026-08-09",
+    "actual_start": "2007-01-03",
+    "actual_end": "2026-08-07",
+    "requested_symbols": [
+      "SPY",
+      "SHY"
+    ],
+    "included_symbols": [
+      "SPY",
+      "SHY"
+    ],
+    "dropped_symbols": [],
+    "benchmark": "SPY",
+    "bars": 4930,
+    "config_fingerprint": "0a291ade894639725db27b1ce007aa1fe03aad90a10185880f38c7e0910c07f1",
+    "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+    "known_limitations": [
+      "current frozen universe creates survivorship and selection bias",
+      "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+      "delisting returns, borrow availability, and historical borrow fees are absent"
+    ],
+    "cache_files": {
+      "open.parquet": {
+        "sha256": "e7e68fb850aa30e19a59637e218bb44e6defc3d81a38e5afea94f35e0a424166",
+        "bytes": 139863
+      },
+      "high.parquet": {
+        "sha256": "9bdee1ed37067f5811351d46263690be620fb318adc437edb5293c80bd8bbe9b",
+        "bytes": 138567
+      },
+      "low.parquet": {
+        "sha256": "c30427e272e79a4e321356ba02019feaad87da6c5d1652ea8b9f74dd42b41ef9",
+        "bytes": 138783
+      },
+      "close.parquet": {
+        "sha256": "a9c8fb633fa27a413825f46b1f417f7a2e706df0b77ec8d7e6c8ca48f11389db",
+        "bytes": 118005
+      },
+      "volume.parquet": {
+        "sha256": "8df3d7ca297f521d0e488b6b9d3f5e174732eeec324892226733f0a6aa369b07",
+        "bytes": 115951
+      },
+      "benchmark.parquet": {
+        "sha256": "c542fce1d4d5a016d9347720ec34ba5ca90bdfab18053437176bdf86aa5ff3ef",
+        "bytes": 82205
+      }
+    }
+  },
+  "signal_data_manifest": {
+    "provider": "Cboe Global Indices",
+    "downloaded_at_utc": "2026-08-08T10:13:43.306182+00:00",
+    "config_fingerprint": "56407f459a6c99cbc8e5af80b8d1528c9d13371a6086242584b2ab5323502fab",
+    "signal_observation": "official_daily_close",
+    "maximum_forward_fill_sessions": 0,
+    "common_start": "2009-09-18",
+    "common_end": "2026-08-07",
+    "common_observations": 4247,
+    "series": {
+      "VIX": {
+        "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "first_date": "1990-01-02",
+        "last_date": "2026-08-07",
+        "observations": 9246
+      },
+      "VIX3M": {
+        "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+        "first_date": "2009-09-18",
+        "last_date": "2026-08-07",
+        "observations": 4247
+      }
+    },
+    "cache_files": {
+      "VIX.csv": {
+        "sha256": "94dc475a4aac34afbeb96cc392b4d85c97097fa980781a663387d3e2aaf58d8d",
+        "bytes": 471289
+      },
+      "VIX3M.csv": {
+        "sha256": "bb9fd149de44a27856621934173461e42500eb5039607764ae5d3a8de154c381",
+        "bytes": 216622
+      },
+      "signals.parquet": {
+        "sha256": "6e1066ba3bf74f42c8e09c47713391064b518a0d98261c39e7ba14b5ba469283",
+        "bytes": 67694
+      }
+    }
+  },
+  "evidence_fingerprints": {
+    "config_sha256": "8eceb74b3685896fa46dbe0d1670abdb4fc881d8c3db2e87c9c6109b2b0864e5",
+    "market_cache_files": {
+      "open.parquet": {
+        "sha256": "e7e68fb850aa30e19a59637e218bb44e6defc3d81a38e5afea94f35e0a424166",
+        "bytes": 139863
+      },
+      "high.parquet": {
+        "sha256": "9bdee1ed37067f5811351d46263690be620fb318adc437edb5293c80bd8bbe9b",
+        "bytes": 138567
+      },
+      "low.parquet": {
+        "sha256": "c30427e272e79a4e321356ba02019feaad87da6c5d1652ea8b9f74dd42b41ef9",
+        "bytes": 138783
+      },
+      "close.parquet": {
+        "sha256": "a9c8fb633fa27a413825f46b1f417f7a2e706df0b77ec8d7e6c8ca48f11389db",
+        "bytes": 118005
+      },
+      "volume.parquet": {
+        "sha256": "8df3d7ca297f521d0e488b6b9d3f5e174732eeec324892226733f0a6aa369b07",
+        "bytes": 115951
+      },
+      "benchmark.parquet": {
+        "sha256": "c542fce1d4d5a016d9347720ec34ba5ca90bdfab18053437176bdf86aa5ff3ef",
+        "bytes": 82205
+      }
+    },
+    "signal_cache_files": {
+      "VIX.csv": {
+        "sha256": "94dc475a4aac34afbeb96cc392b4d85c97097fa980781a663387d3e2aaf58d8d",
+        "bytes": 471289
+      },
+      "VIX3M.csv": {
+        "sha256": "bb9fd149de44a27856621934173461e42500eb5039607764ae5d3a8de154c381",
+        "bytes": 216622
+      },
+      "signals.parquet": {
+        "sha256": "6e1066ba3bf74f42c8e09c47713391064b518a0d98261c39e7ba14b5ba469283",
+        "bytes": 67694
+      }
+    }
+  },
+  "production_blockers": [
+    "no untouched 252-day prospective record",
+    "calendar holdouts were previously observed under other mechanisms",
+    "Cboe and Yahoo historical files can be corrected after publication",
+    "no independent execution-price vendor replay",
+    "no broker fill and cash-yield replay"
+  ]
+}

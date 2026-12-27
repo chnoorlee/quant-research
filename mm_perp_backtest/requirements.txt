@@ -1,0 +1,8 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+# 可选(生产/加速):
+# numba           # JIT加速事件循环 (9955HX 16核可显著提速参数扫描)
+# polars          # 大规模tick数据加载
+# nautilus_trader # 生产级事件驱动引擎(L2_MBP + FillModel队列), 实盘一致
+# hftbacktest     # HFT/做市专用回测(显式队列位置+延迟+做市商返佣建模)

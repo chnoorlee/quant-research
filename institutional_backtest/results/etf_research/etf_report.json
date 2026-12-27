@@ -1,0 +1,416 @@
+{
+  "verdict": "BATCH_REJECT",
+  "live_ready": false,
+  "historical_survivor": false,
+  "selected_by_development_only": "ensemble_trend_3_6_12",
+  "protocol": {
+    "name": "cross_asset_etf_tactical_discovery_v1",
+    "status": "preregistered_before_download_and_run",
+    "frozen_at": "2026-08-08T17:35:00+08:00",
+    "development_start": "2009-01-02",
+    "development_end": "2018-12-31",
+    "validation_start": "2019-01-02",
+    "validation_end": "2022-12-30",
+    "confirmation_start": "2023-01-03",
+    "costs_bps_one_way": [
+      5.0,
+      10.0,
+      25.0
+    ],
+    "prior_global_trials": 12,
+    "selection_metric": "development_sharpe_25bps",
+    "note": "每个候选只有一个固定公式；开发段可选择，后两段只否决。未投资权重保留为零收益现金。",
+    "amendments": [
+      {
+        "at": "2026-08-08T17:38:00+08:00",
+        "scope": "loader_compatibility_only",
+        "detail": "首次运行在下载或计算前因缺少共享 validation 字段停止；补入未被本运行器读取的 60/20/20 占位字段。候选、日期、门槛和公式均未改变。"
+      },
+      {
+        "at": "2026-08-08T17:48:00+08:00",
+        "scope": "stricter_execution_invariant_after_run",
+        "detail": "补入零拒单硬门槛。开发期预选候选已有 101 个拒单，只会增加失败原因，不会使任何候选晋级。"
+      },
+      {
+        "at": "2026-08-08T17:55:00+08:00",
+        "scope": "stricter_global_multiplicity_gate_after_review",
+        "detail": "把已计算的累计 17 次试验 Bonferroni p<=0.10 纳入开发硬门槛。所有候选此前已因其他开发门槛失败，因此不改变裁决。"
+      }
+    ],
+    "effective_development_start": "2009-01-02",
+    "actual_end": "2026-08-07",
+    "candidate_count": 5,
+    "global_trial_count": 17
+  },
+  "candidate_scorecard": [
+    {
+      "candidate": "dual_momentum_12_1_top4",
+      "description": "12-1 月绝对动量为正的 ETF 中选择相对动量前四，按 60 日逆波动配置。",
+      "development_sharpe_10bps": 0.562429093182615,
+      "development_sharpe_25bps": 0.47295407032146575,
+      "development_cagr_10bps": 0.06003800099033829,
+      "development_max_drawdown_10bps": -0.1778848558266719,
+      "development_annual_turnover": 6.855524616973563,
+      "development_average_cash_weight": 5.912952515889149e-18,
+      "development_capm_annual_alpha_25bps": -0.003292026747113019,
+      "development_capm_beta_25bps": 0.4262154393739947,
+      "development_capm_alpha_t": -0.11106453224256467,
+      "development_capm_alpha_p": 0.9115740395848498,
+      "validation_sharpe_10bps": 0.07701693303493919,
+      "validation_cagr_10bps": 0.00093824265995468,
+      "validation_max_drawdown_10bps": -0.22321103627305994,
+      "validation_capm_annual_alpha_10bps": -0.03996628526500625,
+      "confirmation_sharpe_10bps": 1.1683331352622635,
+      "confirmation_cagr_10bps": 0.14757201823723798,
+      "confirmation_max_drawdown_10bps": -0.11197445075657353,
+      "confirmation_capm_annual_alpha_10bps": 0.020819770615618176,
+      "development_capm_alpha_bh_q": 0.9115740395848497,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "dual_momentum_6_1_top4",
+      "description": "6-1 月绝对动量为正的 ETF 中选择相对动量前四，按 60 日逆波动配置。",
+      "development_sharpe_10bps": 0.6361762451790722,
+      "development_sharpe_25bps": 0.520527828542237,
+      "development_cagr_10bps": 0.0718662210388159,
+      "development_max_drawdown_10bps": -0.1696656295731025,
+      "development_annual_turnover": 9.2270464591807,
+      "development_average_cash_weight": 1.0149097601899285e-17,
+      "development_capm_annual_alpha_25bps": 0.005366180905425742,
+      "development_capm_beta_25bps": 0.4225773396208765,
+      "development_capm_alpha_t": 0.18002951102902795,
+      "development_capm_alpha_p": 0.8571439096947113,
+      "validation_sharpe_10bps": 0.09762154758179188,
+      "validation_cagr_10bps": 0.00087514529251842,
+      "validation_max_drawdown_10bps": -0.34978333720676913,
+      "validation_capm_annual_alpha_10bps": -0.0593360840398938,
+      "confirmation_sharpe_10bps": 0.924587229866571,
+      "confirmation_cagr_10bps": 0.10473228586628536,
+      "confirmation_max_drawdown_10bps": -0.10397851168413508,
+      "confirmation_capm_annual_alpha_10bps": -0.014244514880353045,
+      "development_capm_alpha_bh_q": 0.9115740395848497,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "time_series_momentum_12_1",
+      "description": "所有 12-1 月动量为正的 ETF 按 60 日逆波动配置，否则持有现金。",
+      "development_sharpe_10bps": 0.6214519864880893,
+      "development_sharpe_25bps": 0.5162790600500508,
+      "development_cagr_10bps": 0.02355612475952129,
+      "development_max_drawdown_10bps": -0.07486026258484368,
+      "development_annual_turnover": 2.6861816040535866,
+      "development_average_cash_weight": -5.559940425388304e-18,
+      "development_capm_annual_alpha_25bps": 0.005686654437806062,
+      "development_capm_beta_25bps": 0.1050419748373933,
+      "development_capm_alpha_t": 0.5342284574132045,
+      "development_capm_alpha_p": 0.5932307194079645,
+      "validation_sharpe_10bps": -0.18094338910966717,
+      "validation_cagr_10bps": -0.023323530411389015,
+      "validation_max_drawdown_10bps": -0.23999257811198638,
+      "validation_capm_annual_alpha_10bps": -0.05013021521184495,
+      "confirmation_sharpe_10bps": 0.9972669048323255,
+      "confirmation_cagr_10bps": 0.06314988989598014,
+      "confirmation_max_drawdown_10bps": -0.07223166102283218,
+      "confirmation_capm_annual_alpha_10bps": 0.01385269285180723,
+      "development_capm_alpha_bh_q": 0.9115740395848497,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "ensemble_trend_3_6_12",
+      "description": "3、6、12 月收益中至少两个为正的 ETF 按 60 日逆波动配置。",
+      "development_sharpe_10bps": 0.9591940069721845,
+      "development_sharpe_25bps": 0.8094192669051454,
+      "development_cagr_10bps": 0.03864728124926353,
+      "development_max_drawdown_10bps": -0.05532453384366254,
+      "development_annual_turnover": 3.9297378574898714,
+      "development_average_cash_weight": 8.825302262521117e-18,
+      "development_capm_annual_alpha_25bps": 0.017982404274894188,
+      "development_capm_beta_25bps": 0.10927354611287789,
+      "development_capm_alpha_t": 1.5286332043043995,
+      "development_capm_alpha_p": 0.1264812035853569,
+      "validation_sharpe_10bps": -0.20796676906819989,
+      "validation_cagr_10bps": -0.028998264718727906,
+      "validation_max_drawdown_10bps": -0.2974617874191148,
+      "validation_capm_annual_alpha_10bps": -0.04281669649852002,
+      "confirmation_sharpe_10bps": 1.1581029609789626,
+      "confirmation_cagr_10bps": 0.06255952235213447,
+      "confirmation_max_drawdown_10bps": -0.059054568032362975,
+      "confirmation_capm_annual_alpha_10bps": 0.011224318234604494,
+      "development_capm_alpha_bh_q": 0.5583420169084888,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "sma_200_defensive",
+      "description": "收盘价高于 200 日均线的 ETF 按 60 日逆波动配置，否则持有现金。",
+      "development_sharpe_10bps": 0.79853364414685,
+      "development_sharpe_25bps": 0.6682818250262124,
+      "development_cagr_10bps": 0.035571495391883756,
+      "development_max_drawdown_10bps": -0.10113865838437752,
+      "development_annual_turnover": 3.813511483002602,
+      "development_average_cash_weight": 1.3458585950344704e-17,
+      "development_capm_annual_alpha_25bps": 0.014417433810502669,
+      "development_capm_beta_25bps": 0.11647284507418941,
+      "development_capm_alpha_t": 1.2180038546832817,
+      "development_capm_alpha_p": 0.22333680676339554,
+      "validation_sharpe_10bps": -0.12614176841155242,
+      "validation_cagr_10bps": -0.019432435121136238,
+      "validation_max_drawdown_10bps": -0.2757505022275598,
+      "validation_capm_annual_alpha_10bps": -0.029158537017863844,
+      "confirmation_sharpe_10bps": 1.364813333768427,
+      "confirmation_cagr_10bps": 0.07209790033767627,
+      "confirmation_max_drawdown_10bps": -0.04942585300333624,
+      "confirmation_capm_annual_alpha_10bps": 0.022927115196040466,
+      "development_capm_alpha_bh_q": 0.5583420169084888,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    }
+  ],
+  "batch_pbo": {
+    "pbo": 0.4007936507936508,
+    "combinations": 252,
+    "blocks": 10,
+    "candidate_count": 5,
+    "probability_selected_oos_loss": 0.003968253968253968,
+    "median_selected_oos_period_sharpe": 0.03995214205634835,
+    "is_to_oos_slope": -0.7796634983423123
+  },
+  "selected_engine_parity": {
+    "daily_return_correlation": 0.8225000973155328,
+    "final_equity_gap_pct": 6.425181104193402
+  },
+  "selected_backtrader_diagnostics": {
+    "engine_version": "1.9.78.123",
+    "commission_bps": 2.0,
+    "slippage_bps": 3.0,
+    "order_count": 1974,
+    "rejected_order_count": 69
+  },
+  "benchmarks": {
+    "development_spy": {
+      "start": "2009-01-02",
+      "end": "2018-12-31",
+      "bars": 2516,
+      "total_return": 2.39660740418945,
+      "cagr": 0.13028759737542894,
+      "annual_volatility": 0.16468491462246282,
+      "sharpe": 0.8262779236990951,
+      "sortino": 1.1714060245222673,
+      "max_drawdown": -0.27131709514741076,
+      "calmar": 0.4802041585497651,
+      "daily_var_95": -0.01677915012831513,
+      "daily_cvar_95": -0.025626482595211227,
+      "hit_rate": 0.554269752593775,
+      "skew": -0.21784657783990127,
+      "excess_kurtosis": 4.909583193854347
+    },
+    "validation_spy": {
+      "start": "2019-01-02",
+      "end": "2022-12-30",
+      "bars": 1008,
+      "total_return": 0.635585330571957,
+      "cagr": 0.13088463033986364,
+      "annual_volatility": 0.22527235778460045,
+      "sharpe": 0.6593305011113921,
+      "sortino": 0.9148198603286422,
+      "max_drawdown": -0.33717287366708515,
+      "calmar": 0.3881825631948535,
+      "daily_var_95": -0.02124689603569735,
+      "daily_cvar_95": -0.03495158600186965,
+      "hit_rate": 0.5471698113207547,
+      "skew": -0.5471563549447336,
+      "excess_kurtosis": 10.618263095351772
+    },
+    "confirmation_spy": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 1.1146195948986417,
+      "cagr": 0.2327162261299165,
+      "annual_volatility": 0.15114728585762185,
+      "sharpe": 1.4599059438037494,
+      "sortino": 2.197382761366979,
+      "max_drawdown": -0.18755234489427353,
+      "calmar": 1.2408068065536724,
+      "daily_var_95": -0.014351371849572959,
+      "daily_cvar_95": -0.020546356112549763,
+      "hit_rate": 0.5682574916759157,
+      "skew": 0.7815997755572944,
+      "excess_kurtosis": 18.425868394195167
+    },
+    "development_equal_weight": {
+      "start": "2009-01-02",
+      "end": "2018-12-31",
+      "bars": 2516,
+      "total_return": 0.9023477979269461,
+      "cagr": 0.06653078133094859,
+      "annual_volatility": 0.09552568138136054,
+      "sharpe": 0.7221051563757626,
+      "sortino": 1.043026191028714,
+      "max_drawdown": -0.17502347008443986,
+      "calmar": 0.38012491295510764,
+      "daily_var_95": -0.008757045107675568,
+      "daily_cvar_95": -0.014316222217375323,
+      "hit_rate": 0.5441176470588235,
+      "skew": -0.0050630674394425024,
+      "excess_kurtosis": 5.109604227883846
+    },
+    "validation_equal_weight": {
+      "start": "2019-01-02",
+      "end": "2022-12-30",
+      "bars": 1008,
+      "total_return": 0.25634092904301786,
+      "cagr": 0.05870966334551109,
+      "annual_volatility": 0.1161900723648913,
+      "sharpe": 0.5494362455594922,
+      "sortino": 0.7411645951835517,
+      "max_drawdown": -0.19922526458631562,
+      "calmar": 0.2946898500419597,
+      "daily_var_95": -0.010436792281325106,
+      "daily_cvar_95": -0.017660208934669554,
+      "hit_rate": 0.5525793650793651,
+      "skew": -1.130227088092239,
+      "excess_kurtosis": 13.528115581645977
+    },
+    "confirmation_equal_weight": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 0.5140983000782298,
+      "cagr": 0.12287469003297313,
+      "annual_volatility": 0.08622483947977273,
+      "sharpe": 1.3874043448336755,
+      "sortino": 2.0647441397284765,
+      "max_drawdown": -0.08002941269371455,
+      "calmar": 1.535369133636334,
+      "daily_var_95": -0.008139359914049463,
+      "daily_cvar_95": -0.0120619217715773,
+      "hit_rate": 0.5521064301552107,
+      "skew": 0.14414193401724648,
+      "excess_kurtosis": 5.573232048989585
+    }
+  },
+  "decision_rationale": "开发期预选的 ensemble_trend_3_6_12 未通过完整证据链：development, validation, engine_parity。不得用后两段结果改选其他 ETF 公式。",
+  "next_step": "冻结本批失败；下一循环应增加真正独立的数据机制（期货连续合约趋势、期权波动风险溢价或 PIT 宏观状态），而不是继续搜索 ETF 回看窗口。",
+  "data_manifest": {
+    "provider": "yfinance",
+    "yfinance_version": "1.5.2",
+    "downloaded_at_utc": "2026-08-08T09:20:02.373372+00:00",
+    "requested_start": "2007-06-01",
+    "requested_end_exclusive": "2026-08-09",
+    "actual_start": "2007-06-01",
+    "actual_end": "2026-08-07",
+    "requested_symbols": [
+      "SPY",
+      "IWM",
+      "EFA",
+      "EEM",
+      "VNQ",
+      "IEF",
+      "TLT",
+      "LQD",
+      "HYG",
+      "GLD",
+      "DBC",
+      "SHY"
+    ],
+    "included_symbols": [
+      "SPY",
+      "IWM",
+      "EFA",
+      "EEM",
+      "VNQ",
+      "IEF",
+      "TLT",
+      "LQD",
+      "HYG",
+      "GLD",
+      "DBC",
+      "SHY"
+    ],
+    "dropped_symbols": [],
+    "benchmark": "SPY",
+    "bars": 4827,
+    "config_fingerprint": "05c35afb470336de915203af8e0087c4f68eaf1cd09e9c5445ebbb191e1dfffc",
+    "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+    "known_limitations": [
+      "current frozen universe creates survivorship and selection bias",
+      "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+      "delisting returns, borrow availability, and historical borrow fees are absent"
+    ],
+    "cache_files": {
+      "open.parquet": {
+        "sha256": "7ecf43e0b6f387bb41f2077c424465c320f7470236b09a1cda1ac03d6c314c54",
+        "bytes": 589641
+      },
+      "high.parquet": {
+        "sha256": "40df611389721c753d0dc63fedb50873465de751e639002db299468dd234143c",
+        "bytes": 587723
+      },
+      "low.parquet": {
+        "sha256": "cedeaf84bb9c0c8910bdd01610410b00675f02a906f14d866cf993b2b17b2ab3",
+        "bytes": 588072
+      },
+      "close.parquet": {
+        "sha256": "0fcc9cf4f8f5aa2a5a3e80371a6237f35df470032a8fde836919f322005191de",
+        "bytes": 491438
+      },
+      "volume.parquet": {
+        "sha256": "ba9fa73e4b4d3f55b51462892ed0818db68efa973c18d9dd59c3c62e1e6af2e4",
+        "bytes": 454767
+      },
+      "benchmark.parquet": {
+        "sha256": "273597f7fddd6c5d06450089cc5035ccdbc2c354f5dd3cbec7c21b08e41a0591",
+        "bytes": 80560
+      }
+    }
+  },
+  "evidence_fingerprints": {
+    "config_sha256": "f048c86a9ce08cfe2a40e70c15355d0f2fd66d1c352cb21cecbab998012f2a0e",
+    "data_cache_files": {
+      "open.parquet": {
+        "sha256": "7ecf43e0b6f387bb41f2077c424465c320f7470236b09a1cda1ac03d6c314c54",
+        "bytes": 589641
+      },
+      "high.parquet": {
+        "sha256": "40df611389721c753d0dc63fedb50873465de751e639002db299468dd234143c",
+        "bytes": 587723
+      },
+      "low.parquet": {
+        "sha256": "cedeaf84bb9c0c8910bdd01610410b00675f02a906f14d866cf993b2b17b2ab3",
+        "bytes": 588072
+      },
+      "close.parquet": {
+        "sha256": "0fcc9cf4f8f5aa2a5a3e80371a6237f35df470032a8fde836919f322005191de",
+        "bytes": 491438
+      },
+      "volume.parquet": {
+        "sha256": "ba9fa73e4b4d3f55b51462892ed0818db68efa973c18d9dd59c3c62e1e6af2e4",
+        "bytes": 454767
+      },
+      "benchmark.parquet": {
+        "sha256": "273597f7fddd6c5d06450089cc5035ccdbc2c354f5dd3cbec7c21b08e41a0591",
+        "bytes": 80560
+      }
+    }
+  },
+  "production_blockers": [
+    "no untouched 252-day prospective record",
+    "Yahoo data may be revised or backfilled",
+    "ETF universe and inception cutoff were researcher-selected",
+    "no broker fill and cash-yield replay"
+  ]
+}

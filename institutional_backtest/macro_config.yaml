@@ -1,0 +1,156 @@
+project:
+  name: fred_curve_credit_macro_alpha_v2
+  seed: 20260808
+
+data:
+  provider: yfinance
+  start: "2003-01-01"
+  end_exclusive: "2026-08-09"
+  benchmark: SPY
+  min_history_bars: 3000
+  min_assets: 2
+  cache_dir: macro_market_cache
+  universe: [SPY, SHY]
+
+external_signals:
+  provider: Federal Reserve Bank of St. Louis FRED
+  cache_dir: macro_signal_cache_v2
+  series:
+    T10Y2Y:
+      url: "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y"
+    CREDIT_SPREAD:
+      source_id: BAA10Y
+      url: "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y"
+  required_date_column: observation_date
+  maximum_forward_fill_sessions: 0
+  conservative_publication_lag_market_sessions: 2
+  smoothing_window_observations: 21
+  rolling_zscore_window_observations: 252
+  rolling_zscore_min_observations: 200
+  rolling_zscore_ddof: 0
+  credit_trend_window_observations: 63
+
+# Shared loader compatibility only; protocol/candidates below exclusively define this strategy.
+strategy:
+  factors: [mom_12_1]
+  factor_weighting: equal
+  winsor_quantile: 0.01
+  beta_window: 60
+  size_window: 20
+  min_ic_history: 252
+  factor_rebalance_bars: 21
+  portfolio_rebalance_bars: 1
+  maxir_shrinkage: 0.30
+  tail_fraction: 0.20
+  rank_exit_fraction: 0.20
+  gross_exposure: 0.98
+
+execution:
+  initial_cash: 1000000.0
+  commission_bps: 2.0
+  slippage_bps: 3.0
+  short_borrow_annual: 0.0
+  signal_time: close
+  fill_time: next_open
+
+validation:
+  train_fraction: 0.60
+  validation_fraction: 0.20
+  test_fraction: 0.20
+
+protocol:
+  name: fred_curve_credit_discovery_v2
+  status: preregistered_before_replacement_signal_download_and_run
+  frozen_at: "2026-08-08T20:05:00+08:00"
+  development_start: "2004-01-02"
+  development_end: "2014-12-31"
+  validation_start: "2015-01-02"
+  validation_end: "2019-12-31"
+  confirmation_start: "2020-01-02"
+  costs_bps_one_way: [5.0, 10.0, 25.0]
+  prior_global_trials: 37
+  selection_metric: development_sharpe_25bps
+  target_gross_exposure: 0.98
+  risk_asset: SPY
+  defensive_asset: SHY
+  signal_assets_are_never_traded: [T10Y2Y, CREDIT_SPREAD]
+  publication_lag_market_sessions: 2
+  signal_close_to_execution_lag_sessions: 1
+  target_emission: on_regime_change_and_first_valid_day
+  note: "候选、方向、阈值、窗口、日期和门槛均在下载 FRED 历史 CSV 前冻结。观测日先等待 2 个市场交易日，再在状态形成后的下一交易日开盘执行；原始缺口不前向填充。"
+  amendments:
+    - at: "2026-08-08T20:18:00+08:00"
+      scope: replace_unusable_credit_series_before_any_backtest
+      original_frozen_config_sha256: "099e60a3f7d5f06a5e6e4a52cf4850a4b7c9e8fbf8bff68a9df075042e08133e"
+      aborted_source_id: BAMLH0A0HYM2
+      aborted_cache_dir: macro_signal_cache
+      detail: "首次解析只做覆盖门槛检查；官方 CSV 仅返回 2023-08-08 后 787 条，候选暖机门槛在任何回测前中止。替代为同属官方 FRED 的 BAA10Y，先验方向、候选数、阈值、窗口、日期、成本和验收门槛均不改变；使用新缓存目录保留中止证据。"
+  literature_basis:
+    - url: "https://fred.stlouisfed.org/series/T10Y2Y"
+      use: "FRED 的 10 年减 2 年期国债利差定义与来源。"
+    - url: "https://fred.stlouisfed.org/series/BAA10Y"
+      use: "FRED 的 Moody's Baa 公司债收益率相对 10 年期国债利差定义与来源。"
+    - url: "https://fred.stlouisfed.org/docs/api/fred/series_observations.html"
+      use: "FRED 观测数据接口及实时期参数说明；本批公开 CSV 不是 ALFRED vintage。"
+    - doi: "10.1162/003465398557320"
+      use: "收益率曲线与经济状态文献只用于提出事前方向，不作为策略有效性证据。"
+    - doi: "10.1257/aer.102.4.1692"
+      use: "信用利差与经济活动文献只用于提出事前方向，不外推论文估计。"
+
+development_gates:
+  min_sharpe_25bps: 0.65
+  min_annual_capm_alpha: 0.00
+  max_capm_alpha_bh_q_value: 0.10
+  max_global_bonferroni_p: 0.10
+  max_drawdown_pct_10bps: 25.0
+  max_annual_turnover: 12.0
+
+holdout_gates:
+  min_sharpe_10bps: 0.50
+  min_cagr_10bps: 0.03
+  min_annual_capm_alpha: 0.00
+  max_drawdown_pct_10bps: 25.0
+
+batch_gates:
+  max_pbo: 0.50
+  max_probability_selected_oos_loss: 0.50
+  min_engine_return_correlation: 0.98
+  max_engine_equity_gap_pct: 3.0
+  max_rejected_orders: 0
+
+candidates:
+  positive_curve_slope:
+    description: "21 观测平滑的 T10Y2Y 非负时持 SPY，否则持 SHY。"
+    method: single_threshold
+    feature: T10Y2Y_smooth
+    operator: greater_equal
+    threshold: 0.0
+
+  steep_curve_premium:
+    description: "21 观测平滑的 T10Y2Y 滚动 z-score 非负时持 SPY，否则持 SHY。"
+    method: single_threshold
+    feature: T10Y2Y_zscore
+    operator: greater_equal
+    threshold: 0.0
+
+  low_credit_stress:
+    description: "21 观测平滑的 Baa-10Y 信用利差滚动 z-score 非正时持 SPY，否则持 SHY。"
+    method: single_threshold
+    feature: CREDIT_SPREAD_zscore
+    operator: less_equal
+    threshold: 0.0
+
+  tightening_credit_trend:
+    description: "Baa-10Y 信用利差的 63 观测变化非正时持 SPY，否则持 SHY。"
+    method: single_threshold
+    feature: CREDIT_SPREAD_change_63
+    operator: less_equal
+    threshold: 0.0
+
+  joint_curve_credit_guard:
+    description: "当平滑 T10Y2Y 为负或 Baa-10Y 信用利差 z-score 至少为 +1 时持 SHY，其余持 SPY。"
+    method: joint_defensive_any
+    curve_feature: T10Y2Y_smooth
+    curve_threshold: 0.0
+    credit_feature: CREDIT_SPREAD_zscore
+    credit_threshold: 1.0

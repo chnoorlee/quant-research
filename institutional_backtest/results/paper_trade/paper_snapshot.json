@@ -1,0 +1,46 @@
+{
+  "status": "SNAPSHOT_ONLY_NO_ORDERS_SENT",
+  "protocol_name": "monthly_multifactor_prospective_ab_v1",
+  "created_at_utc": "2026-08-08T09:29:20.118490+00:00",
+  "market_data_as_of": "2026-08-07",
+  "market_data_age_calendar_days": 1,
+  "estimated_session_after_data": "2026-08-10",
+  "exchange_calendar_validated": false,
+  "order_instruction": "NONE_HOLD_EXISTING_TARGETS",
+  "arms": {
+    "monthly_maxir": {
+      "pending_rebalance_from_latest_close": false,
+      "factor_weights": {
+        "rev_5": 0.170461992440939,
+        "mom_12_1": 0.6144276755815294,
+        "lowvol_20": 0.17954704897834184,
+        "illiq_20": 0.03556328299918984
+      },
+      "long_count": 6,
+      "short_count": 6,
+      "net_exposure": 0.0,
+      "gross_exposure": 1.0000000000000002
+    },
+    "monthly_positive_icir": {
+      "pending_rebalance_from_latest_close": false,
+      "factor_weights": {
+        "rev_5": 0.18102149056243683,
+        "mom_12_1": 0.6825660210468972,
+        "lowvol_20": 0.09203446918186853,
+        "illiq_20": 0.044378019208797456
+      },
+      "long_count": 6,
+      "short_count": 6,
+      "net_exposure": 0.0,
+      "gross_exposure": 1.0000000000000002
+    }
+  },
+  "data_config_fingerprint": "e3dfe995d280e056c31a698a395eaa523f65d6b1cb6dcdd7192cd293d38581a2",
+  "base_config_sha256": "8d29777ebadffc6b3afd8363e85dab04e10cf4c49324e26e99308e9ca0e40adf",
+  "protocol_sha256": "9fecafe38ac8e5cc199e45b47052df2d21be54f0f1de2679c2db0fbf85d4ab27",
+  "limitations": [
+    "current frozen universe creates survivorship and selection bias",
+    "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+    "delisting returns, borrow availability, and historical borrow fees are absent"
+  ]
+}

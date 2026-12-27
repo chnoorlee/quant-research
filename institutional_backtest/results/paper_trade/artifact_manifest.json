@@ -1,0 +1,10 @@
+{
+  "next_session_targets.csv": {
+    "sha256": "611554d5ecfa1f9c2169962ecf1da9bce71130e607ce0d87494e9a47912926f5",
+    "bytes": 5017
+  },
+  "paper_snapshot.json": {
+    "sha256": "f03c60671051b5a60c62438d6a5127b1bb3df302daec87dba4c2243e0b3681d6",
+    "bytes": 1770
+  }
+}

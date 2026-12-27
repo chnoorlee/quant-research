@@ -1,0 +1,72 @@
+protocol:
+  name: cost_controlled_alpha_extension_v1
+  preregistered_at: "2026-08-08"
+  development_end: "2024-04-10"
+  confirmation_start: "2024-04-11"
+  costs_bps:
+    - 0.0
+    - 10.0
+    - 25.0
+  min_full_year_bars: 200
+  selection_metric: development_sharpe_25bps
+  note: "仅开发期用于选择；确认期只能否决。此前已看过原策略确认段，因此它是半独立确认而非真正未见样本。"
+
+development_gates:
+  min_sharpe_10bps: 0.50
+  min_sharpe_25bps: 0.00
+  max_drawdown_pct_10bps: 25.0
+  min_profitable_full_year_fraction: 0.60
+
+confirmation_gates:
+  min_sharpe_10bps: 0.50
+  min_sharpe_25bps: 0.00
+  max_drawdown_pct_10bps: 25.0
+
+candidates:
+  baseline_weekly_maxir:
+    description: "修正调度后的原版：四因子 maxIR、周频换仓"
+    strategy:
+      factors: [rev_5, mom_12_1, lowvol_20, illiq_20]
+      factor_weighting: maxir
+      portfolio_rebalance_bars: 5
+      rank_exit_fraction: 0.20
+
+  monthly_maxir:
+    description: "四因子 maxIR，组合改为月频以降低成本"
+    strategy:
+      factors: [rev_5, mom_12_1, lowvol_20, illiq_20]
+      factor_weighting: maxir
+      portfolio_rebalance_bars: 21
+      rank_exit_fraction: 0.20
+
+  monthly_positive_icir:
+    description: "月频、仅正历史 ICIR 配权，禁止反押弱因子"
+    strategy:
+      factors: [rev_5, mom_12_1, lowvol_20, illiq_20]
+      factor_weighting: positive_icir
+      portfolio_rebalance_bars: 21
+      rank_exit_fraction: 0.20
+
+  momentum_monthly:
+    description: "只保留证据最强的 12-1 动量，月频换仓"
+    strategy:
+      factors: [mom_12_1]
+      factor_weighting: positive_icir
+      portfolio_rebalance_bars: 21
+      rank_exit_fraction: 0.20
+
+  momentum_buffered_weekly:
+    description: "12-1 动量周频观察，20% 入选、35% 跌出缓冲"
+    strategy:
+      factors: [mom_12_1]
+      factor_weighting: positive_icir
+      portfolio_rebalance_bars: 5
+      rank_exit_fraction: 0.35
+
+  momentum_lowvol_monthly:
+    description: "12-1 动量与低波等权，月频换仓"
+    strategy:
+      factors: [mom_12_1, lowvol_20]
+      factor_weighting: equal
+      portfolio_rebalance_bars: 21
+      rank_exit_fraction: 0.20

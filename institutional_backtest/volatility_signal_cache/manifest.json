@@ -1,0 +1,38 @@
+{
+  "provider": "Cboe Global Indices",
+  "downloaded_at_utc": "2026-08-08T10:13:43.306182+00:00",
+  "config_fingerprint": "56407f459a6c99cbc8e5af80b8d1528c9d13371a6086242584b2ab5323502fab",
+  "signal_observation": "official_daily_close",
+  "maximum_forward_fill_sessions": 0,
+  "common_start": "2009-09-18",
+  "common_end": "2026-08-07",
+  "common_observations": 4247,
+  "series": {
+    "VIX": {
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "first_date": "1990-01-02",
+      "last_date": "2026-08-07",
+      "observations": 9246
+    },
+    "VIX3M": {
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+      "first_date": "2009-09-18",
+      "last_date": "2026-08-07",
+      "observations": 4247
+    }
+  },
+  "cache_files": {
+    "VIX.csv": {
+      "sha256": "94dc475a4aac34afbeb96cc392b4d85c97097fa980781a663387d3e2aaf58d8d",
+      "bytes": 471289
+    },
+    "VIX3M.csv": {
+      "sha256": "bb9fd149de44a27856621934173461e42500eb5039607764ae5d3a8de154c381",
+      "bytes": 216622
+    },
+    "signals.parquet": {
+      "sha256": "6e1066ba3bf74f42c8e09c47713391064b518a0d98261c39e7ba14b5ba469283",
+      "bytes": 67694
+    }
+  }
+}

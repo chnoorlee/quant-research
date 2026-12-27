@@ -1,0 +1,56 @@
+contract:
+  name: live_profitable_alpha_acceptance_v1
+  status: frozen
+  frozen_at: "2026-08-08T17:50:00+08:00"
+  rule: "只有下列全部条件具备当前、直接、可复核证据时，才允许标记 alpha_found=true。"
+
+research_integrity:
+  preregister_before_result: required
+  count_every_nonbaseline_candidate_globally: required
+  selection_uses_development_only: required
+  holdouts_are_veto_only: required
+  multiple_testing:
+    within_batch: benjamini_hochberg
+    global: bonferroni
+  max_cscv_pbo: 0.50
+  max_probability_selected_oos_loss: 0.50
+
+data:
+  immutable_raw_snapshots_and_hashes: required
+  point_in_time_universe_or_preexisting_asset_list: required
+  delisted_returns_for_single_stocks: required
+  independent_vendor_replay: required_before_capital
+  corporate_action_audit: required
+
+historical_performance:
+  min_net_sharpe_base_cost: 0.50
+  min_net_sharpe_25bps: 0.00
+  max_drawdown_pct: 25.0
+  positive_capm_or_factor_alpha_after_multiplicity: required
+  development_validation_confirmation_all_pass: required
+
+execution:
+  signal_time: close
+  earliest_fill: next_open
+  min_vectorbt_backtrader_daily_return_correlation: 0.98
+  max_vectorbt_backtrader_equity_gap_pct: 3.0
+  max_rejected_orders: 0
+  realistic_commission_slippage_and_market_impact: required
+  borrow_and_locate_replay_if_shorting: required
+  capacity_above_planned_capital: required
+
+prospective:
+  min_new_trading_days: 252
+  parameters_and_universe_frozen: required
+  immutable_daily_targets_orders_fills_and_costs: required
+  min_net_return: 0.00
+  min_net_sharpe_base_cost: 0.50
+  min_net_sharpe_25bps: 0.00
+  max_drawdown_pct: 25.0
+  no_gate_or_formula_changes: required
+
+capital_release:
+  initial_status: research_only
+  sequence: [paper, broker_sandbox, smallest_capital, staged_scale]
+  automatic_live_trading: forbidden
+  human_risk_approval: required

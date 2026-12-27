@@ -1,0 +1,250 @@
+{
+  "verdict": "RESEARCH_DIRECTION_ONLY",
+  "selected_direction": "monthly_positive_icir",
+  "recommended_family": "monthly_multifactor_cost_control",
+  "cofinalists": [
+    "monthly_maxir",
+    "monthly_positive_icir"
+  ],
+  "promotion_eligible": false,
+  "protocol": {
+    "name": "cost_controlled_alpha_extension_v1",
+    "preregistered_at": "2026-08-08",
+    "development_end": "2024-04-10",
+    "confirmation_start": "2024-04-11",
+    "costs_bps": [
+      0.0,
+      10.0,
+      25.0
+    ],
+    "min_full_year_bars": 200,
+    "selection_metric": "development_sharpe_25bps",
+    "note": "仅开发期用于选择；确认期只能否决。此前已看过原策略确认段，因此它是半独立确认而非真正未见样本。",
+    "common_start": "2015-01-05",
+    "actual_end": "2026-08-07",
+    "candidate_count": 6
+  },
+  "selected_candidate": {
+    "description": "月频、仅正历史 ICIR 配权，禁止反押弱因子",
+    "development_sharpe_0bps": 1.1940566897236609,
+    "development_sharpe_10bps": 1.0247529961482675,
+    "development_sharpe_25bps": 0.7684948557447091,
+    "development_cagr_10bps": 0.09331666380229886,
+    "development_max_drawdown_10bps": -0.13830655897386357,
+    "development_profitable_year_fraction": 0.6666666666666666,
+    "development_annual_turnover": 14.750428816466549,
+    "confirmation_sharpe_10bps": 0.49848455548917653,
+    "confirmation_sharpe_25bps": 0.36207003501932317,
+    "confirmation_cagr_10bps": 0.05401559043998927,
+    "confirmation_max_drawdown_10bps": -0.11963890471836047,
+    "full_sharpe_10bps": 0.8883719126260793,
+    "full_cagr_10bps": 0.08534092910765034,
+    "full_max_drawdown_10bps": -0.1473497376065338,
+    "development_pass": true,
+    "confirmation_pass": false
+  },
+  "candidate_scorecard": [
+    {
+      "candidate": "baseline_weekly_maxir",
+      "description": "修正调度后的原版：四因子 maxIR、周频换仓",
+      "development_sharpe_0bps": 0.5858321579913062,
+      "development_sharpe_10bps": -0.06749203984653968,
+      "development_sharpe_25bps": -1.0195749965147773,
+      "development_cagr_10bps": -0.010484771186310082,
+      "development_max_drawdown_10bps": -0.3154003475378633,
+      "development_profitable_year_fraction": 0.4444444444444444,
+      "development_annual_turnover": 59.17821612349914,
+      "confirmation_sharpe_10bps": 0.6324885330057178,
+      "confirmation_sharpe_25bps": 0.2323366572490788,
+      "confirmation_cagr_10bps": 0.07069757203252314,
+      "confirmation_max_drawdown_10bps": -0.08718483661253884,
+      "full_sharpe_10bps": 0.10230607231151294,
+      "full_cagr_10bps": 0.005243675786795521,
+      "full_max_drawdown_10bps": -0.3154003475378633,
+      "development_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "monthly_maxir",
+      "description": "四因子 maxIR，组合改为月频以降低成本",
+      "development_sharpe_0bps": 1.0997314663214957,
+      "development_sharpe_10bps": 0.9201634788993116,
+      "development_sharpe_25bps": 0.6483694778818146,
+      "development_cagr_10bps": 0.08213445142161913,
+      "development_max_drawdown_10bps": -0.10705814783589751,
+      "development_profitable_year_fraction": 1.0,
+      "development_annual_turnover": 15.578902229845621,
+      "confirmation_sharpe_10bps": 0.5076179726190558,
+      "confirmation_sharpe_25bps": 0.37321097428367495,
+      "confirmation_cagr_10bps": 0.05432098882433922,
+      "confirmation_max_drawdown_10bps": -0.11522743611211061,
+      "full_sharpe_10bps": 0.813377565906769,
+      "full_cagr_10bps": 0.07651367092792238,
+      "full_max_drawdown_10bps": -0.13178381929955296,
+      "development_pass": true,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "monthly_positive_icir",
+      "description": "月频、仅正历史 ICIR 配权，禁止反押弱因子",
+      "development_sharpe_0bps": 1.1940566897236609,
+      "development_sharpe_10bps": 1.0247529961482675,
+      "development_sharpe_25bps": 0.7684948557447091,
+      "development_cagr_10bps": 0.09331666380229886,
+      "development_max_drawdown_10bps": -0.13830655897386357,
+      "development_profitable_year_fraction": 0.6666666666666666,
+      "development_annual_turnover": 14.750428816466549,
+      "confirmation_sharpe_10bps": 0.49848455548917653,
+      "confirmation_sharpe_25bps": 0.36207003501932317,
+      "confirmation_cagr_10bps": 0.05401559043998927,
+      "confirmation_max_drawdown_10bps": -0.11963890471836047,
+      "full_sharpe_10bps": 0.8883719126260793,
+      "full_cagr_10bps": 0.08534092910765034,
+      "full_max_drawdown_10bps": -0.1473497376065338,
+      "development_pass": true,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "momentum_monthly",
+      "description": "只保留证据最强的 12-1 动量，月频换仓",
+      "development_sharpe_0bps": 0.3442835678246548,
+      "development_sharpe_10bps": 0.25643821284260054,
+      "development_sharpe_25bps": 0.12470217826590702,
+      "development_cagr_10bps": 0.020446256977572075,
+      "development_max_drawdown_10bps": -0.194598718976285,
+      "development_profitable_year_fraction": 0.4444444444444444,
+      "development_annual_turnover": 7.708404802744426,
+      "confirmation_sharpe_10bps": 0.6606016852165804,
+      "confirmation_sharpe_25bps": 0.5671685771105626,
+      "confirmation_cagr_10bps": 0.07482096730475973,
+      "confirmation_max_drawdown_10bps": -0.0886818937241941,
+      "full_sharpe_10bps": 0.35032661160412754,
+      "full_cagr_10bps": 0.031096554439509205,
+      "full_max_drawdown_10bps": -0.194598718976285,
+      "development_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "momentum_buffered_weekly",
+      "description": "12-1 动量周频观察，20% 入选、35% 跌出缓冲",
+      "development_sharpe_0bps": 0.4788428843325527,
+      "development_sharpe_10bps": 0.39419049582394833,
+      "development_sharpe_25bps": 0.26708773916001494,
+      "development_cagr_10bps": 0.03265949098769694,
+      "development_max_drawdown_10bps": -0.12863654900911714,
+      "development_profitable_year_fraction": 0.4444444444444444,
+      "development_annual_turnover": 6.051457975986277,
+      "confirmation_sharpe_10bps": 0.26990930368557403,
+      "confirmation_sharpe_25bps": 0.18614799365684614,
+      "confirmation_cagr_10bps": 0.02593752959438711,
+      "confirmation_max_drawdown_10bps": -0.13982204168994838,
+      "full_sharpe_10bps": 0.36053000069162894,
+      "full_cagr_10bps": 0.03131158451694649,
+      "full_max_drawdown_10bps": -0.13982204168994794,
+      "development_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "momentum_lowvol_monthly",
+      "description": "12-1 动量与低波等权，月频换仓",
+      "development_sharpe_0bps": 0.0038933349333298405,
+      "development_sharpe_10bps": -0.13749244518299253,
+      "development_sharpe_25bps": -0.34766455237952465,
+      "development_cagr_10bps": -0.01648838857417989,
+      "development_max_drawdown_10bps": -0.2631504033341864,
+      "development_profitable_year_fraction": 0.2222222222222222,
+      "development_annual_turnover": 12.102915951972555,
+      "confirmation_sharpe_10bps": 0.8257363154967611,
+      "confirmation_sharpe_25bps": 0.6669986132915553,
+      "confirmation_cagr_10bps": 0.08724751322681223,
+      "confirmation_max_drawdown_10bps": -0.08437277135494659,
+      "full_sharpe_10bps": 0.08357361474026795,
+      "full_cagr_10bps": 0.003435075455946679,
+      "full_max_drawdown_10bps": -0.2631504033341864,
+      "development_pass": false,
+      "confirmation_pass": true
+    }
+  ],
+  "improvement_vs_baseline": {
+    "development_sharpe_10bps_delta": 1.0922450359948073,
+    "development_sharpe_25bps_delta": 1.7880698522594864,
+    "development_annual_turnover_delta": -44.42778730703259
+  },
+  "direction_rationale": "证据支持保留四因子结构、把组合再平衡从周频降到月频；纯 12-1 动量在开发期未通过。月频 maxIR 与月频正 ICIR 都通过开发门槛，但按开发期预选的正 ICIR 在确认期 Sharpe=0.498，略低于 0.50。配权方法没有被历史数据可靠区分，不能用确认期倒选 maxIR。",
+  "next_step": "冻结月频 maxIR 与月频正 ICIR 两个共同决赛方案，进行 6–12 个月前瞻纸面 A/B；期间不得修改因子、窗口、阈值或股票池。并行接入含退市证券的 PIT 历史成分、真实借券费；只有前瞻胜者通过同一门槛后，才选定唯一配权方法。",
+  "paired_newey_west_tests": {
+    "selected_minus_baseline_development": {
+      "observations": 2332,
+      "lags": 8,
+      "mean": 0.00039536659317130913,
+      "standard_error": 0.00011653441560982334,
+      "t_stat": 3.392702414152592,
+      "p_value": 0.0007036267812778782,
+      "bonferroni_comparisons": 5,
+      "bonferroni_p_value": 0.0035181339063893907
+    },
+    "positive_icir_minus_maxir_development": {
+      "observations": 2332,
+      "lags": 8,
+      "mean": 4.113338849916379e-05,
+      "standard_error": 5.947078511990637e-05,
+      "t_stat": 0.691657061803198,
+      "p_value": 0.48922159928339104
+    },
+    "positive_icir_minus_maxir_confirmation": {
+      "observations": 583,
+      "lags": 5,
+      "mean": -1.42210583273139e-07,
+      "standard_error": 0.00011460606513609863,
+      "t_stat": -0.0012408643740124841,
+      "p_value": 0.9990103589230981
+    }
+  },
+  "selected_engine_parity": {
+    "daily_return_correlation": 0.9999992483834776,
+    "final_equity_gap_pct": 0.18858074445317208
+  },
+  "selected_backtrader_diagnostics": {
+    "engine_version": "1.9.78.123",
+    "commission_bps": 5.0,
+    "slippage_bps": 5.0,
+    "order_count": 2512,
+    "rejected_order_count": 0
+  },
+  "evidence_fingerprints": {
+    "data_config_fingerprint": "e3dfe995d280e056c31a698a395eaa523f65d6b1cb6dcdd7192cd293d38581a2",
+    "data_cache_files": {
+      "open.parquet": {
+        "sha256": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+        "bytes": 967619
+      },
+      "high.parquet": {
+        "sha256": "0993682620704e8ad6ca166d41a1aa3b5b30c6b348562f216bdd45865a5a6922",
+        "bytes": 967966
+      },
+      "low.parquet": {
+        "sha256": "354c4af0fd1c0a8a22eb369d0918111cc99dbebdc10d45cebe15b17f1de268d0",
+        "bytes": 968067
+      },
+      "close.parquet": {
+        "sha256": "9556156b8e2c046f8a3891f922127a1dd19b005f4aab2b67470d3c39014e2115",
+        "bytes": 770782
+      },
+      "volume.parquet": {
+        "sha256": "ab5c48548c4cf5f49c8b942fcd49b5f7f45e9a735fa665456fc2401d77ab50d3",
+        "bytes": 757866
+      },
+      "benchmark.parquet": {
+        "sha256": "3ce2ca00ba98909d1fd52446c058fa35d14bfea9a18a50e7ebf93abf19804274",
+        "bytes": 56841
+      }
+    },
+    "base_config_sha256": "8d29777ebadffc6b3afd8363e85dab04e10cf4c49324e26e99308e9ca0e40adf",
+    "extension_config_sha256": "6505cc12ec632fab1878cca493e80aa53f25906d7bf34d404e035ee50e57dfd4"
+  },
+  "data_limitations": [
+    "current frozen universe creates survivorship and selection bias",
+    "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+    "delisting returns, borrow availability, and historical borrow fees are absent"
+  ]
+}

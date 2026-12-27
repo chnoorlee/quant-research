@@ -1,0 +1,449 @@
+{
+  "verdict": "BATCH_REJECT",
+  "live_ready": false,
+  "historical_survivor": false,
+  "selected_by_development_only": "sector_breadth_switch_6_of_9",
+  "protocol": {
+    "name": "sector_rotation_breadth_discovery_v1",
+    "status": "preregistered_before_download_and_run",
+    "frozen_at": "2026-08-08T17:37:40+08:00",
+    "development_start": "2003-01-02",
+    "development_end": "2018-12-31",
+    "validation_start": "2019-01-02",
+    "validation_end": "2022-12-30",
+    "confirmation_start": "2023-01-03",
+    "costs_bps_one_way": [
+      5.0,
+      10.0,
+      25.0
+    ],
+    "prior_global_trials": 17,
+    "selection_metric": "development_sharpe_25bps",
+    "target_gross_exposure": 0.98,
+    "sector_universe": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY"
+    ],
+    "risk_asset": "SPY",
+    "defensive_asset": "SHY",
+    "volatility_window_bars": 60,
+    "note": "所有公式、阈值和日期均在下载行业 ETF 数据前冻结。开发段可选择；验证与确认只否决。2% 现金缓冲用于费用和成交差异。",
+    "literature_basis": [
+      {
+        "doi": "10.1111/0022-1082.00146",
+        "use": "行业收益延续只用于提出固定的 12-1 与 6-1 相对动量假设。"
+      },
+      {
+        "doi": "10.3905/jwm.2007.674809",
+        "use": "长期均线过滤只用于事前定义风险开关。"
+      },
+      {
+        "doi": "10.1111/jofi.12513",
+        "use": "逆波动权重只用于事前控制候选内风险集中，不作为结果后调参。"
+      }
+    ],
+    "effective_development_start": "2003-08-01",
+    "actual_end": "2026-08-07",
+    "candidate_count": 5,
+    "global_trial_count": 22
+  },
+  "gates": {
+    "development": {
+      "min_sharpe_25bps": 0.65,
+      "min_annual_capm_alpha": 0.0,
+      "max_capm_alpha_bh_q_value": 0.1,
+      "max_global_bonferroni_p": 0.1,
+      "max_drawdown_pct_10bps": 25.0,
+      "max_annual_turnover": 8.0
+    },
+    "holdout": {
+      "min_sharpe_10bps": 0.5,
+      "min_cagr_10bps": 0.03,
+      "min_annual_capm_alpha": 0.0,
+      "max_drawdown_pct_10bps": 25.0
+    },
+    "batch": {
+      "max_pbo": 0.5,
+      "max_probability_selected_oos_loss": 0.5,
+      "min_engine_return_correlation": 0.98,
+      "max_engine_equity_gap_pct": 3.0,
+      "max_rejected_orders": 0
+    }
+  },
+  "candidate_scorecard": [
+    {
+      "candidate": "industry_momentum_12_1_top3",
+      "description": "九个长期行业 ETF 按 12-1 月收益排序，前三名按 60 日逆波动配置。",
+      "development_sharpe_10bps": 0.5506067770314875,
+      "development_sharpe_25bps": 0.49393219496681195,
+      "development_cagr_10bps": 0.08148682891710757,
+      "development_max_drawdown_10bps": -0.4251475996062861,
+      "development_annual_turnover": 6.267184539060069,
+      "development_average_cash_weight": 0.020000000000000014,
+      "development_capm_annual_alpha_25bps": 0.0033955479602005554,
+      "development_capm_beta_25bps": 0.8261894650348822,
+      "development_capm_alpha_t": 0.1896144264726344,
+      "development_capm_alpha_p": 0.8496212024955215,
+      "validation_sharpe_10bps": 0.8380022380183634,
+      "validation_cagr_10bps": 0.16845934542309515,
+      "validation_max_drawdown_10bps": -0.29282948451145163,
+      "validation_capm_annual_alpha_10bps": 0.052524389312974804,
+      "confirmation_sharpe_10bps": 1.1108943884626779,
+      "confirmation_cagr_10bps": 0.1603432600605743,
+      "confirmation_max_drawdown_10bps": -0.16446843261224542,
+      "confirmation_capm_annual_alpha_10bps": -0.01961925590646609,
+      "development_capm_alpha_bh_q": 0.8496212024955214,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "industry_momentum_6_1_top3",
+      "description": "九个长期行业 ETF 按 6-1 月收益排序，前三名按 60 日逆波动配置。",
+      "development_sharpe_10bps": 0.5192328497829622,
+      "development_sharpe_25bps": 0.4489193761026109,
+      "development_cagr_10bps": 0.0751780819589305,
+      "development_max_drawdown_10bps": -0.4804577261543673,
+      "development_annual_turnover": 7.767482852886824,
+      "development_average_cash_weight": 0.020000000000000025,
+      "development_capm_annual_alpha_25bps": -0.003881621357845499,
+      "development_capm_beta_25bps": 0.8154679282477736,
+      "development_capm_alpha_t": -0.219382882875111,
+      "development_capm_alpha_p": 0.8263633455825139,
+      "validation_sharpe_10bps": 0.771951188605121,
+      "validation_cagr_10bps": 0.15557374538552726,
+      "validation_max_drawdown_10bps": -0.33251522467717287,
+      "validation_capm_annual_alpha_10bps": 0.039661631552670745,
+      "confirmation_sharpe_10bps": 0.35977475270608317,
+      "confirmation_cagr_10bps": 0.04386083775795435,
+      "confirmation_max_drawdown_10bps": -0.20782421037240562,
+      "confirmation_capm_annual_alpha_10bps": -0.13379276882717378,
+      "development_capm_alpha_bh_q": 0.8496212024955214,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "industry_momentum_12_1_trend_filtered",
+      "description": "12-1 月前三行业仅在高于 200 日均线时持有，未分配部分转入 SHY。",
+      "development_sharpe_10bps": 0.655568034545827,
+      "development_sharpe_25bps": 0.5818051190890257,
+      "development_cagr_10bps": 0.08495467367517251,
+      "development_max_drawdown_10bps": -0.21029333876872802,
+      "development_annual_turnover": 6.660262818861118,
+      "development_average_cash_weight": 0.020000000000000014,
+      "development_capm_annual_alpha_25bps": 0.0315987067432703,
+      "development_capm_beta_25bps": 0.5132304816408252,
+      "development_capm_alpha_t": 1.2648064564143613,
+      "development_capm_alpha_p": 0.20601669747316767,
+      "validation_sharpe_10bps": 0.8478799410874565,
+      "validation_cagr_10bps": 0.12845444091894698,
+      "validation_max_drawdown_10bps": -0.16676050246783192,
+      "validation_capm_annual_alpha_10bps": 0.057040363232539644,
+      "confirmation_sharpe_10bps": 0.91095743467878,
+      "confirmation_cagr_10bps": 0.11839957773894416,
+      "confirmation_max_drawdown_10bps": -0.13486511093953923,
+      "confirmation_capm_annual_alpha_10bps": -0.03293798289782814,
+      "development_capm_alpha_bh_q": 0.3433611624552795,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": true,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "sector_breadth_switch_6_of_9",
+      "description": "至少六个行业高于 200 日均线时持有 SPY，否则持有 SHY。",
+      "development_sharpe_10bps": 0.7778244581829867,
+      "development_sharpe_25bps": 0.7412210349223799,
+      "development_cagr_10bps": 0.08404735698111221,
+      "development_max_drawdown_10bps": -0.22570439725250135,
+      "development_annual_turnover": 2.672589538778665,
+      "development_average_cash_weight": 0.020000000000000014,
+      "development_capm_annual_alpha_25bps": 0.04736848155496115,
+      "development_capm_beta_25bps": 0.36947829444736474,
+      "development_capm_alpha_t": 2.1864517597912587,
+      "development_capm_alpha_p": 0.028842122377449292,
+      "validation_sharpe_10bps": 0.30451814485411166,
+      "validation_cagr_10bps": 0.03002383509023354,
+      "validation_max_drawdown_10bps": -0.2567483397490975,
+      "validation_capm_annual_alpha_10bps": -0.006647163241492115,
+      "confirmation_sharpe_10bps": 1.3345978363662838,
+      "confirmation_cagr_10bps": 0.16109898879834006,
+      "confirmation_max_drawdown_10bps": -0.09840368936363719,
+      "confirmation_capm_annual_alpha_10bps": 0.024804965970626185,
+      "development_capm_alpha_bh_q": 0.14421061188724646,
+      "development_capm_alpha_global_bonferroni_p": 0.6345266923038844,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "breadth_scaled_industry_momentum",
+      "description": "12-1 月前三行业的风险仓位按高于 200 日均线的行业比例缩放，余额持有 SHY。",
+      "development_sharpe_10bps": 0.7599125927873183,
+      "development_sharpe_25bps": 0.66629647247827,
+      "development_cagr_10bps": 0.08381747422488872,
+      "development_max_drawdown_10bps": -0.15925639650574186,
+      "development_annual_turnover": 7.097512044415545,
+      "development_average_cash_weight": 0.020000000000000014,
+      "development_capm_annual_alpha_25bps": 0.0367880440660596,
+      "development_capm_beta_25bps": 0.41121571106669846,
+      "development_capm_alpha_t": 1.7329081595226699,
+      "development_capm_alpha_p": 0.08319146896451965,
+      "validation_sharpe_10bps": 0.750257372967069,
+      "validation_cagr_10bps": 0.0856812421378288,
+      "validation_max_drawdown_10bps": -0.10989866021443762,
+      "validation_capm_annual_alpha_10bps": 0.04061209219256479,
+      "confirmation_sharpe_10bps": 0.9667207953855902,
+      "confirmation_cagr_10bps": 0.10610437162742392,
+      "confirmation_max_drawdown_10bps": -0.11242967353473532,
+      "confirmation_capm_annual_alpha_10bps": -0.01802258333973169,
+      "development_capm_alpha_bh_q": 0.20797867241129914,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": true,
+      "confirmation_pass": false
+    }
+  ],
+  "batch_pbo": {
+    "pbo": 0.43253968253968256,
+    "combinations": 252,
+    "blocks": 10,
+    "candidate_count": 5,
+    "probability_selected_oos_loss": 0.0,
+    "median_selected_oos_period_sharpe": 0.04028154657434106,
+    "is_to_oos_slope": -0.8386012464908585
+  },
+  "selected_engine_parity": {
+    "daily_return_correlation": 0.999999380080988,
+    "final_equity_gap_pct": 0.19504479616271136
+  },
+  "selected_backtrader_diagnostics": {
+    "engine_version": "1.9.78.123",
+    "commission_bps": 2.0,
+    "slippage_bps": 3.0,
+    "order_count": 303,
+    "rejected_order_count": 0
+  },
+  "benchmarks": {
+    "development_spy": {
+      "start": "2003-08-01",
+      "end": "2018-12-31",
+      "bars": 3881,
+      "total_return": 2.426670141957185,
+      "cagr": 0.08325369154743378,
+      "annual_volatility": 0.1812266265090168,
+      "sharpe": 0.5318926797918663,
+      "sortino": 0.7505440177586711,
+      "max_drawdown": -0.5518944007418818,
+      "calmar": 0.15085076318136287,
+      "daily_var_95": -0.016777354943457556,
+      "daily_cvar_95": -0.02781002602735924,
+      "hit_rate": 0.5537147294848563,
+      "skew": 0.1586036863849395,
+      "excess_kurtosis": 16.869224651481805
+    },
+    "validation_spy": {
+      "start": "2019-01-02",
+      "end": "2022-12-30",
+      "bars": 1008,
+      "total_return": 0.6355857151983049,
+      "cagr": 0.13088469682492843,
+      "annual_volatility": 0.22527229648822678,
+      "sharpe": 0.6593308817376199,
+      "sortino": 0.914820552108129,
+      "max_drawdown": -0.33717262742331966,
+      "calmar": 0.3881830438762246,
+      "daily_var_95": -0.0212465349098666,
+      "daily_cvar_95": -0.03495156859126496,
+      "hit_rate": 0.5471698113207547,
+      "skew": -0.5471579252469168,
+      "excess_kurtosis": 10.618286317319239
+    },
+    "confirmation_spy": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 1.1146192419439571,
+      "cagr": 0.23271616864633216,
+      "annual_volatility": 0.15114741125889025,
+      "sharpe": 1.4599045476336452,
+      "sortino": 2.197380040378224,
+      "max_drawdown": -0.18755226260622682,
+      "calmar": 1.2408070444606083,
+      "daily_var_95": -0.014351225692951702,
+      "daily_cvar_95": -0.020546374048894374,
+      "hit_rate": 0.5682574916759157,
+      "skew": 0.7816012450771465,
+      "excess_kurtosis": 18.425894701093036
+    },
+    "development_sector_equal_weight": {
+      "start": "2003-08-01",
+      "end": "2018-12-31",
+      "bars": 3881,
+      "total_return": 2.9229097114081566,
+      "cagr": 0.09280835804549747,
+      "annual_volatility": 0.1754126423340169,
+      "sharpe": 0.5938669034963704,
+      "sortino": 0.8324471361470287,
+      "max_drawdown": -0.5253053955171361,
+      "calmar": 0.17667505195550567,
+      "daily_var_95": -0.016479937138353704,
+      "daily_cvar_95": -0.02718529459327322,
+      "hit_rate": 0.5565575882504509,
+      "skew": -0.1536272702335405,
+      "excess_kurtosis": 11.9199085934548
+    },
+    "validation_sector_equal_weight": {
+      "start": "2019-01-02",
+      "end": "2022-12-30",
+      "bars": 1008,
+      "total_return": 0.7350851870250263,
+      "cagr": 0.1477048067284239,
+      "annual_volatility": 0.22382301390440804,
+      "sharpe": 0.7281950896373525,
+      "sortino": 1.0145759434778978,
+      "max_drawdown": -0.3690663790882235,
+      "calmar": 0.4002120352802871,
+      "daily_var_95": -0.020290021626480744,
+      "daily_cvar_95": -0.03398392054658643,
+      "hit_rate": 0.5615079365079365,
+      "skew": -0.5737046305618938,
+      "excess_kurtosis": 14.505914076934204
+    },
+    "confirmation_sector_equal_weight": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 0.7215202288889893,
+      "cagr": 0.16388194779961962,
+      "annual_volatility": 0.12565575246142124,
+      "sharpe": 1.2708105613047551,
+      "sortino": 1.8690190736335819,
+      "max_drawdown": -0.15610874390563267,
+      "calmar": 1.0497935202059265,
+      "daily_var_95": -0.01172849133006371,
+      "daily_cvar_95": -0.016943219589888,
+      "hit_rate": 0.5543237250554324,
+      "skew": 0.1678857918793939,
+      "excess_kurtosis": 14.327399921235742
+    }
+  },
+  "decision_rationale": "开发期预选的 sector_breadth_switch_6_of_9 未通过完整证据链：development, validation。不得根据验证或确认结果改选本批其他公式。",
+  "next_step": "冻结本批失败；后续研究必须转向可审计连续期货、PIT 宏观或期权数据，不能继续在相同行业 ETF 历史上更换回看窗口。",
+  "data_manifest": {
+    "provider": "yfinance",
+    "yfinance_version": "1.5.2",
+    "downloaded_at_utc": "2026-08-08T09:44:10.766620+00:00",
+    "requested_start": "1998-12-01",
+    "requested_end_exclusive": "2026-08-09",
+    "actual_start": "2002-07-30",
+    "actual_end": "2026-08-07",
+    "requested_symbols": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY",
+      "SPY",
+      "SHY"
+    ],
+    "included_symbols": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY",
+      "SPY",
+      "SHY"
+    ],
+    "dropped_symbols": [],
+    "benchmark": "SPY",
+    "bars": 6045,
+    "config_fingerprint": "2cc085bc1bc1e781aa1bf75e07d37d86b6e9394e213788c0ea7c0ebc87c2db0b",
+    "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+    "known_limitations": [
+      "current frozen universe creates survivorship and selection bias",
+      "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+      "delisting returns, borrow availability, and historical borrow fees are absent"
+    ],
+    "cache_files": {
+      "open.parquet": {
+        "sha256": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+        "bytes": 699031
+      },
+      "high.parquet": {
+        "sha256": "0f7097bbf3bd9e3e8b5ed41b5f8fd3a3afe2e81161f664c3b65a09aa140cc536",
+        "bytes": 696982
+      },
+      "low.parquet": {
+        "sha256": "45d36ae0a8dd0301c5b9c68f4887dbb072b6f13e523c6bdf19367477dbb48cf8",
+        "bytes": 697374
+      },
+      "close.parquet": {
+        "sha256": "bbc3e5916f86cb8f96ac8d008133ca81e3a3687b58e77e78e5991659519bb960",
+        "bytes": 526076
+      },
+      "volume.parquet": {
+        "sha256": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b",
+        "bytes": 523352
+      },
+      "benchmark.parquet": {
+        "sha256": "7f55b18768c4d7f87c1e0a4168cb05387d2ed88e07d8879ea3f5f27107fd056e",
+        "bytes": 100109
+      }
+    }
+  },
+  "evidence_fingerprints": {
+    "config_sha256": "2ed2b825c5d4402f2a6cff5992718e7d4d1a18a0b3352935884192182e49f50e",
+    "data_cache_files": {
+      "open.parquet": {
+        "sha256": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+        "bytes": 699031
+      },
+      "high.parquet": {
+        "sha256": "0f7097bbf3bd9e3e8b5ed41b5f8fd3a3afe2e81161f664c3b65a09aa140cc536",
+        "bytes": 696982
+      },
+      "low.parquet": {
+        "sha256": "45d36ae0a8dd0301c5b9c68f4887dbb072b6f13e523c6bdf19367477dbb48cf8",
+        "bytes": 697374
+      },
+      "close.parquet": {
+        "sha256": "bbc3e5916f86cb8f96ac8d008133ca81e3a3687b58e77e78e5991659519bb960",
+        "bytes": 526076
+      },
+      "volume.parquet": {
+        "sha256": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b",
+        "bytes": 523352
+      },
+      "benchmark.parquet": {
+        "sha256": "7f55b18768c4d7f87c1e0a4168cb05387d2ed88e07d8879ea3f5f27107fd056e",
+        "bytes": 100109
+      }
+    }
+  },
+  "production_blockers": [
+    "no untouched 252-day prospective record",
+    "Yahoo data may be revised or backfilled",
+    "no independent vendor replay",
+    "no broker fill and cash-yield replay"
+  ]
+}

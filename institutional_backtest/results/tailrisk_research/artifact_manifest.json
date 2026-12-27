@@ -1,0 +1,26 @@
+{
+  "candidate_scorecard.csv": {
+    "sha256": "db08b5666cf290fd568403d6e3710c6388763cb61e9532a35e79dc0da04df006",
+    "bytes": 3249
+  },
+  "development_candidate_returns_25bps.csv": {
+    "sha256": "72770e41be79840696cb6392f8d14d6a59765a9d23a1e2f30f05682b88f45d9d",
+    "bytes": 328721
+  },
+  "selected_vs_benchmarks_equity.csv": {
+    "sha256": "0fc51283fb7a35409a0a59f1d76d14a2731cd838ea4dd5b47f7dc43e6705aa70",
+    "bytes": 314392
+  },
+  "tailrisk_dashboard.png": {
+    "sha256": "a9406f07facc9efff70b333f56f9228a6a1eec90e6fda9fd0ba922c879c73c4a",
+    "bytes": 232674
+  },
+  "tailrisk_report.json": {
+    "sha256": "41567c4b51ffdca0dc4062021d368b017f1287db8a8f8b0f3eae6a5905fc370f",
+    "bytes": 19262
+  },
+  "tailrisk_report.md": {
+    "sha256": "7f759470813e1025745f333b57d3934ef43cdae1a36a35823a1da18d16c8f48a",
+    "bytes": 2535
+  }
+}

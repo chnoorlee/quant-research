@@ -1,0 +1,43 @@
+protocol:
+  name: monthly_multifactor_prospective_ab_v1
+  status: frozen_not_started
+  earliest_start: "2026-08-10"
+  interim_min_trading_days: 126
+  final_min_trading_days: 252
+  rule: "开始后不得修改因子、窗口、配权、换仓频率、股票池或门槛"
+
+shared_contract:
+  factors: [rev_5, mom_12_1, lowvol_20, illiq_20]
+  factor_rebalance_bars: 21
+  portfolio_rebalance_bars: 21
+  tail_fraction: 0.20
+  rank_exit_fraction: 0.20
+  gross_exposure: 1.00
+  signal_time: close
+  fill_time: next_open
+  shadow_cost_bps_one_way: [10.0, 25.0]
+
+arms:
+  monthly_maxir:
+    factor_weighting: maxir
+    maxir_shrinkage: 0.30
+  monthly_positive_icir:
+    factor_weighting: positive_icir
+
+required_new_data:
+  - daily immutable OHLCV snapshot and source hash
+  - historical constituent membership including delisted securities
+  - locate availability and realized borrow fee for each short
+  - rejected orders, fills, slippage, commissions and corporate actions
+
+final_gates_each_arm:
+  min_net_sharpe_10bps: 0.50
+  min_net_sharpe_25bps: 0.00
+  max_drawdown_pct_10bps: 25.0
+  min_profitable_month_fraction: 0.55
+  max_backtrader_vectorbt_equity_gap_pct: 3.0
+
+selection:
+  primary: higher_net_sharpe_25bps
+  tie_breaker: lower_realized_turnover
+  no_selection_before_final_min_trading_days: true

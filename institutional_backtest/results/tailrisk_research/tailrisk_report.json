@@ -1,0 +1,458 @@
+{
+  "verdict": "BATCH_REJECT",
+  "live_ready": false,
+  "historical_survivor": false,
+  "selected_by_development_only": "joint_extreme_tail_guard",
+  "protocol": {
+    "name": "cboe_tailrisk_discovery_v1",
+    "status": "preregistered_before_signal_download_and_run",
+    "frozen_at": "2026-08-08T19:06:39+08:00",
+    "development_start": "2008-01-02",
+    "development_end": "2018-12-31",
+    "validation_start": "2019-01-02",
+    "validation_end": "2022-12-30",
+    "confirmation_start": "2023-01-03",
+    "costs_bps_one_way": [
+      5.0,
+      10.0,
+      25.0
+    ],
+    "prior_global_trials": 32,
+    "selection_metric": "development_sharpe_25bps",
+    "target_gross_exposure": 0.98,
+    "risk_asset": "SPY",
+    "defensive_asset": "SHY",
+    "signal_assets_are_never_traded": [
+      "SKEW",
+      "VVIX"
+    ],
+    "signal_close_to_execution_lag_sessions": 1,
+    "target_emission": "on_regime_change_and_first_valid_day",
+    "note": "SKEW/VVIX 仅作为 Cboe 官方收盘信号，21 日平滑后以 252 日总体标准差 z-score 判定；所有目标只在下一交易日开盘执行。候选、方向、阈值、日期与门槛在下载历史 CSV 前冻结。",
+    "amendments": [
+      {
+        "at": "2026-08-08T19:13:47+08:00",
+        "scope": "post_download_series_value_column_alias_before_signal_parsing",
+        "original_frozen_config_sha256": "109314c55b620094976e00bb1031b2890c9c17a6e20579d99431ad60447f4f2b",
+        "detail": "首次 Cboe 解析在 SKEW 表头校验处中止；只读取两份 CSV 首行，确认官方字段分别为 DATE,SKEW 与 DATE,VVIX。仅将每个系列的 value column 显式映射；未解析历史值、生成信号或运行回测，候选、方向、阈值、窗口、日期和门槛未改变。"
+      }
+    ],
+    "literature_basis": [
+      {
+        "url": "https://www.cboe.com/us/indices/dashboard/skew/",
+        "use": "Cboe SKEW 的官方定义与历史数据来源。"
+      },
+      {
+        "url": "https://www.cboe.com/us/indices/dashboard/vvix/",
+        "use": "Cboe VVIX 的官方定义与历史数据来源。"
+      },
+      {
+        "doi": "10.1016/j.jfineco.2012.07.002",
+        "use": "市场偏度风险只用于提出高/低 SKEW 两个事前方向，不外推横截面结论。"
+      },
+      {
+        "doi": "10.1093/rapstu/rax019",
+        "use": "波动率的波动率只用于提出高/低 VVIX 两个事前方向。"
+      }
+    ],
+    "effective_development_start": "2008-01-02",
+    "actual_end": "2026-08-07",
+    "candidate_count": 5,
+    "global_trial_count": 37
+  },
+  "gates": {
+    "development": {
+      "min_sharpe_25bps": 0.65,
+      "min_annual_capm_alpha": 0.0,
+      "max_capm_alpha_bh_q_value": 0.1,
+      "max_global_bonferroni_p": 0.1,
+      "max_drawdown_pct_10bps": 25.0,
+      "max_annual_turnover": 20.0
+    },
+    "holdout": {
+      "min_sharpe_10bps": 0.5,
+      "min_cagr_10bps": 0.03,
+      "min_annual_capm_alpha": 0.0,
+      "max_drawdown_pct_10bps": 25.0
+    },
+    "batch": {
+      "max_pbo": 0.5,
+      "max_probability_selected_oos_loss": 0.5,
+      "min_engine_return_correlation": 0.98,
+      "max_engine_equity_gap_pct": 3.0,
+      "max_rejected_orders": 0
+    }
+  },
+  "candidate_scorecard": [
+    {
+      "candidate": "skew_high_premium",
+      "description": "平滑 SKEW z-score 非负时持有 SPY，否则持有 SHY，检验高尾部风险定价补偿。",
+      "development_sharpe_10bps": 0.18251819715027887,
+      "development_sharpe_25bps": 0.07739582706317881,
+      "development_cagr_10bps": 0.015765409852358303,
+      "development_max_drawdown_10bps": -0.31086401954078124,
+      "development_annual_turnover": 9.632242686890574,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.03070330066947039,
+      "development_capm_beta_25bps": 0.46176409828290166,
+      "development_capm_alpha_t": -1.0637257483160836,
+      "development_capm_alpha_p": 0.2875457769302131,
+      "validation_sharpe_10bps": 0.2500102583713637,
+      "validation_cagr_10bps": 0.02679188444749081,
+      "validation_max_drawdown_10bps": -0.3317891338029333,
+      "validation_capm_annual_alpha_10bps": -0.03379326396399031,
+      "confirmation_sharpe_10bps": 0.8793310922753338,
+      "confirmation_cagr_10bps": 0.08653587200722157,
+      "confirmation_max_drawdown_10bps": -0.1097808299649744,
+      "confirmation_capm_annual_alpha_10bps": -0.0070241792592650775,
+      "development_capm_alpha_bh_q": 0.7188644423255328,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "skew_low_stress",
+      "description": "平滑 SKEW z-score 非正时持有 SPY，否则持有 SHY，检验低尾部压力防御方向。",
+      "development_sharpe_10bps": 0.39879474316002705,
+      "development_sharpe_25bps": 0.29585980087917524,
+      "development_cagr_10bps": 0.047478602153119276,
+      "development_max_drawdown_10bps": -0.342784017701781,
+      "development_annual_turnover": 9.632242686890574,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.0025810366275173897,
+      "development_capm_beta_25bps": 0.4980266614053301,
+      "development_capm_alpha_t": -0.09174370468855611,
+      "development_capm_alpha_p": 0.9269083135706098,
+      "validation_sharpe_10bps": 0.645955468420359,
+      "validation_cagr_10bps": 0.09254279208078864,
+      "validation_max_drawdown_10bps": -0.23221999982126507,
+      "validation_capm_annual_alpha_10bps": 0.02794322182759064,
+      "confirmation_sharpe_10bps": 1.2870330291320955,
+      "confirmation_cagr_10bps": 0.14887922032118905,
+      "confirmation_max_drawdown_10bps": -0.13481852157083551,
+      "confirmation_capm_annual_alpha_10bps": 0.023399765504648694,
+      "development_capm_alpha_bh_q": 0.9269083135706098,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": true,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "vvix_high_premium",
+      "description": "平滑 VVIX z-score 非负时持有 SPY，否则持有 SHY，检验高波动率不确定性补偿。",
+      "development_sharpe_10bps": 0.19355102163271254,
+      "development_sharpe_25bps": 0.11751978773395502,
+      "development_cagr_10bps": 0.018427556994303318,
+      "development_max_drawdown_10bps": -0.4010532180728136,
+      "development_annual_turnover": 8.205243770314192,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.039006479618103794,
+      "development_capm_beta_25bps": 0.6484137743456353,
+      "development_capm_alpha_t": -1.5316637419044947,
+      "development_capm_alpha_p": 0.12571974960988247,
+      "validation_sharpe_10bps": 0.48985180479256585,
+      "validation_cagr_10bps": 0.0737738927614604,
+      "validation_max_drawdown_10bps": -0.3315266474915277,
+      "validation_capm_annual_alpha_10bps": -0.007490258442922226,
+      "confirmation_sharpe_10bps": 1.0955812771961548,
+      "confirmation_cagr_10bps": 0.1342390043047741,
+      "confirmation_max_drawdown_10bps": -0.18421240838258857,
+      "confirmation_capm_annual_alpha_10bps": -0.010621821446185795,
+      "development_capm_alpha_bh_q": 0.6285987480494124,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "vvix_low_stress",
+      "description": "平滑 VVIX z-score 非正时持有 SPY，否则持有 SHY，检验低波动率不确定性防御方向。",
+      "development_sharpe_10bps": 0.46797352830004757,
+      "development_sharpe_25bps": 0.3582558706633936,
+      "development_cagr_10bps": 0.0478108476269663,
+      "development_max_drawdown_10bps": -0.2153363267065026,
+      "development_annual_turnover": 8.205243770314192,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": 0.01290419823827517,
+      "development_capm_beta_25bps": 0.31356699937396865,
+      "development_capm_alpha_t": 0.5048821417082108,
+      "development_capm_alpha_p": 0.6136818242688244,
+      "validation_sharpe_10bps": 0.290850932626841,
+      "validation_cagr_10bps": 0.03016564398980459,
+      "validation_max_drawdown_10bps": -0.24168648473530818,
+      "validation_capm_annual_alpha_10bps": -0.012088990517689732,
+      "confirmation_sharpe_10bps": 1.165432763166187,
+      "confirmation_cagr_10bps": 0.10283907122392555,
+      "confirmation_max_drawdown_10bps": -0.12846244391375494,
+      "confirmation_capm_annual_alpha_10bps": 0.02905234641945904,
+      "development_capm_alpha_bh_q": 0.7671022803360306,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": true
+    },
+    {
+      "candidate": "joint_extreme_tail_guard",
+      "description": "仅当 SKEW 与 VVIX 平滑 z-score 同时达到 +1 时转 SHY，其余时间持有 SPY。",
+      "development_sharpe_10bps": 0.5050541574910821,
+      "development_sharpe_25bps": 0.48088314088979356,
+      "development_cagr_10bps": 0.07775134776753578,
+      "development_max_drawdown_10bps": -0.4794670246900252,
+      "development_annual_turnover": 2.853997833152763,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": 0.01323176450527869,
+      "development_capm_beta_25bps": 0.8238727796631176,
+      "development_capm_alpha_t": 0.6956955545213571,
+      "development_capm_alpha_p": 0.4866779345659601,
+      "validation_sharpe_10bps": 0.8528058486401626,
+      "validation_cagr_10bps": 0.16983315975406277,
+      "validation_max_drawdown_10bps": -0.24088471055543714,
+      "validation_capm_annual_alpha_10bps": 0.047886461961421024,
+      "confirmation_sharpe_10bps": 1.2347420275304415,
+      "confirmation_cagr_10bps": 0.1837106721170374,
+      "confirmation_max_drawdown_10bps": -0.20483147966273907,
+      "confirmation_capm_annual_alpha_10bps": -0.027434735152359318,
+      "development_capm_alpha_bh_q": 0.7671022803360306,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": true,
+      "confirmation_pass": false
+    }
+  ],
+  "batch_pbo": {
+    "pbo": 0.43253968253968256,
+    "combinations": 252,
+    "blocks": 10,
+    "candidate_count": 5,
+    "probability_selected_oos_loss": 0.1626984126984127,
+    "median_selected_oos_period_sharpe": 0.01700707614906361,
+    "is_to_oos_slope": -0.6735295533383735
+  },
+  "selected_engine_parity": {
+    "daily_return_correlation": 0.9999993092295298,
+    "final_equity_gap_pct": 0.27828025259747385
+  },
+  "selected_backtrader_diagnostics": {
+    "engine_version": "1.9.78.123",
+    "commission_bps": 2.0,
+    "slippage_bps": 3.0,
+    "order_count": 67,
+    "rejected_order_count": 0
+  },
+  "benchmarks": {
+    "development_spy": {
+      "start": "2008-01-02",
+      "end": "2018-12-31",
+      "bars": 2769,
+      "total_return": 1.1468251436133468,
+      "cagr": 0.07200303173168221,
+      "annual_volatility": 0.20062634426237086,
+      "sharpe": 0.44681744215388336,
+      "sortino": 0.6307185537260461,
+      "max_drawdown": -0.5187375637641736,
+      "calmar": 0.13880435264644908,
+      "daily_var_95": -0.019040630529011615,
+      "daily_cvar_95": -0.031117946683880765,
+      "hit_rate": 0.5491119971003987,
+      "skew": 0.19937112959383646,
+      "excess_kurtosis": 15.30725690172077
+    },
+    "validation_spy": {
+      "start": "2019-01-02",
+      "end": "2022-12-30",
+      "bars": 1008,
+      "total_return": 0.6355859384544218,
+      "cagr": 0.1308847354161362,
+      "annual_volatility": 0.2252725111958591,
+      "sharpe": 0.6593306234915092,
+      "sortino": 0.9148199576031179,
+      "max_drawdown": -0.33717269301235475,
+      "calmar": 0.38818308281964076,
+      "daily_var_95": -0.021247004169316075,
+      "daily_cvar_95": -0.03495160008833726,
+      "hit_rate": 0.5471698113207547,
+      "skew": -0.547160172234223,
+      "excess_kurtosis": 10.618256522568167
+    },
+    "confirmation_spy": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 1.1146192419439593,
+      "cagr": 0.2327161686463326,
+      "annual_volatility": 0.15114735029171197,
+      "sharpe": 1.4599050724099976,
+      "sortino": 2.197382012035136,
+      "max_drawdown": -0.18755226260622682,
+      "calmar": 1.2408070444606107,
+      "daily_var_95": -0.014351438053086535,
+      "daily_cvar_95": -0.020546379297005334,
+      "hit_rate": 0.5682574916759157,
+      "skew": 0.7816093866620096,
+      "excess_kurtosis": 18.42599032592605
+    },
+    "confirmation_balanced": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 0.5683879949847057,
+      "cagr": 0.13398063134921934,
+      "annual_volatility": 0.07632612234058707,
+      "sharpe": 1.6857561556313196,
+      "sortino": 2.5770455409890904,
+      "max_drawdown": -0.09138553843639752,
+      "calmar": 1.466103211094687,
+      "daily_var_95": -0.007063306225825927,
+      "daily_cvar_95": -0.010166576310639261,
+      "hit_rate": 0.5687361419068736,
+      "skew": 0.7563002372728217,
+      "excess_kurtosis": 17.18167762111287
+    }
+  },
+  "decision_rationale": "开发期预选的 joint_extreme_tail_guard 未通过完整证据链：development, confirmation。不得用留出期表现改选本批其他 SKEW/VVIX 方向。",
+  "next_step": "冻结本批失败；下一轮转向具有真实发布时间戳的 PIT 宏观数据或可审计连续期货，不能继续调整本批平滑期和阈值。",
+  "market_data_manifest": {
+    "provider": "yfinance",
+    "yfinance_version": "1.5.2",
+    "downloaded_at_utc": "2026-08-08T11:12:35.408327+00:00",
+    "requested_start": "2007-01-01",
+    "requested_end_exclusive": "2026-08-09",
+    "actual_start": "2007-01-03",
+    "actual_end": "2026-08-07",
+    "requested_symbols": [
+      "SPY",
+      "SHY"
+    ],
+    "included_symbols": [
+      "SPY",
+      "SHY"
+    ],
+    "dropped_symbols": [],
+    "benchmark": "SPY",
+    "bars": 4930,
+    "config_fingerprint": "0a291ade894639725db27b1ce007aa1fe03aad90a10185880f38c7e0910c07f1",
+    "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+    "known_limitations": [
+      "current frozen universe creates survivorship and selection bias",
+      "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+      "delisting returns, borrow availability, and historical borrow fees are absent"
+    ],
+    "cache_files": {
+      "open.parquet": {
+        "sha256": "07fa602de9893e5604cebbdbaa1aed0146d4a5f7805e5c0824fcedae4f697e24",
+        "bytes": 139871
+      },
+      "high.parquet": {
+        "sha256": "30639eaaa1bd0193cc6c1ff50fe45e5f9003209628adf29420e87231facfcfd5",
+        "bytes": 138575
+      },
+      "low.parquet": {
+        "sha256": "f6bc81c893277da26464b4477c80d59291fe2cff3caf47d1acb7de4182b2bcdb",
+        "bytes": 138791
+      },
+      "close.parquet": {
+        "sha256": "59de1768fc78108b151e962e6302110eaf4996f202213ef81a23ef9b963edb5f",
+        "bytes": 117963
+      },
+      "volume.parquet": {
+        "sha256": "8df3d7ca297f521d0e488b6b9d3f5e174732eeec324892226733f0a6aa369b07",
+        "bytes": 115951
+      },
+      "benchmark.parquet": {
+        "sha256": "0476545c9b206fbeb32203b6c3d84050df6fd7e8c346297bb5a8383d38404312",
+        "bytes": 82203
+      }
+    }
+  },
+  "signal_data_manifest": {
+    "provider": "Cboe Global Indices",
+    "downloaded_at_utc": "2026-08-08T11:15:19.149106+00:00",
+    "config_fingerprint": "746d079a3cfdef44e2afabee4a6beeb344cd933dde93189e3544ab92807fc082",
+    "signal_observation": "official_daily_close",
+    "maximum_forward_fill_sessions": 0,
+    "common_start": "2006-03-06",
+    "common_end": "2026-08-07",
+    "common_observations": 5073,
+    "series": {
+      "SKEW": {
+        "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SKEW_History.csv",
+        "first_date": "1990-01-02",
+        "last_date": "2026-08-07",
+        "observations": 9201,
+        "value_column": "SKEW"
+      },
+      "VVIX": {
+        "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
+        "first_date": "2006-03-06",
+        "last_date": "2026-08-07",
+        "observations": 5078,
+        "value_column": "VVIX"
+      }
+    },
+    "cache_files": {
+      "SKEW.csv": {
+        "sha256": "0283795bda485fa34fc0799a96c7f81e66d4b07bea159119cabb1704f67d36a2",
+        "bytes": 202432
+      },
+      "VVIX.csv": {
+        "sha256": "6b22a667d1c3b82e84b395c4a41f014cc93f1ed4555bd291c9f99c57370c736f",
+        "bytes": 108078
+      },
+      "signals.parquet": {
+        "sha256": "4cfe4c5afbe8b27236ba510229b56486ff92731fff5d0bbd1dc2e0b50a249ab1",
+        "bytes": 93642
+      }
+    }
+  },
+  "evidence_fingerprints": {
+    "config_sha256": "05b8ff13798d4a1b3c413e92bf657b16a5c1abe1de4a8f98ce6957c2e18f9410",
+    "market_cache_files": {
+      "open.parquet": {
+        "sha256": "07fa602de9893e5604cebbdbaa1aed0146d4a5f7805e5c0824fcedae4f697e24",
+        "bytes": 139871
+      },
+      "high.parquet": {
+        "sha256": "30639eaaa1bd0193cc6c1ff50fe45e5f9003209628adf29420e87231facfcfd5",
+        "bytes": 138575
+      },
+      "low.parquet": {
+        "sha256": "f6bc81c893277da26464b4477c80d59291fe2cff3caf47d1acb7de4182b2bcdb",
+        "bytes": 138791
+      },
+      "close.parquet": {
+        "sha256": "59de1768fc78108b151e962e6302110eaf4996f202213ef81a23ef9b963edb5f",
+        "bytes": 117963
+      },
+      "volume.parquet": {
+        "sha256": "8df3d7ca297f521d0e488b6b9d3f5e174732eeec324892226733f0a6aa369b07",
+        "bytes": 115951
+      },
+      "benchmark.parquet": {
+        "sha256": "0476545c9b206fbeb32203b6c3d84050df6fd7e8c346297bb5a8383d38404312",
+        "bytes": 82203
+      }
+    },
+    "signal_cache_files": {
+      "SKEW.csv": {
+        "sha256": "0283795bda485fa34fc0799a96c7f81e66d4b07bea159119cabb1704f67d36a2",
+        "bytes": 202432
+      },
+      "VVIX.csv": {
+        "sha256": "6b22a667d1c3b82e84b395c4a41f014cc93f1ed4555bd291c9f99c57370c736f",
+        "bytes": 108078
+      },
+      "signals.parquet": {
+        "sha256": "4cfe4c5afbe8b27236ba510229b56486ff92731fff5d0bbd1dc2e0b50a249ab1",
+        "bytes": 93642
+      }
+    }
+  },
+  "production_blockers": [
+    "no untouched 252-day prospective record",
+    "calendar holdouts were previously observed under other mechanisms",
+    "Cboe and Yahoo historical files can be corrected after publication",
+    "no immutable row-level publication timestamp archive",
+    "no independent execution-price vendor or broker-fill replay"
+  ]
+}

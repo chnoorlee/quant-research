@@ -1,0 +1,189 @@
+project:
+  name: cftc_financial_futures_positioning_alpha_v1
+  seed: 20260808
+
+data:
+  provider: yfinance
+  start: "2010-01-01"
+  end_exclusive: "2026-08-09"
+  benchmark: SPY
+  min_history_bars: 3000
+  min_assets: 3
+  cache_dir: positioning_market_cache
+  universe: [SPY, IEF, SHY]
+
+external_signals:
+  provider: CFTC Traders in Financial Futures Futures Only
+  documentation_url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm"
+  release_schedule_url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
+  archive_url_template: "https://www.cftc.gov/files/dea/history/fut_fin_txt_{year}.zip"
+  years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+  cache_dir: positioning_signal_cache
+  maximum_archive_bytes: 20000000
+  maximum_uncompressed_member_bytes: 150000000
+  required_columns:
+    - Market_and_Exchange_Names
+    - CFTC_Contract_Market_Code
+    - Open_Interest_All
+    - Dealer_Positions_Long_All
+    - Dealer_Positions_Short_All
+    - Asset_Mgr_Positions_Long_All
+    - Asset_Mgr_Positions_Short_All
+    - Lev_Money_Positions_Long_All
+    - Lev_Money_Positions_Short_All
+  report_date_column_aliases:
+    - Report_Date_as_YYYY-MM-DD
+    - Report_Date_as_MM_DD_YYYY
+  contracts:
+    equity:
+      cftc_contract_market_code: 13874A
+      expected_name_regex: "^E-MINI S&P 500( STOCK INDEX)? - CHICAGO MERCANTILE EXCHANGE$"
+    treasury_10y:
+      cftc_contract_market_code: "043602"
+      expected_name_regex: "^(10-YEAR U.S. TREASURY NOTES|UST 10Y NOTE) - CHICAGO BOARD OF TRADE$"
+  normalization: net_positions_divided_by_open_interest
+  rolling_zscore_window_reports: 156
+  rolling_zscore_min_reports: 104
+  rolling_zscore_ddof: 0
+  maximum_asof_gap_calendar_days: 21
+
+# 共享加载器兼容字段；实际策略由 protocol/candidates 唯一决定。
+strategy:
+  factors: [mom_12_1]
+  factor_weighting: equal
+  winsor_quantile: 0.01
+  beta_window: 60
+  size_window: 20
+  min_ic_history: 252
+  factor_rebalance_bars: 21
+  portfolio_rebalance_bars: 1
+  maxir_shrinkage: 0.30
+  tail_fraction: 0.20
+  rank_exit_fraction: 0.20
+  gross_exposure: 0.98
+
+execution:
+  initial_cash: 1000000.0
+  commission_bps: 2.0
+  slippage_bps: 3.0
+  short_borrow_annual: 0.0
+  signal_time: published_after_report_date
+  fill_time: first_market_open_on_or_after_eligible_date
+
+validation:
+  train_fraction: 0.60
+  validation_fraction: 0.20
+  test_fraction: 0.20
+
+protocol:
+  name: cftc_financial_positioning_discovery_v1
+  status: preregistered_before_cftc_archive_or_market_download
+  frozen_at: "2026-08-08T18:34:05+08:00"
+  development_start: "2010-01-04"
+  development_end: "2018-12-31"
+  validation_start: "2019-01-02"
+  validation_end: "2022-12-30"
+  confirmation_start: "2023-01-03"
+  costs_bps_one_way: [5.0, 10.0, 25.0]
+  prior_global_trials: 27
+  selection_metric: development_sharpe_25bps
+  target_gross_exposure: 0.98
+  equity_asset: SPY
+  duration_asset: IEF
+  defensive_asset: SHY
+  publication_lag_calendar_days: 42
+  eligible_date_rule: report_date_plus_calendar_lag
+  execution_date_rule: first_market_session_on_or_after_eligible_date
+  target_emission: on_regime_change_and_first_valid_event
+  signal_assets_are_never_traded: [CFTC_EQUITY_TFF, CFTC_TREASURY_10Y_TFF]
+  note: "CFTC 报告通常于周五 15:30 ET 发布并反映前周二持仓；为覆盖节假日和历史延迟，所有报告统一延后 42 个日历日，再于不早于 eligible date 的首个市场开盘执行。该滞后是有意保守且在下载任何年度 ZIP 前冻结。"
+  amendments:
+    - at: "2026-08-08T18:36:27+08:00"
+      scope: post_download_schema_label_correction_before_position_value_parsing
+      original_frozen_config_sha256: "6ffef8d66a7655212bf1147178ed5a54059712fff22503ece3110e7aa3342211"
+      detail: "首次 2025 ZIP 仅检查表头与合约标识；代码 043602 与预注册一致，但官方标签为 UST 10Y NOTE。仅修正 expected_name_regex；未解析持仓值、未生成信号、未运行回测，候选公式、阈值、日期、42 日滞后和门槛均未改变。"
+    - at: "2026-08-08T18:40:18+08:00"
+      scope: post_download_historical_date_column_alias_before_position_value_parsing
+      prior_amended_config_sha256: "adac301242b5edc263ace6db301a0342765e9f9f07a79453fdc7f2ed01b859a9"
+      detail: "2010 ZIP 在必需表头校验处中止；早期文件使用 Report_Date_as_MM_DD_YYYY，新文件使用 Report_Date_as_YYYY-MM-DD，但两者值均为 ISO 日期。仅增加这两个官方字段名的互斥 alias；未标准化持仓、未生成信号、未运行回测，研究契约未改变。"
+    - at: "2026-08-08T18:43:37+08:00"
+      scope: post_download_historical_contract_label_aliases_before_position_value_parsing
+      prior_amended_config_sha256: "6cdf8a41921c89f2a287410cd9076d4ee950c61225d90caf19835ba00494259b"
+      detail: "仅审计 2010-2022 表头及冻结代码到官方名称的映射，确认 2022 年发生标签切换；为两个不变合约代码加入新旧官方标签的精确 alternation。未读取持仓字段、未生成信号或回测；网络在 2023 标签检查前暂时中断，但 2022 已同时包含两套名称。研究契约未改变。"
+    - at: "2026-08-08T18:47:21+08:00"
+      scope: pre_signal_zscore_reproducibility_clarification
+      prior_amended_config_sha256: "23098e4ad0d6c820f92b955450f6a6c89d57a42d36708a5369c5a94d31f4f743"
+      detail: "年度持仓已完成标准化缓存但尚未查看数值、生成 z-score/目标或运行回测；明确滚动 z-score 使用总体标准差 ddof=0。候选、阈值、窗口、日期、滞后和门槛未改变。"
+  literature_basis:
+    - url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm"
+      use: "官方 TFF Futures Only 年度历史压缩文件。"
+    - url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
+      use: "官方说明通常周五 15:30 ET 发布、数据截至前周二。"
+    - doi: "10.22004/ag.econ.54547"
+      use: "仅用于提出大型交易者持仓可能含预测信息的事前假设，不外推其农业期货结论。"
+
+development_gates:
+  min_sharpe_25bps: 0.65
+  min_annual_capm_alpha: 0.00
+  max_capm_alpha_bh_q_value: 0.10
+  max_global_bonferroni_p: 0.10
+  max_drawdown_pct_10bps: 25.0
+  max_annual_turnover: 12.0
+
+holdout_gates:
+  min_sharpe_10bps: 0.50
+  min_cagr_10bps: 0.03
+  min_annual_capm_alpha: 0.00
+  max_drawdown_pct_10bps: 25.0
+
+batch_gates:
+  max_pbo: 0.50
+  max_probability_selected_oos_loss: 0.50
+  min_engine_return_correlation: 0.98
+  max_engine_equity_gap_pct: 3.0
+  max_rejected_orders: 0
+
+candidates:
+  equity_asset_manager_positive:
+    description: "标普期货资产管理人净持仓/OI 的 156 周 z-score 非负时持有 SPY，否则持有 SHY。"
+    method: binary_positioning
+    contract: equity
+    category: asset_manager
+    operator: greater_equal
+    threshold: 0.0
+    risk_asset: SPY
+
+  equity_leveraged_contrarian:
+    description: "标普期货杠杆资金净持仓 z-score 非正时逆向持有 SPY，否则持有 SHY。"
+    method: binary_positioning
+    contract: equity
+    category: leveraged_money
+    operator: less_equal
+    threshold: 0.0
+    risk_asset: SPY
+
+  equity_leveraged_crowding_guard:
+    description: "标普期货杠杆资金 z-score 低于 +1 时持有 SPY；达到或超过 +1 时转 SHY。"
+    method: binary_positioning
+    contract: equity
+    category: leveraged_money
+    operator: less
+    threshold: 1.0
+    risk_asset: SPY
+
+  treasury_asset_manager_duration:
+    description: "十年期美债期货资产管理人净持仓 z-score 非负时持有 IEF，否则持有 SHY。"
+    method: binary_positioning
+    contract: treasury_10y
+    category: asset_manager
+    operator: greater_equal
+    threshold: 0.0
+    risk_asset: IEF
+
+  asset_manager_relative_rotation:
+    description: "比较标普与十年期美债资产管理人 z-score；均为负时持有 SHY，否则持有 z-score 较高者对应的 SPY 或 IEF。"
+    method: relative_positioning_rotation
+    category: asset_manager
+    equity_contract: equity
+    duration_contract: treasury_10y
+    defensive_when_both_below: 0.0

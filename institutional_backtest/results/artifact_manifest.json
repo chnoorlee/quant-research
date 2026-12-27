@@ -1,0 +1,66 @@
+{
+  "backtest_report.md": {
+    "sha256": "b6d9f73510407449304eeec89d2263da9c52a836327504ec3c387487b9e074f7",
+    "bytes": 4253
+  },
+  "cost_stress.csv": {
+    "sha256": "f235a931080a5474c5cbdd3006d10bc677cccf8326d1c5457a8ca3749d0c13e2",
+    "bytes": 1527
+  },
+  "dashboard.png": {
+    "sha256": "c5430628f8b90bf2b4dd400098b256676721c103bb2b15f01bb2e87a83c7ea54",
+    "bytes": 255650
+  },
+  "data_manifest.json": {
+    "sha256": "7cbc25c84a61dbdd066344ef1ff9241c50e0a92d57bf5a68b25d16be6b53578c",
+    "bytes": 2498
+  },
+  "equity_curves.csv": {
+    "sha256": "bff15a2d335749f931dea9e861d63706ab38bf7853dad50e2956e32826428bc7",
+    "bytes": 194772
+  },
+  "execution_targets.csv": {
+    "sha256": "1121742f643647ca113bca858fddbf8f95ab31b33d9210f6bc02a1e3488bfa2a",
+    "bytes": 191758
+  },
+  "factor_summary.csv": {
+    "sha256": "07faaa5601f1cd72d4f479ecbb212186fd00c8e07c471b5951b6da78facb8799",
+    "bytes": 413
+  },
+  "factor_weights.csv": {
+    "sha256": "60578ea1c10ec0a3fc0dbfde4f9b3657aeb4bdf7d3ddd2b0938993b53d6a0889",
+    "bytes": 273427
+  },
+  "orders_backtrader.csv": {
+    "sha256": "2600b58068c8d1714b8bc5236a8a2836d97d4ccbf78c46e41c31dfa44096bcc0",
+    "bytes": 950280
+  },
+  "orders_vectorbt.csv": {
+    "sha256": "6aabf15a29399a51bcaa3acb26a1766c4d07cd6d0111a4fd8f65a70970d75922",
+    "bytes": 869487
+  },
+  "research_ledger.json": {
+    "sha256": "5651118ec11263436393247cde2d1456afaa7c1926737a9a66ffba7b06de469e",
+    "bytes": 4320
+  },
+  "research_ledger.md": {
+    "sha256": "45946463d208de5f10f2ec071593db3a4d2ecc33faee4b98fe130f536225ce9f",
+    "bytes": 961
+  },
+  "resolved_config.yaml": {
+    "sha256": "de187f20e6924f9f1ebf36c366ee6dece5ae4bc8389980fef3f515b6238b4516",
+    "bytes": 1767
+  },
+  "run_report.json": {
+    "sha256": "d7e92f6bebd3ac3060a8800b8843f256c87095e385621880bf9765d86c102019",
+    "bytes": 24537
+  },
+  "source_manifest.json": {
+    "sha256": "a056721713c8cd0ce69d0243d4b78454ec57f69999c193f1a71fda2cd804b398",
+    "bytes": 11091
+  },
+  "yearly_metrics.csv": {
+    "sha256": "e366894cccd1ef79fbb9c864ad0b249fcfa0e844afa4d326fab74aa1fab523ef",
+    "bytes": 3382
+  }
+}

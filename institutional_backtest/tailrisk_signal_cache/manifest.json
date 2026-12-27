@@ -1,0 +1,40 @@
+{
+  "provider": "Cboe Global Indices",
+  "downloaded_at_utc": "2026-08-08T11:15:19.149106+00:00",
+  "config_fingerprint": "746d079a3cfdef44e2afabee4a6beeb344cd933dde93189e3544ab92807fc082",
+  "signal_observation": "official_daily_close",
+  "maximum_forward_fill_sessions": 0,
+  "common_start": "2006-03-06",
+  "common_end": "2026-08-07",
+  "common_observations": 5073,
+  "series": {
+    "SKEW": {
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SKEW_History.csv",
+      "first_date": "1990-01-02",
+      "last_date": "2026-08-07",
+      "observations": 9201,
+      "value_column": "SKEW"
+    },
+    "VVIX": {
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
+      "first_date": "2006-03-06",
+      "last_date": "2026-08-07",
+      "observations": 5078,
+      "value_column": "VVIX"
+    }
+  },
+  "cache_files": {
+    "SKEW.csv": {
+      "sha256": "0283795bda485fa34fc0799a96c7f81e66d4b07bea159119cabb1704f67d36a2",
+      "bytes": 202432
+    },
+    "VVIX.csv": {
+      "sha256": "6b22a667d1c3b82e84b395c4a41f014cc93f1ed4555bd291c9f99c57370c736f",
+      "bytes": 108078
+    },
+    "signals.parquet": {
+      "sha256": "4cfe4c5afbe8b27236ba510229b56486ff92731fff5d0bbd1dc2e0b50a249ab1",
+      "bytes": 93642
+    }
+  }
+}

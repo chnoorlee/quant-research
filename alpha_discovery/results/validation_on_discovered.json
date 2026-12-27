@@ -1,0 +1,102 @@
+{
+  "honest_note": "合成 i.i.d. 噪声+200名宽度使正对照夏普被理想化放大(净SR≈2.2); 真实多alpha组合 SR≈1.5-3。演示要点为交接机制+反过拟合裁决。",
+  "core": [
+    "rev_5",
+    "mom_12_1",
+    "lowvol_20",
+    "illiq_20",
+    "quality"
+  ],
+  "cost_bps": 5.0,
+  "positive": {
+    "name": "核心集 maxIR 组合",
+    "oos_days": 2519,
+    "n_trials": 9,
+    "naive": {
+      "sr_annual": 2.1827889744135547,
+      "tstat": 6.794399165003406,
+      "pvalue": 1.3526329403507478e-11,
+      "skew": -0.10835318838036005,
+      "kurtosis": 4.465609150932572
+    },
+    "newey_west_t": 7.289034369630985,
+    "psr": 0.9999999999945302,
+    "dsr": 0.999009425981968,
+    "pbo": 0.25793650793650796,
+    "pbo_degradation_slope": -1.1040911096882708,
+    "reality_check_p": 0.0,
+    "haircut_pct": 5.2579848984563915,
+    "haircut_degenerate": "False",
+    "wfe": 0.6965835015156073,
+    "wf_oos_sr": 1.6965759779096785,
+    "wf_is_sr": 2.435567271143108,
+    "boot_ci": [
+      1.5845622589515245,
+      2.8233712588050883
+    ],
+    "boot_p_sr_le0": 0.0,
+    "perm_p": 0.004987531172069825,
+    "min_btl_years": 0.48540947436899995,
+    "flags": {
+      "naive_sig": true,
+      "psr": true,
+      "dsr": true,
+      "pbo": true,
+      "wfe": true,
+      "rc": true,
+      "boot": true,
+      "perm": true,
+      "mbtl": true
+    },
+    "rigorous_pass": 6,
+    "rigorous_total": 6
+  },
+  "negative": {
+    "name": "噪声赢家(40选1)",
+    "oos_days": 2771,
+    "n_trials": 200,
+    "naive": {
+      "sr_annual": 0.7649558644583478,
+      "tstat": 2.534233928771306,
+      "pvalue": 0.011323999525167546,
+      "skew": -0.0052327837706369375,
+      "kurtosis": 3.179860767651432
+    },
+    "newey_west_t": 2.5682409290886263,
+    "psr": 0.994365304671033,
+    "dsr": 0.4512117594892183,
+    "pbo": 0.3888888888888889,
+    "pbo_degradation_slope": -0.018894120332483565,
+    "reality_check_p": 0.63,
+    "haircut_pct": 99.99999999995055,
+    "haircut_degenerate": "False",
+    "wfe": 0.33408113701121844,
+    "wf_oos_sr": 0.30932231525295883,
+    "wf_is_sr": 0.9258897943782196,
+    "boot_ci": [
+      0.17262786814953127,
+      1.3290395743987096
+    ],
+    "boot_p_sr_le0": 0.005333333333333333,
+    "perm_p": NaN,
+    "min_btl_years": 13.070195303875582,
+    "flags": {
+      "naive_sig": true,
+      "psr": true,
+      "dsr": false,
+      "pbo": true,
+      "wfe": false,
+      "rc": false,
+      "boot": true,
+      "perm": null,
+      "mbtl": false
+    },
+    "rigorous_pass": 1,
+    "rigorous_total": 5
+  },
+  "verdict": {
+    "positive_pass": true,
+    "negative_rejected": true,
+    "conclusion": "战车确认真alpha、拒绝数据窥探"
+  }
+}

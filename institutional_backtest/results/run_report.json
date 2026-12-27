@@ -1,0 +1,715 @@
+{
+  "verdict": "RESEARCH_REJECT",
+  "production_status": "NOT_PRODUCTION_READY",
+  "active_start": "2015-01-05",
+  "data_manifest": {
+    "provider": "yfinance",
+    "yfinance_version": "1.5.2",
+    "downloaded_at_utc": "2026-08-08T06:55:03.766222+00:00",
+    "requested_start": "2013-01-01",
+    "requested_end_exclusive": "2026-08-09",
+    "actual_start": "2013-01-02",
+    "actual_end": "2026-08-07",
+    "requested_symbols": [
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "GOOGL",
+      "META",
+      "NVDA",
+      "TSLA",
+      "BRK-B",
+      "JPM",
+      "V",
+      "MA",
+      "UNH",
+      "XOM",
+      "JNJ",
+      "PG",
+      "HD",
+      "COST",
+      "ABBV",
+      "BAC",
+      "KO",
+      "PEP",
+      "MRK",
+      "AVGO",
+      "WMT",
+      "CRM",
+      "CSCO",
+      "ORCL",
+      "ADBE",
+      "NFLX",
+      "AMD"
+    ],
+    "included_symbols": [
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "GOOGL",
+      "META",
+      "NVDA",
+      "TSLA",
+      "BRK-B",
+      "JPM",
+      "V",
+      "MA",
+      "UNH",
+      "XOM",
+      "JNJ",
+      "PG",
+      "HD",
+      "COST",
+      "ABBV",
+      "BAC",
+      "KO",
+      "PEP",
+      "MRK",
+      "AVGO",
+      "WMT",
+      "CRM",
+      "CSCO",
+      "ORCL",
+      "ADBE",
+      "NFLX",
+      "AMD"
+    ],
+    "dropped_symbols": [],
+    "benchmark": "SPY",
+    "bars": 3420,
+    "config_fingerprint": "e3dfe995d280e056c31a698a395eaa523f65d6b1cb6dcdd7192cd293d38581a2",
+    "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+    "known_limitations": [
+      "current frozen universe creates survivorship and selection bias",
+      "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+      "delisting returns, borrow availability, and historical borrow fees are absent"
+    ],
+    "cache_integrity_migrated_after_validation": true,
+    "cache_files": {
+      "open.parquet": {
+        "sha256": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+        "bytes": 967619
+      },
+      "high.parquet": {
+        "sha256": "0993682620704e8ad6ca166d41a1aa3b5b30c6b348562f216bdd45865a5a6922",
+        "bytes": 967966
+      },
+      "low.parquet": {
+        "sha256": "354c4af0fd1c0a8a22eb369d0918111cc99dbebdc10d45cebe15b17f1de268d0",
+        "bytes": 968067
+      },
+      "close.parquet": {
+        "sha256": "9556156b8e2c046f8a3891f922127a1dd19b005f4aab2b67470d3c39014e2115",
+        "bytes": 770782
+      },
+      "volume.parquet": {
+        "sha256": "ab5c48548c4cf5f49c8b942fcd49b5f7f45e9a735fa665456fc2401d77ab50d3",
+        "bytes": 757866
+      },
+      "benchmark.parquet": {
+        "sha256": "3ce2ca00ba98909d1fd52446c058fa35d14bfea9a18a50e7ebf93abf19804274",
+        "bytes": 56841
+      }
+    }
+  },
+  "source_manifest": {
+    "alpha_acceptance_contract.yaml": {
+      "sha256": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+      "bytes": 1862
+    },
+    "config.yaml": {
+      "sha256": "8d29777ebadffc6b3afd8363e85dab04e10cf4c49324e26e99308e9ca0e40adf",
+      "bytes": 1769
+    },
+    "etf_config.yaml": {
+      "sha256": "f048c86a9ce08cfe2a40e70c15355d0f2fd66d1c352cb21cecbab998012f2a0e",
+      "bytes": 3889
+    },
+    "extension_config.yaml": {
+      "sha256": "6505cc12ec632fab1878cca493e80aa53f25906d7bf34d404e035ee50e57dfd4",
+      "bytes": 2191
+    },
+    "orthogonal_config.yaml": {
+      "sha256": "233de087bf07e6eaadae25275340861d25f4081c80595a4839d64ef34f00eb73",
+      "bytes": 3504
+    },
+    "paper_trade_protocol.yaml": {
+      "sha256": "9fecafe38ac8e5cc199e45b47052df2d21be54f0f1de2679c2db0fbf85d4ab27",
+      "bytes": 1299
+    },
+    "positioning_config.yaml": {
+      "sha256": "6aca0c8d3bc8fd1054a893058f71c44fc1c9eae7f3338034bf30c7c975f728bf",
+      "bytes": 8242
+    },
+    "sector_config.yaml": {
+      "sha256": "2ed2b825c5d4402f2a6cff5992718e7d4d1a18a0b3352935884192182e49f50e",
+      "bytes": 3897
+    },
+    "tailrisk_config.yaml": {
+      "sha256": "05b8ff13798d4a1b3c413e92bf657b16a5c1abe1de4a8f98ce6957c2e18f9410",
+      "bytes": 5067
+    },
+    "volatility_config.yaml": {
+      "sha256": "8eceb74b3685896fa46dbe0d1670abdb4fc881d8c3db2e87c9c6109b2b0864e5",
+      "bytes": 4617
+    },
+    "README.md": {
+      "sha256": "35713a6dd90ecce0f71500d6512f98b974ce1a8cf7ac53c17ab6c2eae8e3589a",
+      "bytes": 4627
+    },
+    "requirements.txt": {
+      "sha256": "66ced9c2b6b14338dbf7cca86012fa83473b7c57b368422ef72af343e42c5926",
+      "bytes": 159
+    },
+    "pyproject.toml": {
+      "sha256": "b46f832b00427601c8803053797f5555b28391ffec95334ca644031eef284c71",
+      "bytes": 178
+    },
+    "run_backtest.py": {
+      "sha256": "798cbd4954f18296d773a710f861d336b123075728140902467c688a300fb1d6",
+      "bytes": 1217
+    },
+    "run_etf_research.py": {
+      "sha256": "27379a3de76d7d0ea99d0485bbb47b7d6bc1e851890b5f75d1624ea8afbeb604",
+      "bytes": 1169
+    },
+    "run_extension_research.py": {
+      "sha256": "6a843d9f1ad51dee8ff5a36aa78209bce35995d315e51faf7b3e015f4f0db163",
+      "bytes": 1237
+    },
+    "run_orthogonal_research.py": {
+      "sha256": "52e367300a0e949f54983ccbef6b3d6271a03d830af9e7db7bd91c4828ab1fd5",
+      "bytes": 1221
+    },
+    "run_paper_snapshot.py": {
+      "sha256": "606ee1aeab6d73d316574c46cafec88a8a62c59c45c2c40db4d69b91d68c75ff",
+      "bytes": 801
+    },
+    "run_positioning_research.py": {
+      "sha256": "fd721006fbbd43da70b3178c0aa550502d792bee69d0039a97ce9efb228b00a9",
+      "bytes": 1476
+    },
+    "run_research_ledger.py": {
+      "sha256": "0e57a7838e491597d911b44a86656448165f6de221518cf29d90430ac9617fd6",
+      "bytes": 409
+    },
+    "run_sector_research.py": {
+      "sha256": "941e9ce798e2fc0f84652144afbd900672aff0a82e5ac10ef0f8a856cf34df7d",
+      "bytes": 1187
+    },
+    "run_tailrisk_research.py": {
+      "sha256": "b98caa70a6a961f8830988b81f9fb09e80a93a17b49f8e2eabf86323ae3a2e2f",
+      "bytes": 1466
+    },
+    "run_volatility_research.py": {
+      "sha256": "84a6f1e8d27f6a4fc818440f5d0fcb290b2c20124db876c166ef97c945c0c0e5",
+      "bytes": 1412
+    },
+    "src/institutional_backtest/__init__.py": {
+      "sha256": "9d29da2e9d6995086535bd49453abc63905d7408138d53a8a3856470e32dbdd1",
+      "bytes": 104
+    },
+    "src/institutional_backtest/analytics.py": {
+      "sha256": "3b82d535948ab6414e6e7a264978d00675409bfd20924baaceebedee05babb42",
+      "bytes": 10317
+    },
+    "src/institutional_backtest/config.py": {
+      "sha256": "df32c85b08ed634b9eb60a1d312dc704e362054ae5f93dee616c82d506d5b8f3",
+      "bytes": 1707
+    },
+    "src/institutional_backtest/data.py": {
+      "sha256": "cbfca27baae48276d8cc3fe008780d9af76dd649e7442d6a476ce2472be4bd86",
+      "bytes": 9795
+    },
+    "src/institutional_backtest/engines.py": {
+      "sha256": "888c90b329c42405c72d8b2a3b45ffb1a9f53e39b1de7f77c476d30a5fc67cfb",
+      "bytes": 7913
+    },
+    "src/institutional_backtest/etf_reporting.py": {
+      "sha256": "eef5afbf0e77fdf3e7f2561c088134d349a87c6f3df5954d221c9f5094202608",
+      "bytes": 6244
+    },
+    "src/institutional_backtest/etf_research.py": {
+      "sha256": "29ca87813ed41c90fc725ce89bd0b4355bb4f5d88bbc3c454363c62ef3f54321",
+      "bytes": 12513
+    },
+    "src/institutional_backtest/etf_signals.py": {
+      "sha256": "8e1a7f298683d3325cfb6fa19db20fba40f2c4fe2e6cb48653ff8684933b8e1a",
+      "bytes": 3109
+    },
+    "src/institutional_backtest/extension_reporting.py": {
+      "sha256": "dbdf18adcd97718711a299ea2c050d9af6d9c7b198f11fd88e54feae69f45967",
+      "bytes": 6359
+    },
+    "src/institutional_backtest/extension_research.py": {
+      "sha256": "df4cce0a5774968413795bd833b5fcf5c559d02c68a0e596df9d00e33de7eab7",
+      "bytes": 12750
+    },
+    "src/institutional_backtest/factors.py": {
+      "sha256": "7728b14009758ae72987d9ad06b195a5c8f01ba235dda3d7d0a4b5d0d47b5192",
+      "bytes": 10334
+    },
+    "src/institutional_backtest/orthogonal_reporting.py": {
+      "sha256": "e352882693a536b6c716913e26bdc6bc6809aebaf533276d1a7cc3443c1b20ee",
+      "bytes": 5900
+    },
+    "src/institutional_backtest/orthogonal_research.py": {
+      "sha256": "f163e7ff5bcd45fc2f3759549951ee2a6f41a8dc3aa749dade3338bb51cf52b2",
+      "bytes": 14955
+    },
+    "src/institutional_backtest/paper_trade.py": {
+      "sha256": "c8ec8f4abd93558859a04fafe345df1de03ae1fc28ddd9ddb55e4d8d563af865",
+      "bytes": 5901
+    },
+    "src/institutional_backtest/pipeline.py": {
+      "sha256": "d0dd85643c6aaf6b638054c26eef58e2b8f80a020155a7ca0970f194ebfa49cf",
+      "bytes": 7057
+    },
+    "src/institutional_backtest/positioning_data.py": {
+      "sha256": "f942a64eda2e27205d6cafdf25f8935a994325be720631b42d13571a65289736",
+      "bytes": 12514
+    },
+    "src/institutional_backtest/positioning_reporting.py": {
+      "sha256": "594508c8a74fa8caad8faef670422ac09a23865ea7de02d873a6b49def528b78",
+      "bytes": 6580
+    },
+    "src/institutional_backtest/positioning_research.py": {
+      "sha256": "99af2e07714b718a883a5974b4d164591ee687cd412074a357e24df056cf9587",
+      "bytes": 14035
+    },
+    "src/institutional_backtest/positioning_signals.py": {
+      "sha256": "bcebb9c349aaea585c0490a4ff3677114af2d59942e2800b8eda7c34de5e25ff",
+      "bytes": 6338
+    },
+    "src/institutional_backtest/reporting.py": {
+      "sha256": "c12575ebd679eeaaab2fea4d30682497955e5337349912b8d3a2e39538301208",
+      "bytes": 8174
+    },
+    "src/institutional_backtest/research_ledger.py": {
+      "sha256": "b9c78321766f9f4b50c609e1de82ab20331ea267f056f935f486029a4029b643",
+      "bytes": 9922
+    },
+    "src/institutional_backtest/sector_reporting.py": {
+      "sha256": "ad96231319cf6de5c5d7ee1656e76825dbde09183d0a278a2089aab812c13d00",
+      "bytes": 6246
+    },
+    "src/institutional_backtest/sector_research.py": {
+      "sha256": "257d7e02d203c6d8e0c81b1a59d6084240361c3e53900311ee02468174345dd9",
+      "bytes": 12985
+    },
+    "src/institutional_backtest/sector_signals.py": {
+      "sha256": "91bcfd1c112d58679709f96be2cc7974d671551b5a62f5e8f70b27e76eb4dec3",
+      "bytes": 4845
+    },
+    "src/institutional_backtest/selection_bias.py": {
+      "sha256": "10f5bff9e5eb4d08ceb2551d08977f6332bdadcc9ab55385ee4b48a7f50b4e8b",
+      "bytes": 3989
+    },
+    "src/institutional_backtest/tactical_research_common.py": {
+      "sha256": "fd03eb1f37bb36115023b670493cc6da46a4a8239c0c583713ed1d29cb15aead",
+      "bytes": 3461
+    },
+    "src/institutional_backtest/tailrisk_reporting.py": {
+      "sha256": "c6d37b0337f69065f60e1d6a7937273fd976da7b8d8728e3b2e503820e840bcc",
+      "bytes": 6397
+    },
+    "src/institutional_backtest/tailrisk_research.py": {
+      "sha256": "e1249a90bd17901c3395bb36e2009978f5919a349bf39e4ef5ce067c5027182f",
+      "bytes": 14063
+    },
+    "src/institutional_backtest/tailrisk_signals.py": {
+      "sha256": "e94ab82177d9234f9d3a63997a4cf478c5b9447d0ad1980bbb3f8de2cb6875b2",
+      "bytes": 4964
+    },
+    "src/institutional_backtest/volatility_data.py": {
+      "sha256": "c547761fe7630effc76b410c49286a96051a5c96aaf4cc8c1f4b196ff27399f1",
+      "bytes": 7256
+    },
+    "src/institutional_backtest/volatility_reporting.py": {
+      "sha256": "eeea7767ebc3e0e236c4e94c7244f4a463a9d7ef625147e54db0cfdf689f0ca0",
+      "bytes": 6432
+    },
+    "src/institutional_backtest/volatility_research.py": {
+      "sha256": "d4b3bc35272aed4f09f39f4c75c7204b8ec6ec26bc418455ede789d30fc98bb8",
+      "bytes": 13567
+    },
+    "src/institutional_backtest/volatility_signals.py": {
+      "sha256": "3f72ae23c1810e426680bd74b10fa081716c421e965f61693674f5d944a76a25",
+      "bytes": 6009
+    },
+    "tests/conftest.py": {
+      "sha256": "10f9e7811d188054fc6c572a035f19cedbc8afbac47dea39c25c01f4df9d82f5",
+      "bytes": 2298
+    },
+    "tests/test_analytics.py": {
+      "sha256": "f5a2b73fac6829c2e1d35f9c62ede05b95cd89713b82833a1d8388f79e970dc3",
+      "bytes": 2785
+    },
+    "tests/test_data_cache.py": {
+      "sha256": "b159a73056ee7cf2f1bec67fdb7ccb6bafdf8c806a4ac72a73cc910bfd918c26",
+      "bytes": 932
+    },
+    "tests/test_engines.py": {
+      "sha256": "d38db9bbb123296db2aad2eb5b12475915b0ede71efd4373d6d66b7c30661e87",
+      "bytes": 2477
+    },
+    "tests/test_etf_research.py": {
+      "sha256": "87eef029b773422072ff4d29499dfd8a9a38c7270257ee90c47fcd0336e5f867",
+      "bytes": 1563
+    },
+    "tests/test_etf_signals.py": {
+      "sha256": "f00ae408c9a1e78c7ef3f67b6a83f9e84eb789122810adef42d2f9f6308295e0",
+      "bytes": 2038
+    },
+    "tests/test_extension_research.py": {
+      "sha256": "80b8646e81ea6217c2753423e63e774ae93a774067b79b2a9e924dfc24877898",
+      "bytes": 1727
+    },
+    "tests/test_factors.py": {
+      "sha256": "c0960c0bc07ac04a2ed16924624e73c2b719ec36261d7137c4f9aceba1afc7d3",
+      "bytes": 5562
+    },
+    "tests/test_orthogonal_research.py": {
+      "sha256": "0cc12e8aa285e83d4ba98499b8644e7980d0b486a070fe063ced87276597e18a",
+      "bytes": 1838
+    },
+    "tests/test_paper_trade.py": {
+      "sha256": "56b9dca69b615f4d9f4a604dd911066a2fc82b17072c205cbb0266ecdb704e21",
+      "bytes": 2013
+    },
+    "tests/test_positioning_data.py": {
+      "sha256": "86d881e67c8068a76d2fb9d38b96f850c6432eaaca2908adf18f08c828bccb97",
+      "bytes": 5032
+    },
+    "tests/test_positioning_signals.py": {
+      "sha256": "16dd2be60571c5181b890dc9d9ba5c98a057013263ca213e58e5c2dbf46efbda",
+      "bytes": 5206
+    },
+    "tests/test_sector_research.py": {
+      "sha256": "85c8258a07f955a83019691b317af8fc6d0e8f0fa02deb8bb3e48bc9b54b85e8",
+      "bytes": 2946
+    },
+    "tests/test_sector_signals.py": {
+      "sha256": "9714f4178b5fc178bf73cf48d013a1ca76ddab7c04f5cb0c05b13446b3f4b775",
+      "bytes": 2955
+    },
+    "tests/test_selection_bias.py": {
+      "sha256": "8e3960f7dae3b0c3b046a530c4e4799e556b3b37b45e92f68d5aaa9ede964923",
+      "bytes": 914
+    },
+    "tests/test_tailrisk_signals.py": {
+      "sha256": "fe199a63d6c50969a7b935417b71dc2b1b471d81d853408f4d5bf5dec74e6530",
+      "bytes": 4719
+    },
+    "tests/test_volatility_data.py": {
+      "sha256": "d2a5aa7af6294b21716d5bc6586d609b9e50361cdc6cb211d4f86c63dcd860b7",
+      "bytes": 2340
+    },
+    "tests/test_volatility_signals.py": {
+      "sha256": "ac52238798df12a12cfcf90f72b9eac6b0bc21be05566bb083c1bce9bf1ca8ba",
+      "bytes": 4273
+    }
+  },
+  "strategy_contract": {
+    "factors": [
+      "rev_5",
+      "mom_12_1",
+      "lowvol_20",
+      "illiq_20"
+    ],
+    "unavailable_factors": {
+      "quality": "yfinance 不提供可审计的历史 PIT 基本面，禁止用当前基本面回填历史"
+    },
+    "signal_time": "close",
+    "fill_time": "next_open",
+    "gross_exposure": 1.0
+  },
+  "headline_metrics": {
+    "vectorbt_full": {
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": 0.06236515347318994,
+      "cagr": 0.005243690062661122,
+      "annual_volatility": 0.09852644149245711,
+      "sharpe": 0.10230621642813949,
+      "sortino": 0.14601396411739767,
+      "max_drawdown": -0.3154003684240052,
+      "calmar": 0.016625503923355666,
+      "daily_var_95": -0.009646888387245178,
+      "daily_cvar_95": -0.014029541131313763,
+      "hit_rate": 0.5049742710120069,
+      "skew": 0.13527182918822792,
+      "excess_kurtosis": 4.684256248185588
+    },
+    "backtrader_full": {
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": 0.07225751517382561,
+      "cagr": 0.006049475316822983,
+      "annual_volatility": 0.09841823277279134,
+      "sharpe": 0.11045191964943696,
+      "sortino": 0.15769607369112704,
+      "max_drawdown": -0.31286571704389143,
+      "calmar": 0.019335692558396584,
+      "daily_var_95": -0.009642683920524153,
+      "daily_cvar_95": -0.014011011906249368,
+      "hit_rate": 0.5056603773584906,
+      "skew": 0.13545653917608694,
+      "excess_kurtosis": 4.693205235877535
+    },
+    "SPY_benchmark": {
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": 3.55695564194329,
+      "cagr": 0.1400976254062003,
+      "annual_volatility": 0.17614130978734763,
+      "sharpe": 0.8328409972893226,
+      "sortino": 1.1745406687656397,
+      "max_drawdown": -0.3371725779466055,
+      "calmar": 0.41550717516649915,
+      "daily_var_95": -0.016549770376201943,
+      "daily_cvar_95": -0.026758136485169785,
+      "hit_rate": 0.5489859058095565,
+      "skew": -0.308037601055597,
+      "excess_kurtosis": 14.02526587490383
+    }
+  },
+  "split_metrics": {
+    "train": {
+      "start": "2015-01-05",
+      "end": "2021-12-13",
+      "bars": 1749,
+      "total_return": -0.16403848450044023,
+      "cagr": -0.025485246640214454,
+      "annual_volatility": 0.09182173882094448,
+      "sharpe": -0.2352389244752262,
+      "sortino": -0.32799850024805133,
+      "max_drawdown": -0.3154003684240052,
+      "calmar": -0.08080284359704243,
+      "daily_var_95": -0.00876390129319695,
+      "daily_cvar_95": -0.013002148940312996,
+      "hit_rate": 0.49799885648942255,
+      "skew": -0.004355941933801811,
+      "excess_kurtosis": 6.245961363752372
+    },
+    "validation": {
+      "start": "2021-12-14",
+      "end": "2024-04-10",
+      "bars": 583,
+      "total_return": 0.08505951730008388,
+      "cagr": 0.035916367893255474,
+      "annual_volatility": 0.0950507760452077,
+      "sharpe": 0.4186386108828902,
+      "sortino": 0.6157019843824307,
+      "max_drawdown": -0.0768479438247539,
+      "calmar": 0.4673692763356182,
+      "daily_var_95": -0.008987268354417243,
+      "daily_cvar_95": -0.012852234088898429,
+      "hit_rate": 0.5145797598627787,
+      "skew": 0.35519206265020625,
+      "excess_kurtosis": 4.401194217584365
+    },
+    "test": {
+      "start": "2024-04-11",
+      "end": "2026-08-07",
+      "bars": 583,
+      "total_return": 0.17120784245769993,
+      "cagr": 0.07069759775395879,
+      "annual_volatility": 0.11922355387431921,
+      "sharpe": 0.63248872550592,
+      "sortino": 0.9253302287065374,
+      "max_drawdown": -0.08718484805442606,
+      "calmar": 0.8108931693019075,
+      "daily_var_95": -0.013023284378188671,
+      "daily_cvar_95": -0.016762798099150544,
+      "hit_rate": 0.516295025728988,
+      "skew": 0.16509432695099638,
+      "excess_kurtosis": 2.199543181025107
+    }
+  },
+  "cost_stress": [
+    {
+      "total_cost_bps": 0.0,
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": 0.9958615231421151,
+      "cagr": 0.061563782907177345,
+      "annual_volatility": 0.09797082148683578,
+      "sharpe": 0.6588161575041407,
+      "sortino": 0.9631570370139938,
+      "max_drawdown": -0.16738942304031668,
+      "calmar": 0.3677877717061571,
+      "daily_var_95": -0.009517336833612977,
+      "daily_cvar_95": -0.013756428742454682,
+      "hit_rate": 0.5248713550600344,
+      "skew": 0.118320208678759,
+      "excess_kurtosis": 4.740218931841786
+    },
+    {
+      "total_cost_bps": 5.0,
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": 0.45642908924001135,
+      "cagr": 0.03303792529665861,
+      "annual_volatility": 0.09817757079405696,
+      "sharpe": 0.38013954749094736,
+      "sortino": 0.5491487192229562,
+      "max_drawdown": -0.23321240998147807,
+      "calmar": 0.1416645250537161,
+      "daily_var_95": -0.009573103785224102,
+      "daily_cvar_95": -0.013886721181174537,
+      "hit_rate": 0.5159519725557461,
+      "skew": 0.12769813683912873,
+      "excess_kurtosis": 4.727446540825482
+    },
+    {
+      "total_cost_bps": 10.0,
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": 0.062364978954115635,
+      "cagr": 0.005243675786795521,
+      "annual_volatility": 0.09852644080366715,
+      "sharpe": 0.10230607231151294,
+      "sortino": 0.14601375797921332,
+      "max_drawdown": -0.3154003475378633,
+      "calmar": 0.016625459761632082,
+      "daily_var_95": -0.009646888393176678,
+      "daily_cvar_95": -0.014029541001795383,
+      "hit_rate": 0.5049742710120069,
+      "skew": 0.13527185594498728,
+      "excess_kurtosis": 4.6842561299600485
+    },
+    {
+      "total_cost_bps": 25.0,
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": -0.588693431703593,
+      "cagr": -0.07392779053117327,
+      "annual_volatility": 0.10041086155001187,
+      "sharpe": -0.7145918706352351,
+      "sortino": -0.9818399179773368,
+      "max_drawdown": -0.6582700942173392,
+      "calmar": -0.11230616608684145,
+      "daily_var_95": -0.010141070463082979,
+      "daily_cvar_95": -0.014549456294051584,
+      "hit_rate": 0.47924528301886793,
+      "skew": 0.1405797801128883,
+      "excess_kurtosis": 4.392837215859176
+    },
+    {
+      "total_cost_bps": 50.0,
+      "start": "2015-01-05",
+      "end": "2026-08-07",
+      "bars": 2915,
+      "total_return": -0.9161130500236861,
+      "cagr": -0.1928504157519706,
+      "annual_volatility": 0.10617987293105931,
+      "sharpe": -1.96380328796479,
+      "sortino": -2.520770297624115,
+      "max_drawdown": -0.924209864981385,
+      "calmar": -0.20866517774710713,
+      "daily_var_95": -0.011715328334873598,
+      "daily_cvar_95": -0.01598965065104285,
+      "hit_rate": 0.4552315608919382,
+      "skew": 0.06915531645334645,
+      "excess_kurtosis": 3.5727924911201585
+    }
+  ],
+  "bootstrap": {
+    "simulations": 2000,
+    "block_length": 20,
+    "terminal_return_p05": -0.07729931806297327,
+    "terminal_return_median": 0.2456377427522891,
+    "terminal_return_p95": 0.6704630092425524,
+    "probability_of_loss": 0.111,
+    "max_drawdown_p05": -0.2245426921816383,
+    "median_max_drawdown": -0.12507739925349937
+  },
+  "capacity": {
+    "capital_p10": 226760421.49428922,
+    "capital_median": 636567590.520607,
+    "annual_turnover": 45.54666666666667
+  },
+  "engine_parity": {
+    "daily_return_correlation": 0.9999967651731914,
+    "final_equity_gap_pct": 0.931163985216814,
+    "correlation_pass": true,
+    "final_equity_gap_pass": true
+  },
+  "engine_diagnostics": {
+    "vectorbt": {
+      "engine_version": "1.0.0",
+      "commission_bps": 5.0,
+      "slippage_bps": 5.0,
+      "order_count": 10127
+    },
+    "backtrader": {
+      "engine_version": "1.9.78.123",
+      "commission_bps": 5.0,
+      "slippage_bps": 5.0,
+      "order_count": 10065,
+      "rejected_order_count": 0
+    }
+  },
+  "gates": {
+    "research_checks": {
+      "test_sharpe": true,
+      "test_drawdown": true,
+      "profitable_year_fraction": false,
+      "cost_25bps_sharpe": false,
+      "engine_parity": true
+    },
+    "research_pass": false,
+    "profitable_year_fraction": 0.5454545454545454,
+    "profitable_year_eligible_count": 11,
+    "profitable_year_min_bars": 200,
+    "production_data_checks": {
+      "survivorship_free": false,
+      "point_in_time_fundamentals": false,
+      "borrow_history": false
+    },
+    "production_ready": false,
+    "production_blockers": [
+      "yfinance current-universe history is not survivorship-free",
+      "quality factor cannot be reproduced without PIT fundamentals",
+      "historical borrow availability and fees are unavailable"
+    ]
+  },
+  "factor_summary": [
+    {
+      "factor": "rev_5",
+      "mean_rank_ic": 0.003864797156423985,
+      "ic_std": 0.22417243168141152,
+      "annualized_icir": 0.2736810784514146,
+      "latest_weight": 0.170461992440939
+    },
+    {
+      "factor": "mom_12_1",
+      "mean_rank_ic": 0.014532871658633012,
+      "ic_std": 0.23801577439626556,
+      "annualized_icir": 0.9692726713233761,
+      "latest_weight": 0.6144276755815294
+    },
+    {
+      "factor": "lowvol_20",
+      "mean_rank_ic": 0.0017745140699934683,
+      "ic_std": 0.21998692012788446,
+      "annualized_icir": 0.12805096569719218,
+      "latest_weight": 0.17954704897834184
+    },
+    {
+      "factor": "illiq_20",
+      "mean_rank_ic": 0.0009452582031670505,
+      "ic_std": 0.2105216397701673,
+      "annualized_icir": 0.07127774987086676,
+      "latest_weight": 0.03556328299918984
+    }
+  ]
+}

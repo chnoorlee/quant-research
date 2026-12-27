@@ -1,0 +1,40 @@
+{
+  "provider": "Federal Reserve Bank of St. Louis FRED",
+  "downloaded_at_utc": "2026-08-08T11:44:33.794285+00:00",
+  "config_fingerprint": "a02f6e0fe5a13032feb874307461d8ff4af0fd3dda1ab092ae8513d03a4a639f",
+  "maximum_forward_fill_sessions": 0,
+  "conservative_publication_lag_market_sessions": 2,
+  "combined_start": "1976-06-01",
+  "combined_end": "2026-08-07",
+  "combined_rows": 12543,
+  "series": {
+    "T10Y2Y": {
+      "source_id": "T10Y2Y",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
+      "first_date": "1976-06-01",
+      "last_date": "2026-08-07",
+      "observations": 12543
+    },
+    "CREDIT_SPREAD": {
+      "source_id": "BAA10Y",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",
+      "first_date": "1986-01-02",
+      "last_date": "2026-08-06",
+      "observations": 10149
+    }
+  },
+  "cache_files": {
+    "T10Y2Y.csv": {
+      "sha256": "e3c2c033fbf3c269a7f16fadddbba2ab2e4bd9f7ef2cef6c03ce4408765c18ba",
+      "bytes": 209373
+    },
+    "CREDIT_SPREAD.csv": {
+      "sha256": "2860505c813d72dd23305848f55df71cfa2a278e14e83e61f1ad6157bd2ead31",
+      "bytes": 167712
+    },
+    "signals.parquet": {
+      "sha256": "6daed083d1b7170fe5f13ec241ad2168c5722446793839eeb056baaf4bae2178",
+      "bytes": 146308
+    }
+  }
+}

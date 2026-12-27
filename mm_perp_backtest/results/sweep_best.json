@@ -1,0 +1,14 @@
+{
+  "gamma": 1.8,
+  "kappa": 0.8,
+  "alpha_beta": 0.15,
+  "maker_fee": 0.0001,
+  "total_pnl": 42.593,
+  "sharpe_ann": 207.742,
+  "max_dd_usdt": -10.32,
+  "max_dd_%": -0.229,
+  "pnl_per_notional_bps": 1.0509,
+  "markout_all_bps": 2.407,
+  "n_fills": 1393.0,
+  "robust_score": 3.761
+}

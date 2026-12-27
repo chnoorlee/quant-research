@@ -1,0 +1,26 @@
+{
+  "candidate_scorecard.csv": {
+    "sha256": "b9fcd5357978de9b90316c3664c0c21196d0992267771b545e0dd03ec4389b3c",
+    "bytes": 3220
+  },
+  "development_candidate_returns_25bps.csv": {
+    "sha256": "d6ce771de19c76265f95442867865e79e73987b93f30beb0b08de1c7d4108bbc",
+    "bytes": 308649
+  },
+  "etf_dashboard.png": {
+    "sha256": "e0b96a7e721a74e9dfe249f9eb5de2154fbbd5b03bdb54bbf1eab4d49c96b574",
+    "bytes": 237677
+  },
+  "etf_report.json": {
+    "sha256": "1c6c1427339a9717df9445b215b4d51cafbf9ea292a59d4cc89466a21c24c8bd",
+    "bytes": 17371
+  },
+  "etf_report.md": {
+    "sha256": "a787f43f78ab577b16653fa2dfa8ade037a83592dd6b5bbc1c7a10845ba3da46",
+    "bytes": 2571
+  },
+  "selected_vs_benchmarks_equity.csv": {
+    "sha256": "d92b35b3c569bb2bbcfd582b79bdd6548c6b0019886c7d13a851b469219f228b",
+    "bytes": 299824
+  }
+}

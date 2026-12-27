@@ -1,0 +1,512 @@
+{
+  "provider": "CFTC Traders in Financial Futures Futures Only",
+  "downloaded_at_utc": "2026-08-08T10:46:51.743447+00:00",
+  "config_fingerprint": "9fcba6687df20a9e9d6b12ca1d4cc876e06c8ecff7cc31ee098f77e5af778b34",
+  "normalization": "net_positions_divided_by_open_interest",
+  "first_report_date": "2010-07-20",
+  "last_report_date": "2026-08-04",
+  "common_observations": 838,
+  "years": {
+    "2010": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2010.zip",
+      "archive_bytes": 148054,
+      "table_bytes": 670375,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 24,
+          "first_date": "2010-07-20",
+          "last_date": "2010-12-28"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 24,
+          "first_date": "2010-07-20",
+          "last_date": "2010-12-28"
+        }
+      }
+    },
+    "2011": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2011.zip",
+      "archive_bytes": 336562,
+      "table_bytes": 1502514,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2011-01-04",
+          "last_date": "2011-12-27"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2011-01-04",
+          "last_date": "2011-12-27"
+        }
+      }
+    },
+    "2012": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2012.zip",
+      "archive_bytes": 342397,
+      "table_bytes": 1518792,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 53,
+          "first_date": "2012-01-03",
+          "last_date": "2012-12-31"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 53,
+          "first_date": "2012-01-03",
+          "last_date": "2012-12-31"
+        }
+      }
+    },
+    "2013": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2013.zip",
+      "archive_bytes": 345146,
+      "table_bytes": 1510549,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2013-01-08",
+          "last_date": "2013-12-31"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2013-01-08",
+          "last_date": "2013-12-31"
+        }
+      }
+    },
+    "2014": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2014.zip",
+      "archive_bytes": 342379,
+      "table_bytes": 1488117,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2014-01-07",
+          "last_date": "2014-12-30"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2014-01-07",
+          "last_date": "2014-12-30"
+        }
+      }
+    },
+    "2015": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2015.zip",
+      "archive_bytes": 355771,
+      "table_bytes": 1433689,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2015-01-06",
+          "last_date": "2015-12-29"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2015-01-06",
+          "last_date": "2015-12-29"
+        }
+      }
+    },
+    "2016": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2016.zip",
+      "archive_bytes": 365403,
+      "table_bytes": 1488809,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2016-01-05",
+          "last_date": "2016-12-27"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2016-01-05",
+          "last_date": "2016-12-27"
+        }
+      }
+    },
+    "2017": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2017.zip",
+      "archive_bytes": 395830,
+      "table_bytes": 1641420,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2017-01-03",
+          "last_date": "2017-12-26"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2017-01-03",
+          "last_date": "2017-12-26"
+        }
+      }
+    },
+    "2018": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2018.zip",
+      "archive_bytes": 458570,
+      "table_bytes": 1972132,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 53,
+          "first_date": "2018-01-02",
+          "last_date": "2018-12-31"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 53,
+          "first_date": "2018-01-02",
+          "last_date": "2018-12-31"
+        }
+      }
+    },
+    "2019": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2019.zip",
+      "archive_bytes": 454803,
+      "table_bytes": 1952019,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2019-01-08",
+          "last_date": "2019-12-31"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2019-01-08",
+          "last_date": "2019-12-31"
+        }
+      }
+    },
+    "2020": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2020.zip",
+      "archive_bytes": 430721,
+      "table_bytes": 1820370,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2020-01-07",
+          "last_date": "2020-12-29"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2020-01-07",
+          "last_date": "2020-12-29"
+        }
+      }
+    },
+    "2021": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2021.zip",
+      "archive_bytes": 466549,
+      "table_bytes": 2023386,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2021-01-05",
+          "last_date": "2021-12-28"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2021-01-05",
+          "last_date": "2021-12-28"
+        }
+      }
+    },
+    "2022": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2022.zip",
+      "archive_bytes": 494559,
+      "table_bytes": 2105659,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+            "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2022-01-04",
+          "last_date": "2022-12-27"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE",
+            "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2022-01-04",
+          "last_date": "2022-12-27"
+        }
+      }
+    },
+    "2023": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2023.zip",
+      "archive_bytes": 506931,
+      "table_bytes": 2173118,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2023-01-03",
+          "last_date": "2023-12-26"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2023-01-03",
+          "last_date": "2023-12-26"
+        }
+      }
+    },
+    "2024": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2024.zip",
+      "archive_bytes": 563591,
+      "table_bytes": 2446910,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 53,
+          "first_date": "2024-01-02",
+          "last_date": "2024-12-31"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 53,
+          "first_date": "2024-01-02",
+          "last_date": "2024-12-31"
+        }
+      }
+    },
+    "2025": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2025.zip",
+      "archive_bytes": 627068,
+      "table_bytes": 2852152,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 52,
+          "first_date": "2025-01-07",
+          "last_date": "2025-12-30"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 52,
+          "first_date": "2025-01-07",
+          "last_date": "2025-12-30"
+        }
+      }
+    },
+    "2026": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
+      "archive_bytes": 431870,
+      "table_bytes": 2078094,
+      "contracts": {
+        "equity": {
+          "cftc_contract_market_code": "13874A",
+          "labels": [
+            "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+          ],
+          "observations": 31,
+          "first_date": "2026-01-06",
+          "last_date": "2026-08-04"
+        },
+        "treasury_10y": {
+          "cftc_contract_market_code": "043602",
+          "labels": [
+            "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+          ],
+          "observations": 31,
+          "first_date": "2026-01-06",
+          "last_date": "2026-08-04"
+        }
+      }
+    }
+  },
+  "cache_files": {
+    "fut_fin_txt_2010.zip": {
+      "sha256": "5392a28735d28dcb8feb5e60282c7c686759df9954699b5bcdadcd90db6d7fad",
+      "bytes": 148054
+    },
+    "fut_fin_txt_2011.zip": {
+      "sha256": "583a93474847f1070b213e2b12cfa73c48d9ba05f24f7d001a338de125468b57",
+      "bytes": 336562
+    },
+    "fut_fin_txt_2012.zip": {
+      "sha256": "c5b65a8c3e0f597fae6b41eaba9246e2a995b14de3aa8fd12aabee8d05032a58",
+      "bytes": 342397
+    },
+    "fut_fin_txt_2013.zip": {
+      "sha256": "682e643683c1ca36f723980544f4ff3bef7e0c3d299bc85c0904ef17b97f2780",
+      "bytes": 345146
+    },
+    "fut_fin_txt_2014.zip": {
+      "sha256": "83893048e9a73e8b6e81d9ef7a737f9f86db6bdc28f17d393b8df2e87ab713d6",
+      "bytes": 342379
+    },
+    "fut_fin_txt_2015.zip": {
+      "sha256": "a506b8ceb510fb49b8b21a1687fff35903698b8968d079b9e5f12ce92f96b68e",
+      "bytes": 355771
+    },
+    "fut_fin_txt_2016.zip": {
+      "sha256": "e8570bcd83df5c3e25aca61a59985001db83a8299a25943525c8d109ffc94a15",
+      "bytes": 365403
+    },
+    "fut_fin_txt_2017.zip": {
+      "sha256": "e6e2dd537efcc57cdd6cdcc4e45e567fd47e65d8afc8369d8383bf09195ae7f5",
+      "bytes": 395830
+    },
+    "fut_fin_txt_2018.zip": {
+      "sha256": "6843d130a25a17c6248df67463810f02077ef4eeafdd629299d21c18f5125e40",
+      "bytes": 458570
+    },
+    "fut_fin_txt_2019.zip": {
+      "sha256": "631b31880d513072aa50d63117c896184dd35db3cc8fcdd6debd80197ee7a661",
+      "bytes": 454803
+    },
+    "fut_fin_txt_2020.zip": {
+      "sha256": "c90d98d94db708772d669f263fb8061c75f8a7f681ba231fb21247e5c9798e6b",
+      "bytes": 430721
+    },
+    "fut_fin_txt_2021.zip": {
+      "sha256": "5c929991038c70ae2501661b6d442b9e784d3c29d3166ceac2e21b45ac93d56a",
+      "bytes": 466549
+    },
+    "fut_fin_txt_2022.zip": {
+      "sha256": "94c9c1fdee9dfbe377a09923ddfe26b88d3460605dd076081f221ad367d88601",
+      "bytes": 494559
+    },
+    "fut_fin_txt_2023.zip": {
+      "sha256": "43c3dbdd4d01fceefad5e457003751cdc0974c7cf46097b322e26e9e2fe44d7a",
+      "bytes": 506931
+    },
+    "fut_fin_txt_2024.zip": {
+      "sha256": "3f00585741a7cf76c207df640951d644dd91ff22a1106b38ca37a2469c765637",
+      "bytes": 563591
+    },
+    "fut_fin_txt_2025.zip": {
+      "sha256": "2ea0cda6395f7dd6501c27422be3763e1f2f5b41b768cfd36b871f092a07d438",
+      "bytes": 627068
+    },
+    "fut_fin_txt_2026.zip": {
+      "sha256": "a4ffcf3bb82606d167b3492c826f2b03ced9df2a88e292bb9213fa78c464ecea",
+      "bytes": 431870
+    },
+    "net_position_shares.parquet": {
+      "sha256": "345132672081845bb1d14d20b65aa5c04be969751df4a131671f629e14523daa",
+      "bytes": 60440
+    }
+  }
+}

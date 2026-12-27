@@ -1,0 +1,150 @@
+project:
+  name: cboe_skew_vvix_tailrisk_alpha_v1
+  seed: 20260808
+
+data:
+  provider: yfinance
+  start: "2007-01-01"
+  end_exclusive: "2026-08-09"
+  benchmark: SPY
+  min_history_bars: 3000
+  min_assets: 2
+  cache_dir: tailrisk_market_cache
+  universe: [SPY, SHY]
+
+external_signals:
+  provider: Cboe Global Indices
+  cache_dir: tailrisk_signal_cache
+  series:
+    SKEW:
+      url: "https://cdn.cboe.com/api/global/us_indices/daily_prices/SKEW_History.csv"
+    VVIX:
+      url: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv"
+  required_columns: [DATE]
+  value_columns:
+    SKEW: SKEW
+    VVIX: VVIX
+  signal_observation: official_daily_close
+  maximum_forward_fill_sessions: 0
+  smoothing_window_sessions: 21
+  rolling_zscore_window_sessions: 252
+  rolling_zscore_min_sessions: 200
+  rolling_zscore_ddof: 0
+
+# 共享加载器兼容字段；实际策略由 protocol/candidates 唯一决定。
+strategy:
+  factors: [mom_12_1]
+  factor_weighting: equal
+  winsor_quantile: 0.01
+  beta_window: 60
+  size_window: 20
+  min_ic_history: 252
+  factor_rebalance_bars: 21
+  portfolio_rebalance_bars: 1
+  maxir_shrinkage: 0.30
+  tail_fraction: 0.20
+  rank_exit_fraction: 0.20
+  gross_exposure: 0.98
+
+execution:
+  initial_cash: 1000000.0
+  commission_bps: 2.0
+  slippage_bps: 3.0
+  short_borrow_annual: 0.0
+  signal_time: close
+  fill_time: next_open
+
+validation:
+  train_fraction: 0.60
+  validation_fraction: 0.20
+  test_fraction: 0.20
+
+protocol:
+  name: cboe_tailrisk_discovery_v1
+  status: preregistered_before_signal_download_and_run
+  frozen_at: "2026-08-08T19:06:39+08:00"
+  development_start: "2008-01-02"
+  development_end: "2018-12-31"
+  validation_start: "2019-01-02"
+  validation_end: "2022-12-30"
+  confirmation_start: "2023-01-03"
+  costs_bps_one_way: [5.0, 10.0, 25.0]
+  prior_global_trials: 32
+  selection_metric: development_sharpe_25bps
+  target_gross_exposure: 0.98
+  risk_asset: SPY
+  defensive_asset: SHY
+  signal_assets_are_never_traded: [SKEW, VVIX]
+  signal_close_to_execution_lag_sessions: 1
+  target_emission: on_regime_change_and_first_valid_day
+  note: "SKEW/VVIX 仅作为 Cboe 官方收盘信号，21 日平滑后以 252 日总体标准差 z-score 判定；所有目标只在下一交易日开盘执行。候选、方向、阈值、日期与门槛在下载历史 CSV 前冻结。"
+  amendments:
+    - at: "2026-08-08T19:13:47+08:00"
+      scope: post_download_series_value_column_alias_before_signal_parsing
+      original_frozen_config_sha256: "109314c55b620094976e00bb1031b2890c9c17a6e20579d99431ad60447f4f2b"
+      detail: "首次 Cboe 解析在 SKEW 表头校验处中止；只读取两份 CSV 首行，确认官方字段分别为 DATE,SKEW 与 DATE,VVIX。仅将每个系列的 value column 显式映射；未解析历史值、生成信号或运行回测，候选、方向、阈值、窗口、日期和门槛未改变。"
+  literature_basis:
+    - url: "https://www.cboe.com/us/indices/dashboard/skew/"
+      use: "Cboe SKEW 的官方定义与历史数据来源。"
+    - url: "https://www.cboe.com/us/indices/dashboard/vvix/"
+      use: "Cboe VVIX 的官方定义与历史数据来源。"
+    - doi: "10.1016/j.jfineco.2012.07.002"
+      use: "市场偏度风险只用于提出高/低 SKEW 两个事前方向，不外推横截面结论。"
+    - doi: "10.1093/rapstu/rax019"
+      use: "波动率的波动率只用于提出高/低 VVIX 两个事前方向。"
+
+development_gates:
+  min_sharpe_25bps: 0.65
+  min_annual_capm_alpha: 0.00
+  max_capm_alpha_bh_q_value: 0.10
+  max_global_bonferroni_p: 0.10
+  max_drawdown_pct_10bps: 25.0
+  max_annual_turnover: 20.0
+
+holdout_gates:
+  min_sharpe_10bps: 0.50
+  min_cagr_10bps: 0.03
+  min_annual_capm_alpha: 0.00
+  max_drawdown_pct_10bps: 25.0
+
+batch_gates:
+  max_pbo: 0.50
+  max_probability_selected_oos_loss: 0.50
+  min_engine_return_correlation: 0.98
+  max_engine_equity_gap_pct: 3.0
+  max_rejected_orders: 0
+
+candidates:
+  skew_high_premium:
+    description: "平滑 SKEW z-score 非负时持有 SPY，否则持有 SHY，检验高尾部风险定价补偿。"
+    method: single_threshold
+    signal: SKEW
+    operator: greater_equal
+    threshold: 0.0
+
+  skew_low_stress:
+    description: "平滑 SKEW z-score 非正时持有 SPY，否则持有 SHY，检验低尾部压力防御方向。"
+    method: single_threshold
+    signal: SKEW
+    operator: less_equal
+    threshold: 0.0
+
+  vvix_high_premium:
+    description: "平滑 VVIX z-score 非负时持有 SPY，否则持有 SHY，检验高波动率不确定性补偿。"
+    method: single_threshold
+    signal: VVIX
+    operator: greater_equal
+    threshold: 0.0
+
+  vvix_low_stress:
+    description: "平滑 VVIX z-score 非正时持有 SPY，否则持有 SHY，检验低波动率不确定性防御方向。"
+    method: single_threshold
+    signal: VVIX
+    operator: less_equal
+    threshold: 0.0
+
+  joint_extreme_tail_guard:
+    description: "仅当 SKEW 与 VVIX 平滑 z-score 同时达到 +1 时转 SHY，其余时间持有 SPY。"
+    method: joint_extreme_guard
+    signals: [SKEW, VVIX]
+    defensive_threshold: 1.0

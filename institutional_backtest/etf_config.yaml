@@ -1,0 +1,118 @@
+project:
+  name: cross_asset_etf_tactical_alpha_v1
+  seed: 20260808
+
+data:
+  provider: yfinance
+  start: "2007-06-01"
+  end_exclusive: "2026-08-09"
+  benchmark: SPY
+  min_history_bars: 756
+  min_assets: 10
+  cache_dir: etf_data_cache
+  universe: [SPY, IWM, EFA, EEM, VNQ, IEF, TLT, LQD, HYG, GLD, DBC, SHY]
+
+# load_config 的通用边界；ETF 研究使用下面 protocol/candidates，不调用横截面因子组合。
+strategy:
+  factors: [mom_12_1]
+  factor_weighting: equal
+  winsor_quantile: 0.01
+  beta_window: 60
+  size_window: 20
+  min_ic_history: 252
+  factor_rebalance_bars: 21
+  portfolio_rebalance_bars: 21
+  maxir_shrinkage: 0.30
+  tail_fraction: 0.20
+  rank_exit_fraction: 0.20
+  gross_exposure: 1.00
+
+execution:
+  initial_cash: 1000000.0
+  commission_bps: 2.0
+  slippage_bps: 3.0
+  short_borrow_annual: 0.0
+  signal_time: close
+  fill_time: next_open
+
+# 仅满足共享配置加载器；本批实际切分由 protocol 的显式日期唯一决定。
+validation:
+  train_fraction: 0.60
+  validation_fraction: 0.20
+  test_fraction: 0.20
+
+protocol:
+  name: cross_asset_etf_tactical_discovery_v1
+  status: preregistered_before_download_and_run
+  frozen_at: "2026-08-08T17:35:00+08:00"
+  development_start: "2009-01-02"
+  development_end: "2018-12-31"
+  validation_start: "2019-01-02"
+  validation_end: "2022-12-30"
+  confirmation_start: "2023-01-03"
+  costs_bps_one_way: [5.0, 10.0, 25.0]
+  prior_global_trials: 12
+  selection_metric: development_sharpe_25bps
+  note: "每个候选只有一个固定公式；开发段可选择，后两段只否决。未投资权重保留为零收益现金。"
+  amendments:
+    - at: "2026-08-08T17:38:00+08:00"
+      scope: loader_compatibility_only
+      detail: "首次运行在下载或计算前因缺少共享 validation 字段停止；补入未被本运行器读取的 60/20/20 占位字段。候选、日期、门槛和公式均未改变。"
+    - at: "2026-08-08T17:48:00+08:00"
+      scope: stricter_execution_invariant_after_run
+      detail: "补入零拒单硬门槛。开发期预选候选已有 101 个拒单，只会增加失败原因，不会使任何候选晋级。"
+    - at: "2026-08-08T17:55:00+08:00"
+      scope: stricter_global_multiplicity_gate_after_review
+      detail: "把已计算的累计 17 次试验 Bonferroni p<=0.10 纳入开发硬门槛。所有候选此前已因其他开发门槛失败，因此不改变裁决。"
+
+development_gates:
+  min_sharpe_25bps: 0.65
+  min_annual_capm_alpha: 0.00
+  max_capm_alpha_bh_q_value: 0.10
+  max_global_bonferroni_p: 0.10
+  max_drawdown_pct_10bps: 25.0
+  max_annual_turnover: 5.0
+
+holdout_gates:
+  min_sharpe_10bps: 0.50
+  min_cagr_10bps: 0.03
+  max_drawdown_pct_10bps: 25.0
+
+batch_gates:
+  max_pbo: 0.50
+  max_probability_selected_oos_loss: 0.50
+  min_engine_return_correlation: 0.98
+  max_engine_equity_gap_pct: 3.0
+  max_rejected_orders: 0
+
+candidates:
+  dual_momentum_12_1_top4:
+    description: "12-1 月绝对动量为正的 ETF 中选择相对动量前四，按 60 日逆波动配置。"
+    method: dual_momentum
+    lookback_bars: 252
+    skip_bars: 21
+    top_n: 4
+
+  dual_momentum_6_1_top4:
+    description: "6-1 月绝对动量为正的 ETF 中选择相对动量前四，按 60 日逆波动配置。"
+    method: dual_momentum
+    lookback_bars: 126
+    skip_bars: 21
+    top_n: 4
+
+  time_series_momentum_12_1:
+    description: "所有 12-1 月动量为正的 ETF 按 60 日逆波动配置，否则持有现金。"
+    method: time_series_momentum
+    lookback_bars: 252
+    skip_bars: 21
+
+  ensemble_trend_3_6_12:
+    description: "3、6、12 月收益中至少两个为正的 ETF 按 60 日逆波动配置。"
+    method: ensemble_trend
+    lookbacks: [63, 126, 252]
+    min_positive: 2
+
+  sma_200_defensive:
+    description: "收盘价高于 200 日均线的 ETF 按 60 日逆波动配置，否则持有现金。"
+    method: sma_filter
+    lookback_bars: 200

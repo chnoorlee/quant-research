@@ -1,0 +1,110 @@
+{
+  "provider": "yfinance",
+  "yfinance_version": "1.5.2",
+  "downloaded_at_utc": "2026-08-08T06:55:03.766222+00:00",
+  "requested_start": "2013-01-01",
+  "requested_end_exclusive": "2026-08-09",
+  "actual_start": "2013-01-02",
+  "actual_end": "2026-08-07",
+  "requested_symbols": [
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "NVDA",
+    "TSLA",
+    "BRK-B",
+    "JPM",
+    "V",
+    "MA",
+    "UNH",
+    "XOM",
+    "JNJ",
+    "PG",
+    "HD",
+    "COST",
+    "ABBV",
+    "BAC",
+    "KO",
+    "PEP",
+    "MRK",
+    "AVGO",
+    "WMT",
+    "CRM",
+    "CSCO",
+    "ORCL",
+    "ADBE",
+    "NFLX",
+    "AMD"
+  ],
+  "included_symbols": [
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "NVDA",
+    "TSLA",
+    "BRK-B",
+    "JPM",
+    "V",
+    "MA",
+    "UNH",
+    "XOM",
+    "JNJ",
+    "PG",
+    "HD",
+    "COST",
+    "ABBV",
+    "BAC",
+    "KO",
+    "PEP",
+    "MRK",
+    "AVGO",
+    "WMT",
+    "CRM",
+    "CSCO",
+    "ORCL",
+    "ADBE",
+    "NFLX",
+    "AMD"
+  ],
+  "dropped_symbols": [],
+  "benchmark": "SPY",
+  "bars": 3420,
+  "config_fingerprint": "e3dfe995d280e056c31a698a395eaa523f65d6b1cb6dcdd7192cd293d38581a2",
+  "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+  "known_limitations": [
+    "current frozen universe creates survivorship and selection bias",
+    "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+    "delisting returns, borrow availability, and historical borrow fees are absent"
+  ],
+  "cache_integrity_migrated_after_validation": true,
+  "cache_files": {
+    "open.parquet": {
+      "sha256": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+      "bytes": 967619
+    },
+    "high.parquet": {
+      "sha256": "0993682620704e8ad6ca166d41a1aa3b5b30c6b348562f216bdd45865a5a6922",
+      "bytes": 967966
+    },
+    "low.parquet": {
+      "sha256": "354c4af0fd1c0a8a22eb369d0918111cc99dbebdc10d45cebe15b17f1de268d0",
+      "bytes": 968067
+    },
+    "close.parquet": {
+      "sha256": "9556156b8e2c046f8a3891f922127a1dd19b005f4aab2b67470d3c39014e2115",
+      "bytes": 770782
+    },
+    "volume.parquet": {
+      "sha256": "ab5c48548c4cf5f49c8b942fcd49b5f7f45e9a735fa665456fc2401d77ab50d3",
+      "bytes": 757866
+    },
+    "benchmark.parquet": {
+      "sha256": "3ce2ca00ba98909d1fd52446c058fa35d14bfea9a18a50e7ebf93abf19804274",
+      "bytes": 56841
+    }
+  }
+}

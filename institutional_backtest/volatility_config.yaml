@@ -1,0 +1,138 @@
+project:
+  name: vix_term_structure_timing_alpha_v1
+  seed: 20260808
+
+data:
+  provider: yfinance
+  start: "2007-01-01"
+  end_exclusive: "2026-08-09"
+  benchmark: SPY
+  min_history_bars: 3000
+  min_assets: 2
+  cache_dir: volatility_market_cache
+  universe: [SPY, SHY]
+
+external_signals:
+  provider: Cboe Global Indices
+  cache_dir: volatility_signal_cache
+  series:
+    VIX:
+      url: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+    VIX3M:
+      url: "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv"
+  required_columns: [DATE, CLOSE]
+  signal_observation: official_daily_close
+  maximum_forward_fill_sessions: 0
+
+# 共享加载器兼容字段；实际策略由 protocol/candidates 唯一决定。
+strategy:
+  factors: [mom_12_1]
+  factor_weighting: equal
+  winsor_quantile: 0.01
+  beta_window: 60
+  size_window: 20
+  min_ic_history: 252
+  factor_rebalance_bars: 21
+  portfolio_rebalance_bars: 1
+  maxir_shrinkage: 0.30
+  tail_fraction: 0.20
+  rank_exit_fraction: 0.20
+  gross_exposure: 0.98
+
+execution:
+  initial_cash: 1000000.0
+  commission_bps: 2.0
+  slippage_bps: 3.0
+  short_borrow_annual: 0.0
+  signal_time: close
+  fill_time: next_open
+
+validation:
+  train_fraction: 0.60
+  validation_fraction: 0.20
+  test_fraction: 0.20
+
+protocol:
+  name: vix_term_structure_timing_discovery_v1
+  status: preregistered_before_signal_download_and_run
+  frozen_at: "2026-08-08T18:04:00+08:00"
+  development_start: "2008-01-02"
+  development_end: "2018-12-31"
+  validation_start: "2019-01-02"
+  validation_end: "2022-12-30"
+  confirmation_start: "2023-01-03"
+  costs_bps_one_way: [5.0, 10.0, 25.0]
+  prior_global_trials: 22
+  selection_metric: development_sharpe_25bps
+  target_gross_exposure: 0.98
+  risk_asset: SPY
+  defensive_asset: SHY
+  signal_assets_are_never_traded: [VIX, VIX3M]
+  signal_close_to_execution_lag_sessions: 1
+  binary_target_emission: on_regime_change_and_first_valid_day
+  continuous_target_emission: daily
+  note: "VIX/VIX3M 当日官方收盘值只能生成下一交易日开盘目标。候选、阈值、日期在下载两份 Cboe 历史 CSV 前冻结。此前日历区间已用于其他机制，故全局 Bonferroni 与前瞻验证仍为必要门槛。"
+  amendments:
+    - at: "2026-08-08T18:07:21+08:00"
+      scope: pre_download_execution_clarification
+      detail: "官方信号尚未下载；明确二元状态仅在首次有效日或状态变化时发出目标，连续波动目标每日发出，避免把维持仓位误写成每日再平衡。候选公式、阈值和日期未改变。"
+  literature_basis:
+    - url: "https://www.cboe.com/us/indices/dashboard/vix3m/"
+      use: "VIX3M 的官方定义与历史数据来源。"
+    - doi: "10.21314/jor.2022.031"
+      use: "VIX 期限结构只用于提出事前风险状态假设。"
+    - doi: "10.1111/jofi.12513"
+      use: "隐含波动缩放只用于提出固定目标波动候选。"
+
+development_gates:
+  min_sharpe_25bps: 0.65
+  min_annual_capm_alpha: 0.00
+  max_capm_alpha_bh_q_value: 0.10
+  max_global_bonferroni_p: 0.10
+  max_drawdown_pct_10bps: 25.0
+  max_annual_turnover: 20.0
+
+holdout_gates:
+  min_sharpe_10bps: 0.50
+  min_cagr_10bps: 0.03
+  min_annual_capm_alpha: 0.00
+  max_drawdown_pct_10bps: 25.0
+
+batch_gates:
+  max_pbo: 0.50
+  max_probability_selected_oos_loss: 0.50
+  min_engine_return_correlation: 0.98
+  max_engine_equity_gap_pct: 3.0
+  max_rejected_orders: 0
+
+candidates:
+  vix_curve_contango:
+    description: "VIX/VIX3M 小于 1 时持有 SPY，否则持有 SHY。"
+    method: curve_threshold
+    risk_on_ratio_below: 1.00
+
+  vix_curve_hysteresis:
+    description: "VIX/VIX3M 不高于 0.97 进入风险状态，不低于 1.03 退出，中间保持上一状态。"
+    method: curve_hysteresis
+    enter_risk_on_ratio_at_or_below: 0.97
+    exit_risk_on_ratio_at_or_above: 1.03
+    initial_state: defensive
+
+  vix_curve_and_equity_trend:
+    description: "VIX/VIX3M 小于 1 且 SPY 高于 200 日均线时持有 SPY，否则持有 SHY。"
+    method: curve_and_trend
+    risk_on_ratio_below: 1.00
+    trend_window_bars: 200
+
+  vix_percentile_and_trend:
+    description: "VIX 低于过去 252 日的 80% 分位且 SPY 高于 200 日均线时持有 SPY，否则持有 SHY。"
+    method: percentile_and_trend
+    vix_percentile_window_bars: 252
+    vix_percentile: 0.80
+    trend_window_bars: 200
+
+  vix_implied_vol_target:
+    description: "以 VIX/100 作为风险估计，将 SPY 仓位固定缩放至 10% 目标波动，上限 98%，余额持有 SHY。"
+    method: implied_vol_target
+    target_annual_volatility: 0.10
+    minimum_implied_volatility: 0.05

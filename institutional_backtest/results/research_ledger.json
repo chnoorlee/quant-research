@@ -1,0 +1,111 @@
+{
+  "status": "NO_LIVE_ALPHA_FOUND",
+  "alpha_found": false,
+  "global_nonbaseline_trial_count": 42,
+  "historical_survivor_count": 0,
+  "live_ready_count": 0,
+  "batches": [
+    {
+      "name": "cost_control_extension_v1",
+      "candidate_trials": 5,
+      "verdict": "RESEARCH_DIRECTION_ONLY",
+      "selected_by_development_only": "monthly_positive_icir",
+      "historical_survivor": false,
+      "report": "extension_report.json",
+      "report_sha256": "5d34186b283122ad455b56a268e7a4718da6b806aae39c00a71e7013c2ccae8c",
+      "config": "extension_config.yaml",
+      "config_sha256": "6505cc12ec632fab1878cca493e80aa53f25906d7bf34d404e035ee50e57dfd4"
+    },
+    {
+      "name": "orthogonal_ohlcv_v2",
+      "candidate_trials": 7,
+      "verdict": "BATCH_REJECT",
+      "selected_by_development_only": "residual_momentum",
+      "historical_survivor": false,
+      "report": "orthogonal_report.json",
+      "report_sha256": "57e98f9b777d8045fada259c45961965b9ce1df3e55a8028716605615e7f471a",
+      "config": "orthogonal_config.yaml",
+      "config_sha256": "233de087bf07e6eaadae25275340861d25f4081c80595a4839d64ef34f00eb73"
+    },
+    {
+      "name": "cross_asset_etf_v1",
+      "candidate_trials": 5,
+      "verdict": "BATCH_REJECT",
+      "selected_by_development_only": "ensemble_trend_3_6_12",
+      "historical_survivor": false,
+      "report": "etf_report.json",
+      "report_sha256": "1c6c1427339a9717df9445b215b4d51cafbf9ea292a59d4cc89466a21c24c8bd",
+      "config": "etf_config.yaml",
+      "config_sha256": "f048c86a9ce08cfe2a40e70c15355d0f2fd66d1c352cb21cecbab998012f2a0e"
+    },
+    {
+      "name": "sector_rotation_breadth_v1",
+      "candidate_trials": 5,
+      "verdict": "BATCH_REJECT",
+      "selected_by_development_only": "sector_breadth_switch_6_of_9",
+      "historical_survivor": false,
+      "report": "sector_report.json",
+      "report_sha256": "1e3661a079e6bf8adf0863e1b202624d71bb9dfe4ccf13bb6e1e4bfcbaf07b7b",
+      "config": "sector_config.yaml",
+      "config_sha256": "2ed2b825c5d4402f2a6cff5992718e7d4d1a18a0b3352935884192182e49f50e"
+    },
+    {
+      "name": "vix_term_structure_timing_v1",
+      "candidate_trials": 5,
+      "verdict": "BATCH_REJECT",
+      "selected_by_development_only": "vix_curve_hysteresis",
+      "historical_survivor": false,
+      "report": "volatility_report.json",
+      "report_sha256": "ff3d3a88227cbf9c57db8f9eaf1fd4d48d2ddfc23bd22d0868d085048160b40f",
+      "config": "volatility_config.yaml",
+      "config_sha256": "8eceb74b3685896fa46dbe0d1670abdb4fc881d8c3db2e87c9c6109b2b0864e5"
+    },
+    {
+      "name": "cftc_financial_positioning_v1",
+      "candidate_trials": 5,
+      "verdict": "BATCH_REJECT",
+      "selected_by_development_only": "asset_manager_relative_rotation",
+      "historical_survivor": false,
+      "report": "positioning_report.json",
+      "report_sha256": "49b42d9187412cef244309020eab15f342875caaf6a90a7d22369c7b44d6ca39",
+      "config": "positioning_config.yaml",
+      "config_sha256": "6aca0c8d3bc8fd1054a893058f71c44fc1c9eae7f3338034bf30c7c975f728bf"
+    },
+    {
+      "name": "cboe_skew_vvix_tailrisk_v1",
+      "candidate_trials": 5,
+      "verdict": "BATCH_REJECT",
+      "selected_by_development_only": "joint_extreme_tail_guard",
+      "historical_survivor": false,
+      "report": "tailrisk_report.json",
+      "report_sha256": "41567c4b51ffdca0dc4062021d368b017f1287db8a8f8b0f3eae6a5905fc370f",
+      "config": "tailrisk_config.yaml",
+      "config_sha256": "05b8ff13798d4a1b3c413e92bf657b16a5c1abe1de4a8f98ce6957c2e18f9410"
+    },
+    {
+      "name": "fred_curve_credit_macro_v2",
+      "candidate_trials": 5,
+      "verdict": "BATCH_REJECT",
+      "selected_by_development_only": "joint_curve_credit_guard",
+      "historical_survivor": false,
+      "report": "macro_report.json",
+      "report_sha256": "be71a215cdec0a66505cfac2f34f64be014fb257479c8ab061e29d3eaca41b56",
+      "config": "macro_config.yaml",
+      "config_sha256": "98cbaf25274cb4cee933e84c8028a3d53d680923361d2b83e1031d0b67948de8"
+    }
+  ],
+  "acceptance_contract": {
+    "path": "alpha_acceptance_contract.yaml",
+    "sha256": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75"
+  },
+  "next_allowed_research": [
+    "point-in-time single-stock universe with delisted returns and borrow history",
+    "auditable continuous futures data with roll and financing ledger",
+    "point-in-time macro or options data with known release timestamps"
+  ],
+  "forbidden_next_actions": [
+    "selecting a candidate because it performed well in validation or confirmation",
+    "searching more OHLCV windows on the same equity or ETF samples",
+    "claiming live profitability from a historical survivor"
+  ]
+}

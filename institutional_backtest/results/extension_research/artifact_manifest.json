@@ -1,0 +1,26 @@
+{
+  "candidate_equities.csv": {
+    "sha256": "8dd65c8426fd3c6e1e1f7d5f42982b905e576fc7ff856a8f41d8a53bb237fdb2",
+    "bytes": 142223
+  },
+  "candidate_scorecard.csv": {
+    "sha256": "b1ab502fdb18c47e998cad10b431d71381771b4295712ef0cbf9cfbbc4d7a31d",
+    "bytes": 2585
+  },
+  "candidate_yearly.csv": {
+    "sha256": "ce7712516ff54455c0facb80c0f0327c3df128523a46661eadce8301f17cf0f7",
+    "bytes": 17723
+  },
+  "extension_dashboard.png": {
+    "sha256": "441df2b9c1be8dadf3923b638bd6a605ec925ebe3a00b7b84a2c44443e0ec35f",
+    "bytes": 227359
+  },
+  "extension_report.json": {
+    "sha256": "5d34186b283122ad455b56a268e7a4718da6b806aae39c00a71e7013c2ccae8c",
+    "bytes": 11452
+  },
+  "extension_report.md": {
+    "sha256": "96175f9e8e228b376ebba86e73ee02c5f4f6601a3ba6d7fc805d8faeaef6258c",
+    "bytes": 3069
+  }
+}

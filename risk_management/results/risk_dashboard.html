@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日风险仪表板 2026-06-06</title>
+<style>
+*{box-sizing:border-box} body{font-family:'Segoe UI','Microsoft YaHei',Arial,sans-serif;margin:0;background:#f4f6f9;color:#1a1f29}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #14213d;padding-bottom:10px}
+.top h1{font-size:20px;margin:0;color:#14213d} .sub{color:#666;font-size:13px}
+.badge{padding:8px 18px;border-radius:20px;font-weight:700;color:#fff;font-size:16px;background:#b00020}
+.banner{background:#fdecea;color:#b00020;border-left:5px solid #b00020;padding:10px 14px;margin:14px 0;border-radius:4px;font-weight:600}
+.kpis{display:flex;gap:12px;margin:16px 0;flex-wrap:wrap}
+.kpi{flex:1;min-width:150px;background:#fff;border:1px solid #e3e7ee;border-radius:8px;padding:12px 14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.kl{font-size:12px;color:#6b7280} .kv{font-size:22px;font-weight:700;color:#14213d;margin:2px 0} .ks{font-size:11px;color:#9aa1ad}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fff;border:1px solid #e3e7ee;border-radius:8px;padding:14px 16px;margin-bottom:16px}
+.card h2{font-size:14px;margin:0 0 10px;color:#1f4e79;border-bottom:1px solid #eef1f5;padding-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:12.5px} th,td{text-align:left;padding:5px 6px;border-bottom:1px solid #f0f2f5}
+th{color:#6b7280;font-weight:600} .num{text-align:right;font-variant-numeric:tabular-nums}
+.pill{padding:1px 8px;border-radius:10px;font-size:11px;font-weight:700}
+.barbg{background:#eef1f5;border-radius:4px;height:9px;width:90px} .bar{height:9px;border-radius:4px}
+ul.chk{list-style:none;padding:0;margin:0;font-size:13px;line-height:1.9}
+.foot{color:#9aa1ad;font-size:11px;text-align:center;margin-top:18px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<div class="top"><div><h1>每日风险仪表板 · Daily Risk Dashboard</h1><div class="sub">asof 2026-06-06 · 多空股票组合 · 机密</div></div><div class="badge">RED</div></div>
+<div class="banner">需立即处置: 最大单票|敞口| (EQ001)</div>
+<div class="kpis">
+<div class="kpi"><div class="kl">AUM</div><div class="kv">600 亿</div><div class="ks">自有资本</div></div>
+<div class="kpi"><div class="kl">毛杠杆</div><div class="kv">2.55x</div><div class="ks">净 0.05x</div></div>
+<div class="kpi"><div class="kl">1日 99% VaR</div><div class="kv">13.3 亿</div><div class="ks">2.2% AUM · ES 14.9亿</div></div>
+<div class="kpi"><div class="kl">回撤治理</div><div class="kv">0.25×</div><div class="ks">回撤 -8.1% · DERISK</div></div>
+<div class="kpi"><div class="kl">最坏情景</div><div class="kv">-21%</div><div class="ks">2007 量化踩踏(L/S反转)</div></div>
+</div>
+<div class="card"><h2>风险限额 Risk Limits</h2>
+<table><tr><th>限额</th><th class="num">当前</th><th class="num">上限</th><th>利用率</th><th class="num"></th><th>状态</th></tr><tr><td>毛杠杆 Gross Leverage</td><td class="num">2.550x</td><td class="num">3.000</td><td><div class="barbg"><div class="bar" style="width:56%;background:#b8860b"></div></div></td><td class="num">85%</td><td><span class="pill" style="color:#b8860b;background:#fff8e1">WARN</span></td></tr><tr><td>净敞口 |Net| Leverage</td><td class="num">0.045x</td><td class="num">0.500</td><td><div class="barbg"><div class="bar" style="width:6%;background:#1b7f3b"></div></div></td><td class="num">9%</td><td><span class="pill" style="color:#1b7f3b;background:#e8f5e9">OK</span></td></tr><tr><td>最大单票|敞口| (EQ001)</td><td class="num">0.056%AUM</td><td class="num">0.050</td><td><div class="barbg"><div class="bar" style="width:74%;background:#b00020"></div></div></td><td class="num">112%</td><td><span class="pill" style="color:#b00020;background:#fdecea">BREACH</span></td></tr><tr><td>最大行业净敞口 (Financials)</td><td class="num">0.122%AUM</td><td class="num">0.200</td><td><div class="barbg"><div class="bar" style="width:40%;background:#1b7f3b"></div></div></td><td class="num">61%</td><td><span class="pill" style="color:#1b7f3b;background:#e8f5e9">OK</span></td></tr><tr><td>前5大集中度/毛敞口</td><td class="num">0.110</td><td class="num">0.400</td><td><div class="barbg"><div class="bar" style="width:18%;background:#1b7f3b"></div></div></td><td class="num">27%</td><td><span class="pill" style="color:#1b7f3b;background:#e8f5e9">OK</span></td></tr><tr><td>1日99% VaR/AUM</td><td class="num">0.022%AUM</td><td class="num">0.035</td><td><div class="barbg"><div class="bar" style="width:42%;background:#1b7f3b"></div></div></td><td class="num">63%</td><td><span class="pill" style="color:#1b7f3b;background:#e8f5e9">OK</span></td></tr><tr><td>当前回撤</td><td class="num">-0.081</td><td class="num">-0.150</td><td><div class="barbg"><div class="bar" style="width:36%;background:#1b7f3b"></div></div></td><td class="num">54%</td><td><span class="pill" style="color:#1b7f3b;background:#e8f5e9">OK</span></td></tr></table></div>
+<div class="grid">
+<div class="card"><h2>VaR / ES(1日 99%)</h2>
+<table>
+<tr><td>参数法(Cornish-Fisher)</td><td class="num">13.27 亿</td><td class="num">ES 14.88</td></tr>
+<tr><td>历史模拟</td><td class="num">12.39 亿</td><td class="num">ES 13.73</td></tr>
+<tr><td>蒙特卡洛(Student-t)</td><td class="num">14.24 亿</td><td class="num">ES 19.04</td></tr>
+<tr><td>组合日波动</td><td class="num">5.58 亿</td><td class="num">峰度0.1</td></tr>
+</table></div>
+<div class="card"><h2>风险贡献 Top(成分VaR)</h2><table><tr><th>标的</th><th class="num">成分VaR</th><th></th></tr><tr><td>EQ016</td><td class="num">0.77 亿</td><td><div class="barbg"><div class="bar" style="width:100%;background:#1f4e79"></div></div></td></tr><tr><td>EQ039</td><td class="num">0.69 亿</td><td><div class="barbg"><div class="bar" style="width:90%;background:#1f4e79"></div></div></td></tr><tr><td>EQ023</td><td class="num">0.65 亿</td><td><div class="barbg"><div class="bar" style="width:85%;background:#1f4e79"></div></div></td></tr><tr><td>EQ031</td><td class="num">0.63 亿</td><td><div class="barbg"><div class="bar" style="width:82%;background:#1f4e79"></div></div></td></tr><tr><td>EQ059</td><td class="num">0.61 亿</td><td><div class="barbg"><div class="bar" style="width:79%;background:#1f4e79"></div></div></td></tr><tr><td>EQ001</td><td class="num">0.58 亿</td><td><div class="barbg"><div class="bar" style="width:76%;background:#1f4e79"></div></div></td></tr><tr><td>EQ057</td><td class="num">0.58 亿</td><td><div class="barbg"><div class="bar" style="width:75%;background:#1f4e79"></div></div></td></tr><tr><td>EQ012</td><td class="num">0.57 亿</td><td><div class="barbg"><div class="bar" style="width:74%;background:#1f4e79"></div></div></td></tr></table></div>
+<div class="card"><h2>压力测试 Stress(损失/AUM)</h2><table><tr><th>情景</th><th class="num">损失</th><th class="num">%AUM</th></tr><tr style="background:#fdecea;font-weight:700"><td>2007 量化踩踏(L/S反转)</td><td class="num">-123.2 亿</td><td class="num">-20.5%</td></tr><tr><td>2020 COVID 崩盘</td><td class="num">-20.7 亿</td><td class="num">-3.4%</td></tr><tr><td>2008 GFC(雷曼周)</td><td class="num">-14.9 亿</td><td class="num">-2.5%</td></tr><tr><td>相关性→1(分散化失效)</td><td class="num">-13.3 亿</td><td class="num">-2.2%</td></tr><tr><td>2022 加息熊市</td><td class="num">-7.9 亿</td><td class="num">-1.3%</td></tr><tr><td>2018 Volmageddon</td><td class="num">-7.2 亿</td><td class="num">-1.2%</td></tr><tr><td>2010 闪崩(流动性)</td><td class="num">-7.1 亿</td><td class="num">-1.2%</td></tr></table>
+<div class="sub" style="margin-top:8px">反向压力(-10%AUM): 市场需跌 -151% 或 L/S反转 3.9%</div></div>
+<div class="card"><h2>相关性 & 流动性</h2>
+<table>
+<tr><td>平均成对相关</td><td class="num">0.220</td></tr>
+<tr><td>PCA 吸收率 / PC1</td><td class="num">51% / 22%</td></tr>
+<tr><td>相关性骤升 z(告警)</td><td class="num">-0.67 (否)</td></tr>
+<tr><td>加权清算天数 / 最大</td><td class="num">15.4 / 65 天</td></tr>
+<tr><td>可清算占比</td><td class="num">1日 0% · 3日 5% · 5日 12% · 10日 50%</td></tr>
+<tr><td>LVaR / 压力LVaR</td><td class="num">22.0 / 39.6 亿</td></tr>
+</table></div>
+</div>
+<div class="card"><h2>每日风险检查清单 Daily Risk Checklist</h2><ul class="chk"><li><span style="color:#1b7f3b;font-weight:700">✓</span> 数据与持仓对账完成(PIT, 无前视)</li><li><span style="color:#1b7f3b;font-weight:700">✓</span> 毛杠杆 2.55x ≤ 上限 3.0x</li><li><span style="color:#1b7f3b;font-weight:700">✓</span> 净敞口 0.05x ≤ 0.5x</li><li><span style="color:#1b7f3b;font-weight:700">✓</span> 1日99% VaR 2.2% ≤ 3.5%AUM</li><li><span style="color:#b00020;font-weight:700">✗</span> 限额突破 = 1(应为0)</li><li><span style="color:#b00020;font-weight:700">✗</span> 回撤治理状态 = DERISK</li><li><span style="color:#1b7f3b;font-weight:700">✓</span> 相关性骤升告警 = False</li><li><span style="color:#1b7f3b;font-weight:700">✓</span> 10日内可清算 ≥ 50%(当前50%)</li><li><span style="color:#b00020;font-weight:700">✗</span> 最坏情景 -21% > -15%AUM</li><li><span style="color:#1b7f3b;font-weight:700">✓</span> 做空借券可得性已确认</li><li><span style="color:#1b7f3b;font-weight:700">✓</span> 熔断/降杠杆预案已就绪</li></ul></div>
+<div class="foot">本仪表板由 run_risk.py 生成 · 合成演示数据 · 方法学示例, 非投资建议</div>
+</div></body></html>

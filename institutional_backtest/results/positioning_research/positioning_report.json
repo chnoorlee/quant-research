@@ -1,0 +1,1009 @@
+{
+  "verdict": "BATCH_REJECT",
+  "live_ready": false,
+  "historical_survivor": false,
+  "selected_by_development_only": "asset_manager_relative_rotation",
+  "protocol": {
+    "name": "cftc_financial_positioning_discovery_v1",
+    "status": "preregistered_before_cftc_archive_or_market_download",
+    "frozen_at": "2026-08-08T18:34:05+08:00",
+    "development_start": "2010-01-04",
+    "development_end": "2018-12-31",
+    "validation_start": "2019-01-02",
+    "validation_end": "2022-12-30",
+    "confirmation_start": "2023-01-03",
+    "costs_bps_one_way": [
+      5.0,
+      10.0,
+      25.0
+    ],
+    "prior_global_trials": 27,
+    "selection_metric": "development_sharpe_25bps",
+    "target_gross_exposure": 0.98,
+    "equity_asset": "SPY",
+    "duration_asset": "IEF",
+    "defensive_asset": "SHY",
+    "publication_lag_calendar_days": 42,
+    "eligible_date_rule": "report_date_plus_calendar_lag",
+    "execution_date_rule": "first_market_session_on_or_after_eligible_date",
+    "target_emission": "on_regime_change_and_first_valid_event",
+    "signal_assets_are_never_traded": [
+      "CFTC_EQUITY_TFF",
+      "CFTC_TREASURY_10Y_TFF"
+    ],
+    "note": "CFTC 报告通常于周五 15:30 ET 发布并反映前周二持仓；为覆盖节假日和历史延迟，所有报告统一延后 42 个日历日，再于不早于 eligible date 的首个市场开盘执行。该滞后是有意保守且在下载任何年度 ZIP 前冻结。",
+    "amendments": [
+      {
+        "at": "2026-08-08T18:36:27+08:00",
+        "scope": "post_download_schema_label_correction_before_position_value_parsing",
+        "original_frozen_config_sha256": "6ffef8d66a7655212bf1147178ed5a54059712fff22503ece3110e7aa3342211",
+        "detail": "首次 2025 ZIP 仅检查表头与合约标识；代码 043602 与预注册一致，但官方标签为 UST 10Y NOTE。仅修正 expected_name_regex；未解析持仓值、未生成信号、未运行回测，候选公式、阈值、日期、42 日滞后和门槛均未改变。"
+      },
+      {
+        "at": "2026-08-08T18:40:18+08:00",
+        "scope": "post_download_historical_date_column_alias_before_position_value_parsing",
+        "prior_amended_config_sha256": "adac301242b5edc263ace6db301a0342765e9f9f07a79453fdc7f2ed01b859a9",
+        "detail": "2010 ZIP 在必需表头校验处中止；早期文件使用 Report_Date_as_MM_DD_YYYY，新文件使用 Report_Date_as_YYYY-MM-DD，但两者值均为 ISO 日期。仅增加这两个官方字段名的互斥 alias；未标准化持仓、未生成信号、未运行回测，研究契约未改变。"
+      },
+      {
+        "at": "2026-08-08T18:43:37+08:00",
+        "scope": "post_download_historical_contract_label_aliases_before_position_value_parsing",
+        "prior_amended_config_sha256": "6cdf8a41921c89f2a287410cd9076d4ee950c61225d90caf19835ba00494259b",
+        "detail": "仅审计 2010-2022 表头及冻结代码到官方名称的映射，确认 2022 年发生标签切换；为两个不变合约代码加入新旧官方标签的精确 alternation。未读取持仓字段、未生成信号或回测；网络在 2023 标签检查前暂时中断，但 2022 已同时包含两套名称。研究契约未改变。"
+      },
+      {
+        "at": "2026-08-08T18:47:21+08:00",
+        "scope": "pre_signal_zscore_reproducibility_clarification",
+        "prior_amended_config_sha256": "23098e4ad0d6c820f92b955450f6a6c89d57a42d36708a5369c5a94d31f4f743",
+        "detail": "年度持仓已完成标准化缓存但尚未查看数值、生成 z-score/目标或运行回测；明确滚动 z-score 使用总体标准差 ddof=0。候选、阈值、窗口、日期、滞后和门槛未改变。"
+      }
+    ],
+    "literature_basis": [
+      {
+        "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm",
+        "use": "官方 TFF Futures Only 年度历史压缩文件。"
+      },
+      {
+        "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm",
+        "use": "官方说明通常周五 15:30 ET 发布、数据截至前周二。"
+      },
+      {
+        "doi": "10.22004/ag.econ.54547",
+        "use": "仅用于提出大型交易者持仓可能含预测信息的事前假设，不外推其农业期货结论。"
+      }
+    ],
+    "effective_development_start": "2012-08-21",
+    "actual_end": "2026-08-07",
+    "candidate_count": 5,
+    "global_trial_count": 32
+  },
+  "gates": {
+    "development": {
+      "min_sharpe_25bps": 0.65,
+      "min_annual_capm_alpha": 0.0,
+      "max_capm_alpha_bh_q_value": 0.1,
+      "max_global_bonferroni_p": 0.1,
+      "max_drawdown_pct_10bps": 25.0,
+      "max_annual_turnover": 12.0
+    },
+    "holdout": {
+      "min_sharpe_10bps": 0.5,
+      "min_cagr_10bps": 0.03,
+      "min_annual_capm_alpha": 0.0,
+      "max_drawdown_pct_10bps": 25.0
+    },
+    "batch": {
+      "max_pbo": 0.5,
+      "max_probability_selected_oos_loss": 0.5,
+      "min_engine_return_correlation": 0.98,
+      "max_engine_equity_gap_pct": 3.0,
+      "max_rejected_orders": 0
+    }
+  },
+  "candidate_scorecard": [
+    {
+      "candidate": "equity_asset_manager_positive",
+      "description": "标普期货资产管理人净持仓/OI 的 156 周 z-score 非负时持有 SPY，否则持有 SHY。",
+      "development_sharpe_10bps": 0.6036387289887075,
+      "development_sharpe_25bps": 0.3620213689701955,
+      "development_cagr_10bps": 0.04966954878250385,
+      "development_max_drawdown_10bps": -0.099454162189621,
+      "development_annual_turnover": 13.582799999999999,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.021571233128925095,
+      "development_capm_beta_25bps": 0.45289103871485126,
+      "development_capm_alpha_t": -0.7783538084326304,
+      "development_capm_alpha_p": 0.43647569315824664,
+      "validation_sharpe_10bps": 0.5193995835056605,
+      "validation_cagr_10bps": 0.07724727157459932,
+      "validation_max_drawdown_10bps": -0.3323792183127139,
+      "validation_capm_annual_alpha_10bps": 0.0003895238777710644,
+      "confirmation_sharpe_10bps": 1.2957823148761913,
+      "confirmation_cagr_10bps": 0.1913904529015491,
+      "confirmation_max_drawdown_10bps": -0.1852868107340524,
+      "confirmation_capm_annual_alpha_10bps": -0.015083780921815372,
+      "development_capm_alpha_bh_q": 0.43647569315824664,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "equity_leveraged_contrarian",
+      "description": "标普期货杠杆资金净持仓 z-score 非正时逆向持有 SPY，否则持有 SHY。",
+      "development_sharpe_10bps": 0.4765476318777803,
+      "development_sharpe_25bps": 0.22644360925055532,
+      "development_cagr_10bps": 0.03294957398392251,
+      "development_max_drawdown_10bps": -0.14805985047149162,
+      "development_annual_turnover": 12.039299999999999,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.021484799089781775,
+      "development_capm_beta_25bps": 0.3261387166672654,
+      "development_capm_alpha_t": -0.8206336680414288,
+      "development_capm_alpha_p": 0.4119773605931444,
+      "validation_sharpe_10bps": 0.25308493915213204,
+      "validation_cagr_10bps": 0.03053404828582007,
+      "validation_max_drawdown_10bps": -0.33154730064850135,
+      "validation_capm_annual_alpha_10bps": -0.06091652591917234,
+      "confirmation_sharpe_10bps": 0.9970257406278245,
+      "confirmation_cagr_10bps": 0.13590843897947447,
+      "confirmation_max_drawdown_10bps": -0.18424473324455493,
+      "confirmation_capm_annual_alpha_10bps": -0.047987340342847344,
+      "development_capm_alpha_bh_q": 0.43647569315824664,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "equity_leveraged_crowding_guard",
+      "description": "标普期货杠杆资金 z-score 低于 +1 时持有 SPY；达到或超过 +1 时转 SHY。",
+      "development_sharpe_10bps": 0.6685686281496667,
+      "development_sharpe_25bps": 0.480074629189926,
+      "development_cagr_10bps": 0.06741501589082222,
+      "development_max_drawdown_10bps": -0.16144185664675514,
+      "development_annual_turnover": 12.965399999999999,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": -0.029933366732749416,
+      "development_capm_beta_25bps": 0.6903419737538711,
+      "development_capm_alpha_t": -1.2168653460565044,
+      "development_capm_alpha_p": 0.22383513855575193,
+      "validation_sharpe_10bps": 0.6224570779384618,
+      "validation_cagr_10bps": 0.11295398406252155,
+      "validation_max_drawdown_10bps": -0.33222147173929417,
+      "validation_capm_annual_alpha_10bps": 0.0022746945356303706,
+      "confirmation_sharpe_10bps": 1.3076319400652419,
+      "confirmation_cagr_10bps": 0.19878343963167544,
+      "confirmation_max_drawdown_10bps": -0.18545706163776998,
+      "confirmation_capm_annual_alpha_10bps": -0.019875850006627383,
+      "development_capm_alpha_bh_q": 0.43647569315824664,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "treasury_asset_manager_duration",
+      "description": "十年期美债期货资产管理人净持仓 z-score 非负时持有 IEF，否则持有 SHY。",
+      "development_sharpe_10bps": 0.35889088964996846,
+      "development_sharpe_25bps": 0.13603871783526353,
+      "development_cagr_10bps": 0.01329172569335313,
+      "development_max_drawdown_10bps": -0.06592946635620667,
+      "development_annual_turnover": 5.5566,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": 0.01738077339688474,
+      "development_capm_beta_25bps": -0.10150971680802241,
+      "development_capm_alpha_t": 1.1885066933322637,
+      "development_capm_alpha_p": 0.23481043875420485,
+      "validation_sharpe_10bps": 0.4239984188682067,
+      "validation_cagr_10bps": 0.022954296274401598,
+      "validation_max_drawdown_10bps": -0.11676267815662378,
+      "validation_capm_annual_alpha_10bps": 0.030729457121053728,
+      "confirmation_sharpe_10bps": 0.41105042829327376,
+      "confirmation_cagr_10bps": 0.026414496144087307,
+      "confirmation_max_drawdown_10bps": -0.09977725495107936,
+      "confirmation_capm_annual_alpha_10bps": 0.023737124049855333,
+      "development_capm_alpha_bh_q": 0.43647569315824664,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    },
+    {
+      "candidate": "asset_manager_relative_rotation",
+      "description": "比较标普与十年期美债资产管理人 z-score；均为负时持有 SHY，否则持有 z-score 较高者对应的 SPY 或 IEF。",
+      "development_sharpe_10bps": 0.9254250441661637,
+      "development_sharpe_25bps": 0.6434813680225567,
+      "development_cagr_10bps": 0.06895955772413975,
+      "development_max_drawdown_10bps": -0.10863264447208576,
+      "development_annual_turnover": 13.5828,
+      "development_average_cash_weight": 0.020000000000000018,
+      "development_capm_annual_alpha_25bps": 0.027368587401488547,
+      "development_capm_beta_25bps": 0.18438668882890044,
+      "development_capm_alpha_t": 0.9184826882896239,
+      "development_capm_alpha_p": 0.3585048272686069,
+      "validation_sharpe_10bps": 0.44611971561917474,
+      "validation_cagr_10bps": 0.06402879025026742,
+      "validation_max_drawdown_10bps": -0.3312603595027197,
+      "validation_capm_annual_alpha_10bps": -0.008107796176209573,
+      "confirmation_sharpe_10bps": 0.6318080802654391,
+      "confirmation_cagr_10bps": 0.07542831800222394,
+      "confirmation_max_drawdown_10bps": -0.16294064177240775,
+      "confirmation_capm_annual_alpha_10bps": -0.053810638871762184,
+      "development_capm_alpha_bh_q": 0.43647569315824664,
+      "development_capm_alpha_global_bonferroni_p": 1.0,
+      "development_pass": false,
+      "validation_pass": false,
+      "confirmation_pass": false
+    }
+  ],
+  "batch_pbo": {
+    "pbo": 0.6309523809523809,
+    "combinations": 252,
+    "blocks": 10,
+    "candidate_count": 5,
+    "probability_selected_oos_loss": 0.0992063492063492,
+    "median_selected_oos_period_sharpe": 0.02355474281324117,
+    "is_to_oos_slope": -0.7882603489248684
+  },
+  "selected_engine_parity": {
+    "daily_return_correlation": 0.9999964350833374,
+    "final_equity_gap_pct": 0.6765757267588502
+  },
+  "selected_backtrader_diagnostics": {
+    "engine_version": "1.9.78.123",
+    "commission_bps": 2.0,
+    "slippage_bps": 3.0,
+    "order_count": 213,
+    "rejected_order_count": 0
+  },
+  "benchmarks": {
+    "development_spy": {
+      "start": "2012-08-21",
+      "end": "2018-12-31",
+      "bars": 1600,
+      "total_return": 1.0046218711012087,
+      "cagr": 0.11575826645350351,
+      "annual_volatility": 0.12807219635306236,
+      "sharpe": 0.9195631860651354,
+      "sortino": 1.2896608141830441,
+      "max_drawdown": -0.193488980917916,
+      "calmar": 0.5982680042260998,
+      "daily_var_95": -0.013555039456869606,
+      "daily_cvar_95": -0.020086471083600392,
+      "hit_rate": 0.5508793969849246,
+      "skew": -0.4203378531612256,
+      "excess_kurtosis": 3.704872293914896
+    },
+    "validation_spy": {
+      "start": "2019-01-02",
+      "end": "2022-12-30",
+      "bars": 1008,
+      "total_return": 0.6355857151983186,
+      "cagr": 0.13088469682493065,
+      "annual_volatility": 0.22527234093366388,
+      "sharpe": 0.6593308024348252,
+      "sortino": 0.9148197779521332,
+      "max_drawdown": -0.33717251235755286,
+      "calmar": 0.38818317635019617,
+      "daily_var_95": -0.021246774432679798,
+      "daily_cvar_95": -0.03495161281541936,
+      "hit_rate": 0.5471698113207547,
+      "skew": -0.5471635864446204,
+      "excess_kurtosis": 10.618281652822754
+    },
+    "confirmation_spy": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 1.1146192419439602,
+      "cagr": 0.23271616864633282,
+      "annual_volatility": 0.1511474111071271,
+      "sharpe": 1.4599045492017486,
+      "sortino": 2.1973799391182345,
+      "max_drawdown": -0.1875524271823027,
+      "calmar": 1.2408059556602302,
+      "daily_var_95": -0.014351584209707686,
+      "daily_cvar_95": -0.020546406250055355,
+      "hit_rate": 0.5682574916759157,
+      "skew": 0.7816006055014881,
+      "excess_kurtosis": 18.425879817073614
+    },
+    "confirmation_balanced": {
+      "start": "2023-01-03",
+      "end": "2026-08-07",
+      "bars": 902,
+      "total_return": 0.3983295767838053,
+      "cagr": 0.09819704716260613,
+      "annual_volatility": 0.059330442402257495,
+      "sharpe": 1.608666263975355,
+      "sortino": 2.461459143139632,
+      "max_drawdown": -0.0540812415254065,
+      "calmar": 1.815732116957314,
+      "daily_var_95": -0.005538213603724482,
+      "daily_cvar_95": -0.007951417105985575,
+      "hit_rate": 0.5609756097560976,
+      "skew": 0.4306141339328337,
+      "excess_kurtosis": 8.325806870193063
+    }
+  },
+  "decision_rationale": "开发期预选的 asset_manager_relative_rotation 未通过完整证据链：development, validation, confirmation, pbo。不得用留出期表现改选本批其他 CFTC 公式。",
+  "next_step": "冻结本批失败；下一轮转向有时间戳的 PIT 宏观/期权数据或可审计连续期货，不能修改本批持仓阈值。",
+  "market_data_manifest": {
+    "provider": "yfinance",
+    "yfinance_version": "1.5.2",
+    "downloaded_at_utc": "2026-08-08T10:52:14.575518+00:00",
+    "requested_start": "2010-01-01",
+    "requested_end_exclusive": "2026-08-09",
+    "actual_start": "2010-01-04",
+    "actual_end": "2026-08-07",
+    "requested_symbols": [
+      "SPY",
+      "IEF",
+      "SHY"
+    ],
+    "included_symbols": [
+      "SPY",
+      "IEF",
+      "SHY"
+    ],
+    "dropped_symbols": [],
+    "benchmark": "SPY",
+    "bars": 4174,
+    "config_fingerprint": "b744eab422895b47f42b32e5ba970fd8bff2a0f2e9c4558bb885672e7db140f0",
+    "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+    "known_limitations": [
+      "current frozen universe creates survivorship and selection bias",
+      "Yahoo data is not a point-in-time vendor snapshot and may be backfilled",
+      "delisting returns, borrow availability, and historical borrow fees are absent"
+    ],
+    "cache_files": {
+      "open.parquet": {
+        "sha256": "f5c11ad5d0831aa7e968520d7ddc80b978e011fa9b0925f2e9a81d8a1f2900a1",
+        "bytes": 158759
+      },
+      "high.parquet": {
+        "sha256": "b571c20cbb99d712bb0da6693c1b92153daaed48f18f1a06f776a9fa0c75465c",
+        "bytes": 157455
+      },
+      "low.parquet": {
+        "sha256": "801c60918487d60a9529edfefb7b0d8d3ad22d890d3796f8135c8657dcbca825",
+        "bytes": 157640
+      },
+      "close.parquet": {
+        "sha256": "eae3e04261fa3fc201220ec2d6369b5f79ca9c2604e37a82eaf13c225a751641",
+        "bytes": 137481
+      },
+      "volume.parquet": {
+        "sha256": "c4dbb441fcc1eb37b5d5367826119986896017b08f656010e951275292f76882",
+        "bytes": 126131
+      },
+      "benchmark.parquet": {
+        "sha256": "3be3c36820933bac95fd2aa7cdc88a4aec49d6735eb98dc56a5c55da2daca53f",
+        "bytes": 69403
+      }
+    }
+  },
+  "signal_data_manifest": {
+    "provider": "CFTC Traders in Financial Futures Futures Only",
+    "downloaded_at_utc": "2026-08-08T10:46:51.743447+00:00",
+    "config_fingerprint": "9fcba6687df20a9e9d6b12ca1d4cc876e06c8ecff7cc31ee098f77e5af778b34",
+    "normalization": "net_positions_divided_by_open_interest",
+    "first_report_date": "2010-07-20",
+    "last_report_date": "2026-08-04",
+    "common_observations": 838,
+    "years": {
+      "2010": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2010.zip",
+        "archive_bytes": 148054,
+        "table_bytes": 670375,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 24,
+            "first_date": "2010-07-20",
+            "last_date": "2010-12-28"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 24,
+            "first_date": "2010-07-20",
+            "last_date": "2010-12-28"
+          }
+        }
+      },
+      "2011": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2011.zip",
+        "archive_bytes": 336562,
+        "table_bytes": 1502514,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2011-01-04",
+            "last_date": "2011-12-27"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2011-01-04",
+            "last_date": "2011-12-27"
+          }
+        }
+      },
+      "2012": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2012.zip",
+        "archive_bytes": 342397,
+        "table_bytes": 1518792,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 53,
+            "first_date": "2012-01-03",
+            "last_date": "2012-12-31"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 53,
+            "first_date": "2012-01-03",
+            "last_date": "2012-12-31"
+          }
+        }
+      },
+      "2013": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2013.zip",
+        "archive_bytes": 345146,
+        "table_bytes": 1510549,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2013-01-08",
+            "last_date": "2013-12-31"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2013-01-08",
+            "last_date": "2013-12-31"
+          }
+        }
+      },
+      "2014": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2014.zip",
+        "archive_bytes": 342379,
+        "table_bytes": 1488117,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2014-01-07",
+            "last_date": "2014-12-30"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2014-01-07",
+            "last_date": "2014-12-30"
+          }
+        }
+      },
+      "2015": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2015.zip",
+        "archive_bytes": 355771,
+        "table_bytes": 1433689,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2015-01-06",
+            "last_date": "2015-12-29"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2015-01-06",
+            "last_date": "2015-12-29"
+          }
+        }
+      },
+      "2016": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2016.zip",
+        "archive_bytes": 365403,
+        "table_bytes": 1488809,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2016-01-05",
+            "last_date": "2016-12-27"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2016-01-05",
+            "last_date": "2016-12-27"
+          }
+        }
+      },
+      "2017": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2017.zip",
+        "archive_bytes": 395830,
+        "table_bytes": 1641420,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2017-01-03",
+            "last_date": "2017-12-26"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2017-01-03",
+            "last_date": "2017-12-26"
+          }
+        }
+      },
+      "2018": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2018.zip",
+        "archive_bytes": 458570,
+        "table_bytes": 1972132,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 53,
+            "first_date": "2018-01-02",
+            "last_date": "2018-12-31"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 53,
+            "first_date": "2018-01-02",
+            "last_date": "2018-12-31"
+          }
+        }
+      },
+      "2019": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2019.zip",
+        "archive_bytes": 454803,
+        "table_bytes": 1952019,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2019-01-08",
+            "last_date": "2019-12-31"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2019-01-08",
+            "last_date": "2019-12-31"
+          }
+        }
+      },
+      "2020": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2020.zip",
+        "archive_bytes": 430721,
+        "table_bytes": 1820370,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2020-01-07",
+            "last_date": "2020-12-29"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2020-01-07",
+            "last_date": "2020-12-29"
+          }
+        }
+      },
+      "2021": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2021.zip",
+        "archive_bytes": 466549,
+        "table_bytes": 2023386,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2021-01-05",
+            "last_date": "2021-12-28"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2021-01-05",
+            "last_date": "2021-12-28"
+          }
+        }
+      },
+      "2022": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2022.zip",
+        "archive_bytes": 494559,
+        "table_bytes": 2105659,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+              "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2022-01-04",
+            "last_date": "2022-12-27"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "10-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE",
+              "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2022-01-04",
+            "last_date": "2022-12-27"
+          }
+        }
+      },
+      "2023": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2023.zip",
+        "archive_bytes": 506931,
+        "table_bytes": 2173118,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2023-01-03",
+            "last_date": "2023-12-26"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2023-01-03",
+            "last_date": "2023-12-26"
+          }
+        }
+      },
+      "2024": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2024.zip",
+        "archive_bytes": 563591,
+        "table_bytes": 2446910,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 53,
+            "first_date": "2024-01-02",
+            "last_date": "2024-12-31"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 53,
+            "first_date": "2024-01-02",
+            "last_date": "2024-12-31"
+          }
+        }
+      },
+      "2025": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2025.zip",
+        "archive_bytes": 627068,
+        "table_bytes": 2852152,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 52,
+            "first_date": "2025-01-07",
+            "last_date": "2025-12-30"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 52,
+            "first_date": "2025-01-07",
+            "last_date": "2025-12-30"
+          }
+        }
+      },
+      "2026": {
+        "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
+        "archive_bytes": 431870,
+        "table_bytes": 2078094,
+        "contracts": {
+          "equity": {
+            "cftc_contract_market_code": "13874A",
+            "labels": [
+              "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+            ],
+            "observations": 31,
+            "first_date": "2026-01-06",
+            "last_date": "2026-08-04"
+          },
+          "treasury_10y": {
+            "cftc_contract_market_code": "043602",
+            "labels": [
+              "UST 10Y NOTE - CHICAGO BOARD OF TRADE"
+            ],
+            "observations": 31,
+            "first_date": "2026-01-06",
+            "last_date": "2026-08-04"
+          }
+        }
+      }
+    },
+    "cache_files": {
+      "fut_fin_txt_2010.zip": {
+        "sha256": "5392a28735d28dcb8feb5e60282c7c686759df9954699b5bcdadcd90db6d7fad",
+        "bytes": 148054
+      },
+      "fut_fin_txt_2011.zip": {
+        "sha256": "583a93474847f1070b213e2b12cfa73c48d9ba05f24f7d001a338de125468b57",
+        "bytes": 336562
+      },
+      "fut_fin_txt_2012.zip": {
+        "sha256": "c5b65a8c3e0f597fae6b41eaba9246e2a995b14de3aa8fd12aabee8d05032a58",
+        "bytes": 342397
+      },
+      "fut_fin_txt_2013.zip": {
+        "sha256": "682e643683c1ca36f723980544f4ff3bef7e0c3d299bc85c0904ef17b97f2780",
+        "bytes": 345146
+      },
+      "fut_fin_txt_2014.zip": {
+        "sha256": "83893048e9a73e8b6e81d9ef7a737f9f86db6bdc28f17d393b8df2e87ab713d6",
+        "bytes": 342379
+      },
+      "fut_fin_txt_2015.zip": {
+        "sha256": "a506b8ceb510fb49b8b21a1687fff35903698b8968d079b9e5f12ce92f96b68e",
+        "bytes": 355771
+      },
+      "fut_fin_txt_2016.zip": {
+        "sha256": "e8570bcd83df5c3e25aca61a59985001db83a8299a25943525c8d109ffc94a15",
+        "bytes": 365403
+      },
+      "fut_fin_txt_2017.zip": {
+        "sha256": "e6e2dd537efcc57cdd6cdcc4e45e567fd47e65d8afc8369d8383bf09195ae7f5",
+        "bytes": 395830
+      },
+      "fut_fin_txt_2018.zip": {
+        "sha256": "6843d130a25a17c6248df67463810f02077ef4eeafdd629299d21c18f5125e40",
+        "bytes": 458570
+      },
+      "fut_fin_txt_2019.zip": {
+        "sha256": "631b31880d513072aa50d63117c896184dd35db3cc8fcdd6debd80197ee7a661",
+        "bytes": 454803
+      },
+      "fut_fin_txt_2020.zip": {
+        "sha256": "c90d98d94db708772d669f263fb8061c75f8a7f681ba231fb21247e5c9798e6b",
+        "bytes": 430721
+      },
+      "fut_fin_txt_2021.zip": {
+        "sha256": "5c929991038c70ae2501661b6d442b9e784d3c29d3166ceac2e21b45ac93d56a",
+        "bytes": 466549
+      },
+      "fut_fin_txt_2022.zip": {
+        "sha256": "94c9c1fdee9dfbe377a09923ddfe26b88d3460605dd076081f221ad367d88601",
+        "bytes": 494559
+      },
+      "fut_fin_txt_2023.zip": {
+        "sha256": "43c3dbdd4d01fceefad5e457003751cdc0974c7cf46097b322e26e9e2fe44d7a",
+        "bytes": 506931
+      },
+      "fut_fin_txt_2024.zip": {
+        "sha256": "3f00585741a7cf76c207df640951d644dd91ff22a1106b38ca37a2469c765637",
+        "bytes": 563591
+      },
+      "fut_fin_txt_2025.zip": {
+        "sha256": "2ea0cda6395f7dd6501c27422be3763e1f2f5b41b768cfd36b871f092a07d438",
+        "bytes": 627068
+      },
+      "fut_fin_txt_2026.zip": {
+        "sha256": "a4ffcf3bb82606d167b3492c826f2b03ced9df2a88e292bb9213fa78c464ecea",
+        "bytes": 431870
+      },
+      "net_position_shares.parquet": {
+        "sha256": "345132672081845bb1d14d20b65aa5c04be969751df4a131671f629e14523daa",
+        "bytes": 60440
+      }
+    }
+  },
+  "evidence_fingerprints": {
+    "config_sha256": "6aca0c8d3bc8fd1054a893058f71c44fc1c9eae7f3338034bf30c7c975f728bf",
+    "market_cache_files": {
+      "open.parquet": {
+        "sha256": "f5c11ad5d0831aa7e968520d7ddc80b978e011fa9b0925f2e9a81d8a1f2900a1",
+        "bytes": 158759
+      },
+      "high.parquet": {
+        "sha256": "b571c20cbb99d712bb0da6693c1b92153daaed48f18f1a06f776a9fa0c75465c",
+        "bytes": 157455
+      },
+      "low.parquet": {
+        "sha256": "801c60918487d60a9529edfefb7b0d8d3ad22d890d3796f8135c8657dcbca825",
+        "bytes": 157640
+      },
+      "close.parquet": {
+        "sha256": "eae3e04261fa3fc201220ec2d6369b5f79ca9c2604e37a82eaf13c225a751641",
+        "bytes": 137481
+      },
+      "volume.parquet": {
+        "sha256": "c4dbb441fcc1eb37b5d5367826119986896017b08f656010e951275292f76882",
+        "bytes": 126131
+      },
+      "benchmark.parquet": {
+        "sha256": "3be3c36820933bac95fd2aa7cdc88a4aec49d6735eb98dc56a5c55da2daca53f",
+        "bytes": 69403
+      }
+    },
+    "signal_cache_files": {
+      "fut_fin_txt_2010.zip": {
+        "sha256": "5392a28735d28dcb8feb5e60282c7c686759df9954699b5bcdadcd90db6d7fad",
+        "bytes": 148054
+      },
+      "fut_fin_txt_2011.zip": {
+        "sha256": "583a93474847f1070b213e2b12cfa73c48d9ba05f24f7d001a338de125468b57",
+        "bytes": 336562
+      },
+      "fut_fin_txt_2012.zip": {
+        "sha256": "c5b65a8c3e0f597fae6b41eaba9246e2a995b14de3aa8fd12aabee8d05032a58",
+        "bytes": 342397
+      },
+      "fut_fin_txt_2013.zip": {
+        "sha256": "682e643683c1ca36f723980544f4ff3bef7e0c3d299bc85c0904ef17b97f2780",
+        "bytes": 345146
+      },
+      "fut_fin_txt_2014.zip": {
+        "sha256": "83893048e9a73e8b6e81d9ef7a737f9f86db6bdc28f17d393b8df2e87ab713d6",
+        "bytes": 342379
+      },
+      "fut_fin_txt_2015.zip": {
+        "sha256": "a506b8ceb510fb49b8b21a1687fff35903698b8968d079b9e5f12ce92f96b68e",
+        "bytes": 355771
+      },
+      "fut_fin_txt_2016.zip": {
+        "sha256": "e8570bcd83df5c3e25aca61a59985001db83a8299a25943525c8d109ffc94a15",
+        "bytes": 365403
+      },
+      "fut_fin_txt_2017.zip": {
+        "sha256": "e6e2dd537efcc57cdd6cdcc4e45e567fd47e65d8afc8369d8383bf09195ae7f5",
+        "bytes": 395830
+      },
+      "fut_fin_txt_2018.zip": {
+        "sha256": "6843d130a25a17c6248df67463810f02077ef4eeafdd629299d21c18f5125e40",
+        "bytes": 458570
+      },
+      "fut_fin_txt_2019.zip": {
+        "sha256": "631b31880d513072aa50d63117c896184dd35db3cc8fcdd6debd80197ee7a661",
+        "bytes": 454803
+      },
+      "fut_fin_txt_2020.zip": {
+        "sha256": "c90d98d94db708772d669f263fb8061c75f8a7f681ba231fb21247e5c9798e6b",
+        "bytes": 430721
+      },
+      "fut_fin_txt_2021.zip": {
+        "sha256": "5c929991038c70ae2501661b6d442b9e784d3c29d3166ceac2e21b45ac93d56a",
+        "bytes": 466549
+      },
+      "fut_fin_txt_2022.zip": {
+        "sha256": "94c9c1fdee9dfbe377a09923ddfe26b88d3460605dd076081f221ad367d88601",
+        "bytes": 494559
+      },
+      "fut_fin_txt_2023.zip": {
+        "sha256": "43c3dbdd4d01fceefad5e457003751cdc0974c7cf46097b322e26e9e2fe44d7a",
+        "bytes": 506931
+      },
+      "fut_fin_txt_2024.zip": {
+        "sha256": "3f00585741a7cf76c207df640951d644dd91ff22a1106b38ca37a2469c765637",
+        "bytes": 563591
+      },
+      "fut_fin_txt_2025.zip": {
+        "sha256": "2ea0cda6395f7dd6501c27422be3763e1f2f5b41b768cfd36b871f092a07d438",
+        "bytes": 627068
+      },
+      "fut_fin_txt_2026.zip": {
+        "sha256": "a4ffcf3bb82606d167b3492c826f2b03ced9df2a88e292bb9213fa78c464ecea",
+        "bytes": 431870
+      },
+      "net_position_shares.parquet": {
+        "sha256": "345132672081845bb1d14d20b65aa5c04be969751df4a131671f629e14523daa",
+        "bytes": 60440
+      }
+    }
+  },
+  "production_blockers": [
+    "no untouched 252-day prospective record",
+    "calendar holdouts were previously observed under other mechanisms",
+    "historical CFTC archives do not include immutable row-level release timestamps",
+    "CFTC and Yahoo historical files can be corrected after publication",
+    "no independent execution-price vendor or broker-fill replay"
+  ]
+}
