@@ -1,0 +1,8 @@
+{
+  "05_us_macro_energy": {
+    "collect_bls.py": "884c2418b2850d4cea478a64d064674598eb7badb3728fbaea70a195d94dc3d9",
+    "receipt_check.py": "1c2f3a176b184ac4fadaf3c57cf7490b9e073595eb46040d999bcceef3b297db",
+    "test_w12_cpi.py": "6edd7279c5256eea620bf0c513fd97e1e3792574db9e81463d445c5068510149",
+    "manifest.json": "ff948df892c846f7ff69e6645f6b6f79e4367785b0b7972cd1746243713d6741"
+  }
+}

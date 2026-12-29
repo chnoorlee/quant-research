@@ -1,0 +1,65 @@
+{
+  "XSHG": {
+    "route_kind": "index",
+    "terms_scope": "conditional_noncommercial_browsing",
+    "fee_notice_bp": "0.341",
+    "exit": {
+      "code": "600200",
+      "announced": "2025-12-29",
+      "last_phase_day": "2025-12-29",
+      "removed": "2025-12-31"
+    },
+    "exception": {
+      "code": "688783",
+      "day": "2025-10-28",
+      "halt_from": "09:32",
+      "resume": "09:42"
+    }
+  },
+  "XSHE": {
+    "route_kind": "history_interface",
+    "terms_scope": "conditional_noncommercial_browsing",
+    "fee_notice_bp": "0.341",
+    "exit": {
+      "issuer": "江苏哈工智能机器人股份有限公司",
+      "announced": "2025-06-12",
+      "phase_start": "2025-06-20",
+      "phase_length": 15,
+      "removed": "2025-07-11",
+      "code": "000584",
+      "confirmation": "2025-07-11",
+      "last_phase_day": "2025-07-10"
+    },
+    "exception": {
+      "code": "300084",
+      "day": "2025-06-09",
+      "halt_from": "open",
+      "resume": null
+    }
+  },
+  "XBSE": {
+    "route_kind": "index",
+    "terms_scope": "permission_required",
+    "fee_notice_bp": "1.25",
+    "exit": {
+      "code": "920680",
+      "announced": "2025-12-31",
+      "phase_start": "2025-12-11",
+      "last_phase_day": "2025-12-31",
+      "phase_length": 15,
+      "removed": "2026-01-05"
+    },
+    "exception": {
+      "old": "839680",
+      "new": "920680",
+      "day": "2025-10-09",
+      "announced": "2025-09-12"
+    },
+    "resumption": {
+      "code": "839680",
+      "start": "2025-07-17",
+      "resume": "2025-07-31",
+      "announced": "2025-07-30"
+    }
+  }
+}

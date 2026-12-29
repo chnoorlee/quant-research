@@ -1,0 +1,55 @@
+{
+  "role": "03_us_8k_events",
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "base_tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "preregistration_commit": "9c2a27dd9b7345d36c817d9f5598bbda1bb71a74",
+  "before_commit": "c8684cf195d211da181d99341450e574553fb1d6",
+  "contract_sha256": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+  "historical_ledger_sha256": "6cf3895dabc1b21ff6904396bf3377f0d0b63ec3d1636d791e65d3bbf701045c",
+  "sources": {
+    "sec_facts.json": "16 SEC submissions files. Per CIK URL, requested and received UTC and raw response SHA256 in file.",
+    "archive.json": "Three SEC accession index metadata checks, times, URLs and response SHA256 in file.",
+    "after.json": "Local data_cache/manifest.json scope only, SHA256 under price_manifest.",
+    "README.md": "Public documentation references including NYSE coverage and calendar."
+  },
+  "license": "Public SEC metadata facts only, no document text. No paid service, private input or market data redistribution.",
+  "acquisition": [
+    "python -B collect.py",
+    "python -B archive_check.py"
+  ],
+  "offline": [
+    "python -B audit.py before.json",
+    "python -B recheck.py --plan",
+    "python -B recheck.py after.json",
+    "python -B recheck.py --verify",
+    "python -B -m unittest -v test_wave12_obligations"
+  ],
+  "generated": [
+    "sec_facts.json",
+    "archive.json",
+    "before.json",
+    "after.json",
+    "candidate_ledger.json",
+    "manifest.json",
+    "WORKER_DONE.md"
+  ],
+  "tests": "13 passed, offline replay matched",
+  "performance": null,
+  "python": "3.12.16",
+  "sha256": {
+    "README.md": "924b03b44e133cd8ab6797a04da07970a3b9a29445e2c932c23c48920b1e2fe1",
+    "REVIEW.md": "e81feee4bb404214dcb9c37352bdbc06dcd54723f7fc80de0659caa5886604c8",
+    "after.json": "3f378133937ade6805db5b87fb71cf74122d816a0f8b6b594b41351af4d7bdfb",
+    "archive.json": "e98ec8bab370a9214e525ed409cb50bdd8f350cdb2730068c01236a39156c8fe",
+    "archive_check.py": "81c19fdc898c46f4d7b3f10f36185c1a16552778e4cabb3d31620804ac73e2cb",
+    "audit.py": "eaf2cfe6005d0441b13416aff2aba2cb87eca5cf334fd458d7773e8a80427458",
+    "before.json": "f57c893d218f354bec6a4ffeafd6652ceb8eead4a21b8c9eef12fd2d1201c070",
+    "candidate_ledger.json": "5647fef7fadf09453e4c37f89268b7132eca710db4df3ea9626233b8d32221c3",
+    "collect.py": "0ad95305a2e1dd93954d640972a8e9035002a2134d6e7056a835885ba19c89cd",
+    "event_clock.py": "87472e5682277ee38b987c4a5ca7605fd33c631e5931536953ff7b3c4b379a05",
+    "preregistration.json": "894df071cbe92495c8537369812755cf7cf115d17eb04f455c83219ca1d8da1c",
+    "recheck.py": "20ae6d2975c3169b132d58ed697b53dcef7a420491dbad3d9c37e876a9673f2f",
+    "sec_facts.json": "19a3d9443ef85d4da3e8c5b8890335096f76870760330c9df817a7ba0752dcdc",
+    "test_wave12_obligations.py": "924958bc45786b770c87b36f9a99b7ad254be9446055974f6557111e6e0f4c29"
+  }
+}

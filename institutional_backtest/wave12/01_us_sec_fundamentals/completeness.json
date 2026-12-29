@@ -1,0 +1,42 @@
+[
+  {
+    "year": 2016,
+    "indexed": 574,
+    "matched": 332,
+    "index_only": 242,
+    "structured_only": 0,
+    "index_only_dates": 35,
+    "fully_missing_dates": 18,
+    "on_fully_missing_dates": 183
+  },
+  {
+    "year": 2017,
+    "indexed": 513,
+    "matched": 478,
+    "index_only": 35,
+    "structured_only": 1,
+    "index_only_dates": 22,
+    "fully_missing_dates": 1,
+    "on_fully_missing_dates": 1
+  },
+  {
+    "year": 2021,
+    "indexed": 471,
+    "matched": 443,
+    "index_only": 28,
+    "structured_only": 0,
+    "index_only_dates": 20,
+    "fully_missing_dates": 0,
+    "on_fully_missing_dates": 0
+  },
+  {
+    "year": 2022,
+    "indexed": 400,
+    "matched": 383,
+    "index_only": 17,
+    "structured_only": 1,
+    "index_only_dates": 10,
+    "fully_missing_dates": 0,
+    "on_fully_missing_dates": 0
+  }
+]

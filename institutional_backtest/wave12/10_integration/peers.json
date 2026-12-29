@@ -1,0 +1,191 @@
+{
+  "01_us_sec_fundamentals": {
+    "commit": "deab4ce1de0ba7ff8a02afc3bc62fd55b6aaff6d",
+    "files": {
+      ".gitignore": "9e0c0888088052010e35648d4ca15630a5b8de7ec849e8d5e493ac12620d9122",
+      "README.md": "abe94e2b53c87834034ffa84274017a0d53dfa2fc5153a86b6abf618c58f1226",
+      "REVIEW.md": "edb28bd2ebf1a8e9b00ddcb150e2645e122c9301d681b7b07ea3ca9300a39617",
+      "WORKER_DONE.md": "281d6765e42c858d018b912934836d6d9ddcd243b48b7dc5edcb1afade41a408",
+      "audit.json": "ce9cfd1c0d77426ef3d28b40ee620344457bae2f327a576176d86eb0ec1ab6e7",
+      "candidate_ledger.json": "9adafd13b1b1d838d048c399736b0e0c1edbb279eb49e9a68e4c26029ea183de",
+      "capture.py": "4c1e886559d2b53131f2da90c0df0b3717fe819ffc1b79f4c60764a026d89a03",
+      "completeness.json": "eb3cf43fb5144033eefdff02f36a5f116e7c6a5431d7832b24dac03494055e33",
+      "daily_check.json": "65987df78d2b1668a118ec61e5a499e411b15d15fe0b53256cded0601f2616a2",
+      "daily_receipt.py": "b3fc9aa18597f955881a4e598b9d6ce970626f917d6a15791b26674a15f28664",
+      "delay.py": "019a2e56fc7a43e52bfac28af0b73ec526cdd2a50345ca276cd31666414af0fe",
+      "diagnostic.py": "ea36ad3f569aa30994cce57fb2d9fd20843421da23e8e63678487650494d6f51",
+      "header_checks.json": "22f054460d31fe88d2d8028ca181b3f7cd548488470938f9627917d1c8bcbcd0",
+      "manifest.json": "eb4ca9f17bfc2a811f5cbc6c5cdf1ea766cc51d51daaf4faa63725cd32e57c31",
+      "preregistration.json": "3a0b15146ab9d88a887806238522cc38f1566bf98abd7906c2021080beca1ac3",
+      "replay_daily.py": "f4046e228562115274a4243d13719226535e790fe5bc5e29417e8430f7bebc9e",
+      "round_b.json": "a53d84cc3a1b899249fcae5764a4ed59e2d3b6f4bfffdefdc2567b1cdb73c0e0",
+      "sources.jsonl": "7d9d8136d2d043f907247e033e8671d65adc50d50df7755bbd2bf20c70b0c70a",
+      "test_wave12_delay.py": "b4f0ed62f3c3d91641d6d169e2a6fc537c03cfe68f99c9a96f2f1296807af3ae"
+    }
+  },
+  "02_us_sec_ownership": {
+    "commit": "615fd03f6c22bbb41f168b4336625c4aa1a59a43",
+    "files": {
+      ".gitignore": "5fe496a917a6009e370a0368f1f3bf898b3972513ffa0ba7bb8d4ff69c67fdf5",
+      "README.md": "6c84d8b67c1ce1ca8b3b3fa8340c004c23c836a88e63c079d30e215366e460ed",
+      "REVIEW.md": "97424128813319fdf95d3527c18a8dbc732bb27994c5b9bc65a28cbe2ef7e498",
+      "WORKER_DONE.md": "939885d72d4b3ca5c79b431293c44b08c953955c2bb9b29533e948dc7a7f9975",
+      "candidate_ledger.json": "26e067db242be69b2cde5437b7471cf69434d7dcb6b4839e1d3e1619fa4763a1",
+      "fetch_sec12.py": "3a11a4ca4d17e694ac29f7b693fbcffb76602ae3fda579c99343040f8f274d51",
+      "initial.json": "0fad9cabfbf70c58c405a18f9ff70a1ddd1390ae04a6801fedb6d5ffa823513a",
+      "manifest.json": "8f87fafee4624293f6c9c63fc664c9e9177f677b3ca1d3db814cf40bd2ae867e",
+      "preregistration.json": "7cbeb6cdc94e02ae1a59d525c53c0e652fcad73409b61e69697679a45e39d919",
+      "results.json": "bba8e7337117d266eb715068f26d5485595f06911f1f9d84b4b343df27aa1960",
+      "sec12.py": "d14d5115d05a69391323ac62e4fe6fe7b13cfa219bd4c29625ab059ba1e57fe6",
+      "sec12_clock.py": "ab379910e08c10726f58b83602889ec93cfc6fee180cf892dd7bd21dc4eeddc0",
+      "sources.jsonl": "f1e01978144a9d71e8e220da530d68167ef30bd2a8260623666118b988d0c183",
+      "test_sec12.py": "0cd34401e03f178a2e6ec53574477017297fde67b0dfd3f6c116b690c0ff3e02",
+      "verify_sec12.py": "f9aec28c8fc6e2b843871f3ecb0ab1588ac9e50bb4e568500a9f73d01d6f8a01"
+    }
+  },
+  "03_us_8k_events": {
+    "commit": "f9baaf50104a87bc0c47d7b80ce2ec962919bb10",
+    "files": {
+      "README.md": "924b03b44e133cd8ab6797a04da07970a3b9a29445e2c932c23c48920b1e2fe1",
+      "REVIEW.md": "e81feee4bb404214dcb9c37352bdbc06dcd54723f7fc80de0659caa5886604c8",
+      "WORKER_DONE.md": "49013a47effd9e825e9a67161f85811f722f94ecc5c981777cd2ac40df2a125b",
+      "after.json": "3f378133937ade6805db5b87fb71cf74122d816a0f8b6b594b41351af4d7bdfb",
+      "archive.json": "e98ec8bab370a9214e525ed409cb50bdd8f350cdb2730068c01236a39156c8fe",
+      "archive_check.py": "81c19fdc898c46f4d7b3f10f36185c1a16552778e4cabb3d31620804ac73e2cb",
+      "audit.py": "eaf2cfe6005d0441b13416aff2aba2cb87eca5cf334fd458d7773e8a80427458",
+      "before.json": "f57c893d218f354bec6a4ffeafd6652ceb8eead4a21b8c9eef12fd2d1201c070",
+      "candidate_ledger.json": "5647fef7fadf09453e4c37f89268b7132eca710db4df3ea9626233b8d32221c3",
+      "collect.py": "0ad95305a2e1dd93954d640972a8e9035002a2134d6e7056a835885ba19c89cd",
+      "event_clock.py": "87472e5682277ee38b987c4a5ca7605fd33c631e5931536953ff7b3c4b379a05",
+      "manifest.json": "40487169a6aa9622844d2c4721e1f63ab42c2c689942099208ecb25e59b8e4c6",
+      "preregistration.json": "894df071cbe92495c8537369812755cf7cf115d17eb04f455c83219ca1d8da1c",
+      "recheck.py": "20ae6d2975c3169b132d58ed697b53dcef7a420491dbad3d9c37e876a9673f2f",
+      "sec_facts.json": "19a3d9443ef85d4da3e8c5b8890335096f76870760330c9df817a7ba0752dcdc",
+      "test_wave12_obligations.py": "924958bc45786b770c87b36f9a99b7ad254be9446055974f6557111e6e0f4c29"
+    }
+  },
+  "04_us_finra_structure": {
+    "commit": "dbc60b5abbdf02b3be5485976926433ef8445def",
+    "files": {
+      ".gitignore": "0090a854cd9b906751909c1f21e1454e3de0f601a7f300f05246ef49dca5a770",
+      "README.md": "89dc683849874620e8ee2ae502e1f2f448d080d3f8a31dcc9bc6778fff70b6a7",
+      "REVIEW.md": "47e19d66774d5a0bec0fe1f1ff8363aee32149ed0746ab0af37714fddac93607",
+      "WORKER_DONE.md": "df90de6b8be41dbfe40e99d59bcbb733ec6a49aacfd32528942560ef27a2e2bf",
+      "after.json": "f98b402f35bf44fe6542ae74c1cab09b157687fc8ec41444d381446baebeacbb",
+      "archive_audit.json": "0265d279f2850b5fdf14c874f14032b85a050cd6585fb12a474264a8d00a9b65",
+      "before.json": "2dce8ee06ea9592b4c0aced9dd5047381ad7bf967a8c31d390afe9fdc816a63c",
+      "cadence12.py": "61c1a52b3b303fc6cc2aa5b381d13724c106ea76d5a040b6d2fecb91a9154473",
+      "cadence_audit.json": "baddeb4d153980fb37bdd6caf2ad19552392b118f51baf4715ade8a7ce9b1396",
+      "calendar12.py": "b34f969438e268904581c70b83df32e144d116690c59dfcace7f0a09a8e204a3",
+      "candidate_ledger.json": "a8a8059b908c716715c58c66b8f439470ee9c99b6731c26eb5e05e7365d39b8d",
+      "capture12.py": "21c471fa152a6f677d6ea218faabe7170086bd7aa40ed7903c249d4937e6d033",
+      "manifest.json": "e4d3ded8bc3cce9ff352cb7ae5a21364b670d3cd193619b263db56505e5860aa",
+      "preregistration.json": "a9727438f19d1e4f43de94096dc1969bf538a2bd61a9501fec6068d27e27cb4a",
+      "probe12.py": "5487004133a55c2ed43c62b9f67ceea3910d576b0b014bb19896ab51506fd0c2",
+      "prospective_plan.json": "0a5ae82e8c447f0f27e97bfb8968d719960d26e4b5a9a77b5240b263c91a14ad",
+      "registry12.py": "7bf239344d8deaa88e520c42868457f0debd4ce7d463440eba82785b18818983",
+      "schema12.py": "d4c11e3a6937d4f4686166e27024602e33d21c3005c00c556a611a862e627e47",
+      "sources.json": "d526eec0bbf9a27be5bfb32b898365428ce4dc1f63b0e4555c39a708db3e510d",
+      "test_structure12.py": "124f9b34219795a9bb3b89e04ebad7ab8c692ecd1556a544f0e3a795cce0b185",
+      "verify12.py": "070ba8ce38e34e0b1478b994a23970bc62326de2fb09ba47faa5e39f59737837"
+    }
+  },
+  "05_us_macro_energy": {
+    "commit": "47bfa2cbc6102d0e14f06dadcd3188e66dd20cc6",
+    "files": {
+      ".gitignore": "70a213afeabe5ac38ae4c88b2c7002ce5068b91a3e57a032245ab809dc6fa460",
+      "README.md": "5fb456022362d33a35808cabe77fe4996ccc410a1fe1148a578a0a2b1185dbce",
+      "REVIEW.md": "b56bbe1f34a94977038964f423e25ff6f29b3fd3adb7d27b26360faefc293b19",
+      "WORKER_DONE.md": "68821bdbf87ff2d9f17d171226e1ca05c827ba95a2ea9cbf66d96b99767baf31",
+      "audit.json": "4f4a269c4e1a858a373af84c63be36409e2c38f21fb241864f6bd4c5c7cb3eba",
+      "audit_bls.py": "eed5f27006a5c04283a24b841f2d3489803b16324f698640ffa01b076430adf8",
+      "candidate_ledger.json": "e8fa769203c5946ad8f22e915797aa165f9222b91b74428f0e2c1b633fee3c7f",
+      "collect_bls.py": "5ec25e7b26cc1bf2fd1ae2c21654c742f5f22ea2552e0e89c2b8bc667bee156e",
+      "manifest.json": "3a216dbb1a593e6190c11ea6d28ad83a1cb8d2cf52b856778f45f06fc29b9c3f",
+      "preregistration.json": "951434f3572efdd3e702418901dc1bae28f989c64603e3e2b8409b641c93c4f3",
+      "receipt_check.py": "490056f0c5d39f806307c97527ab6e0bf59a9a54530cb6d86a201ba2545a6e69",
+      "sources.json": "4ab869d052650ce942a4c6a63c66ae57b5ebd3076b15421709460ae6df202df9",
+      "test_w12_cpi.py": "615d23ac0d44f998899743cc8beba12a2589f40cad7514be64c137062fd690fd"
+    }
+  },
+  "06_us_pit_quality": {
+    "commit": "ba8e48b0f533c5481ce3e4ae2e678552c48a8d98",
+    "files": {
+      "README.md": "45823267e8f5d70017b43542cc6507e5252b57a03e01b90eadbaa62b118afb4e",
+      "REVIEW.md": "8a568af7bffc9600ae03c3e919c438703f04ee555e6c0e530869d39d10bfa495",
+      "WORKER_DONE.md": "0c951ca4f39310b00af65183ac3e23685d5a8cc4a2c8ce84d2bd2f9724c66877",
+      "audit12.py": "cd70f6cae65cede34e51ba441566675054a4e9734070d11fafee68f16bc0936b",
+      "calendar_facts.json": "60d4061a2dae90b1a83df3fb535aad730a41367402481bc60968f7d8500f66a7",
+      "candidate_ledger.json": "a44c74492d75169fb54069175eb9a991b7580218308b93018994a2d1bb7a9f9c",
+      "evidence.json": "121df02b1338dfba9fc865b1ac5aa659ef45d696827babb634f7d25b1a975b58",
+      "freeze12.py": "feff01e477306249c4e283117a191fde00c694956cd22c34bc4c49ecc559a331",
+      "intake.json": "f5fe523c781ca898b0551054ac47b100f5384140ad8cd9f452059f2eb779bfc0",
+      "intake06.py": "3c4df3282c637c9b1eeb22b276df07d3d6c65a554551270e06a793963f91b2c2",
+      "manifest.json": "336bcbe6588941cc64381ff32c83ca545b34fab07991bf145434d084edaadedd",
+      "preregistration.json": "bcfe4d4264453300b4c799ffaa7d1fa12e841685c22d1dd98121dcb4eed7d1b2",
+      "sources.json": "8798431f60e0aa75b040258b93038e9fc4e3c190047514931d0817234792f032",
+      "test_review06.py": "95ef2136f45c318860dd24cf2733b475d3bcdfabcc5595693470940c11225b11"
+    }
+  },
+  "07_cn_market_adapter": {
+    "commit": "2b0e062efd0a91822b577cf5c1298310530aee79",
+    "files": {
+      "README.md": "d1402c29d0579d96fb7e06af2a33c71bb5f7c4982c28a8c13d218abb728be97b",
+      "REVIEW.md": "abaa75406084a17a39bfa602ba34afc527508f8e45625ef0ad26788ba7afa751",
+      "WORKER_DONE.md": "c42e00b4943f4f3bf572ca9458daa0e05d7cecab026cb387a69e6b08925f39be",
+      "calendar_evidence.json": "9bdcb2008a61f6922bfe89dde38ca4bedbb11ee3e6f99382700e1beafae41662",
+      "calendar_probe.py": "1e7dcba19443dba90d23dec7ea00a3b4d330c2a09bb55ba55fc0d2c4c7318bcd",
+      "candidate_ledger.json": "eed39d1ba2d3786fc7b158f67ca01382f545002ab4c7ab08f4c2d04a7a0779f1",
+      "events.json": "4e47ce7426d11d70c8339248db4304d0e69ba456917875772135863ac4d04e89",
+      "evidence.json": "24f8ea284347adc6a1497653d782eb869a321940eeba13750fec12fe046c0811",
+      "first_pass.json": "e7a3693a0a211773e37b74b57b528ca87922861da136c5257648c530cf7f8613",
+      "grid12.py": "023a52cdb031608a3f1b63194956e4ec41eca4bd489f39b0fd80b47d5cb3ffe0",
+      "manifest.json": "69ab91051e817a7a3dc6e5f3e1c7256ed7a7b67836fdec84b719f64493e91550",
+      "preregistration.json": "ad6696b64e7ccb6af49204962093ca9a76b63c6b6dd7d0c599baffc1d3ac20a0",
+      "source12.py": "43fb4c24fc423e820d3a780e26df86d81b2e441e54a8bae9ba2fb71ff43a6576",
+      "sources.json": "8510f6b5ecd28af8f8ee57b9d2f1df0102fe69d6b4b0a0c96ac6a1426963600a",
+      "test_cn12_sources.py": "cfd6ad9eba50f51dfdcb6959bd1905d4f5ea02375f90f8a414726202e36b42bc"
+    }
+  },
+  "08_cn_announcements": {
+    "commit": "d9b4bfa34baf8cad6d7eb0d9be0736a0b6425c71",
+    "files": {
+      "PROTOCOL.md": "189d776ec9f64b8926404a9a3ac6c5de8f8232e63c9c21dfde85dec209059147",
+      "README.md": "fd8b8204efcfc38ab320d6ef743009ce4f54bb32634dace67cfda16efcbcc0b9",
+      "REVIEW.md": "1569fba6b2d7409b15d39c0531c47984c70349e516487255ebf78d2244f22c7a",
+      "WORKER_DONE.md": "5d21133382458f53a69b1c9248176b1f9cd9ae9458b8b4cb191bb0e9c65bce07",
+      "candidate_ledger.json": "d0eb8e50fa95369ecb0dc9a79c4e3593aa3cb76f09dbbce23f6d1eb06df6df1e",
+      "cn12.py": "1321268bab50c18dc681b764a258ad59d4b80a0ad4b3a496b83f3236757af632",
+      "feed12.py": "2b9d3faf965186f95dca92ac95aa9b6e41951f29fe44381a6f1b697fbc1f57f8",
+      "manifest.json": "b7a90846ae02cb3f328ee7eae7adbc53666a1d91f6b665abc8d17947d4f5b379",
+      "preregistration.json": "db9744eb3a66b0ba2133b07cfd1ff669f4e27c7df0c785662c5f3c1d83238576",
+      "results.json": "a2da411a91004a47c0e04cf8077382e08809b0d127d11c89adfd5e4c3b5671a3",
+      "stress.json": "f923ee7cda17c67309ffda0c53498597a641156427d9a927082751b3994d736c",
+      "stress12.py": "bc0e281157c2e3879116545e1717a2e59bdc6fb688f571838d3f0b5aec34bdf5",
+      "terms.json": "ee87261dd363048a7d2fc781ff369a49fe7e0f08fbeff717158866fef25eff54",
+      "terms_check.py": "3d7095e9bd1c72db1cb557fd54cc2860846bdfeb45ed745726d91accc70ef76d",
+      "test_w12_cn08.py": "9c959f594e869a0dd1cd2e6cbe17d0579f615f1575d69d3d45572362b0e6adc3"
+    }
+  },
+  "09_cn_market_events": {
+    "commit": "a074632e5a29de545b37ee83e435dd3bfad4dcae",
+    "files": {
+      "README.md": "49e65afd2573398e5d4c310a661e6bc51c330f0f2a2cdd89fd43ef2e7ace7243",
+      "REVIEW.md": "15ce1ffc07c8f5c34df47e6b8e45422ce082ed51947badca1c0cb4cbd57d7562",
+      "WORKER_DONE.md": "052d9c923a854ca5d4be076c855bf97919d0791f3d1a82d4b28b6b21a5f58348",
+      "candidate_ledger.json": "52da81d68f8c3b73050f2bb3cfbb2e5042c7e5060ae05b7e14aed300428be9e7",
+      "cn12.py": "d8e7c0e942e1bc67cd340224bb45deef6ac24459e918a939e3be3d7b8825ed97",
+      "diagnostic.json": "6bc7c052d6b0ff2a8f81a26dd5ca74fe67803d49cc49497431fa1325871defcd",
+      "discovery.json": "1746d83966cc3c7563d4797123bea630d0fbc4b293155fdb35e62bafbfdcf6b5",
+      "evidence_table.json": "2791b7826312cb19c4053ddebe4b63bc4b5da7c9d1401e81b5552e58219faa5a",
+      "inference12.py": "d2d33533734f036d9f9e30801b2f0f6039f960e137502eee0896a211dcf3b374",
+      "inspect12.py": "f1723c6bcbc4bd59d7971cb5e07eb3acbf913d826ea60f2bb75de1d63f84f8cd",
+      "manifest.json": "25a5d8bac6f786f5d81cd5fbeaf4f0e7e209edd8b6a75000aeb46213584b5f40",
+      "preregistration.json": "7896ecd68d8754e48ba9ba471b78bfc0e6cd7bfeb9a1e0dcad4a92eb5901d70b",
+      "provenance.json": "c8a9b3a0b5f19f1413db244309a8be997094d6160308f0f1d048bde60a5fe2ea",
+      "repaired.json": "941e73002250ac68764574c0668ec23f33289cce91b07727baaabe03abc27e2f",
+      "result.json": "b3304296581e323c23be871323342075e5bd78272d548cccf4126ed51e9ab9e4",
+      "test_cn12_events.py": "07d9e093a4b2e3c32c311b9514c1e87d4ec4483858951d5af5a40e9195adb007"
+    }
+  }
+}

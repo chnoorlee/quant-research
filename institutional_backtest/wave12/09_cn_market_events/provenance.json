@@ -1,0 +1,40 @@
+[
+  {
+    "key": "first",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-12-13/1222004317.PDF",
+    "checked": "2026-12-29T05:18:11.024378+00:00",
+    "http": 200,
+    "sha256": "3875ce1e8120108c8aa571133a341ccb13b4d40bb342ee560629647c5d996c64",
+    "features": {
+      "issuer": true,
+      "first_id": true,
+      "cites_first": true,
+      "cites_plan": true,
+      "first_heading": true,
+      "result_heading": false,
+      "capital_reduction": true,
+      "positive_qty_verified": true,
+      "dec12_direct": false,
+      "dec13_direct": false
+    }
+  },
+  {
+    "key": "result",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-03-24/1222873304.PDF",
+    "checked": "2026-12-29T05:18:16.719585+00:00",
+    "http": 200,
+    "sha256": "4bfcb28a0af3304070276bfdef7ea7fd8a44b164b08aa26e63a3e992d7b31760",
+    "features": {
+      "issuer": true,
+      "first_id": true,
+      "cites_first": true,
+      "cites_plan": true,
+      "first_heading": false,
+      "result_heading": true,
+      "capital_reduction": true,
+      "positive_qty_verified": false,
+      "dec12_direct": true,
+      "dec13_direct": true
+    }
+  }
+]

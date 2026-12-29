@@ -1,0 +1,41 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "scope": "Wave 12 offline integration",
+  "files": {
+    "GUIDE.md": "4e52e330401260caa3e2406e28b7ce4cb6605d1f3627682e34ff43c2e33b630f",
+    "README.md": "49efd06bc54cc09b016ca9de33398df43ab21d786f8cb84054dbe3dfe0ed8b3c",
+    "REPORT.md": "fcb471051bfe21014d5a43099a20605b21e29c17323a6e2c135013ddb0f194bd",
+    "REVIEW.md": "a0ea3ad65f944ff7fb21f1f46262e2279f6e75df1b74a5619f907e71644960bd",
+    "WORKER_DONE.md": "685063885776e37a26e26a111bf6620678632e29bbd095aae3c1c3964af5b0a7",
+    "accept12.py": "a7bee0617715610e5ee8b119c9b8741a8f8bbcae8de849d669256ab0c6341415",
+    "budget.py": "3efaaaf00ba0f2416e7b3d61c663def0fe9f838840ec5ddde3b8e7dffde33289",
+    "candidate_ledger.json": "a0ef6b1588a1567a247c61b45a01f635e1594cf1f947ff358440f953b877c0fb",
+    "capacity12.py": "287b17566ba2374cb8b72791d2d8d99af861a944da4f86862f0a97c96c34a4c7",
+    "decision.json": "4271b5b58e4838344ca8c2acd5bd44cb41f59154f990808e1f15ce34258edfbf",
+    "global_ledger.json": "2be83d56d3134625d4a3aaf435cd022001ab53d2065f535450d6e2af4d15f260",
+    "intake.py": "bbc0d7aca7c1b93ac5ad3270140c0c032d0664a99c8da9b9ebef1c8e749d1f36",
+    "intake_report.json": "88b0d2ff7a3da0bb919c44300c8f6236b0d13a711de1902454df42d5f6518952",
+    "integration_fixes.json": "aa71d8c821c87bde6a303b64ac0c15b41f54dba8e1e7b591d485605ef5a41b74",
+    "overlap.py": "ac1a83c4992dc74a5cea4cdaa177ce6b3d50b9f5382965a67ffdbfbee6e3cf41",
+    "peers.json": "8ee8d4c613c52c0a093d142e8ae4be142a2eba8ed9d903ff37bf71125e90315c",
+    "preregistration.json": "0dd4221ffdcd4967ae1e962d01f203c627d34f75766664972bb28b36fed95321",
+    "registry.json": "fcfec06139a798596235cf6962fdcff5e3cb9841894df6d0cfdce2d961fbc6fc",
+    "review12.py": "b0c7b43c9c4147b75c03731a33d0336f4c258594a614677d5665994fcccf1eba",
+    "run_checks.py": "cfe6e1e10d0f1e85ca3385092203dfd98c90c2419f6215d0d27a27b91c25f930",
+    "sources.json": "f2fd8ee1e8d3215ce81d39f7192b09438871d35074fdf20de5d063abe14e4976",
+    "test_accept12.py": "548b6bfcefdf9429e0554d03d38b0896fa29172319fee1ebe655b8394405e11a",
+    "test_review12.py": "53bf74458f9765c4745a4265ffa11630926d392f7b3210d704d3dabf59ee7eb6"
+  },
+  "tests": {
+    "01": 15,
+    "02": 14,
+    "03": 13,
+    "04": 15,
+    "05": 12,
+    "06": 12,
+    "07": 20,
+    "08": 20,
+    "09": 23,
+    "10": 34
+  }
+}

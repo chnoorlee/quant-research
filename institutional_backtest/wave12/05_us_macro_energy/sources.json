@@ -1,0 +1,367 @@
+{
+  "index": {
+    "url": "https://www.bls.gov/bls/news-release/cpi.htm",
+    "sha256": "80c17c5ee8a521783c96825cb57c5bf15f024f4187e6d0563507163962a5b325",
+    "utc": "2026-12-29T05:17:13.608392+00:00"
+  },
+  "2019-01": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_02132019.htm",
+    "sha256": "b0aaa0bbdc1584addd6e2034496bbb630da596f4124c8dc281ccb5b3f52606bb",
+    "utc": "2026-12-29T05:17:47.305245+00:00"
+  },
+  "2019-02": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_03122019.htm",
+    "sha256": "295ed0fd684de6e47ff2e48235cfbaaa743d1b57196a2f5875a98771ecc8cfed",
+    "utc": "2026-12-29T05:17:52.541380+00:00"
+  },
+  "2019-03": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_04102019.htm",
+    "sha256": "b0f9fa44624853ed3e91dca6b41281e872d23f5663ab74bdc1236a89e38b8b69",
+    "utc": "2026-12-29T05:17:56.981494+00:00"
+  },
+  "2019-04": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_05102019.htm",
+    "sha256": "6c6c7fba3be4f5ce0fd3c2722d84ed8f6dfd5a17b314ca094c5dcfdac59054aa",
+    "utc": "2026-12-29T05:18:01.349607+00:00"
+  },
+  "2019-05": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_06122019.htm",
+    "sha256": "7c0eca50f02aad6fe15db598c2a44ac016b1c3a1c3696dc070b01de6c3ae5502",
+    "utc": "2026-12-29T05:18:06.645743+00:00"
+  },
+  "2019-06": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_07112019.htm",
+    "sha256": "64001dcb388d49493086c3f84a5bbca6f7e6d576535a43fcbf9b0b3224efed00",
+    "utc": "2026-12-29T05:18:11.497866+00:00"
+  },
+  "2019-07": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_08132019.htm",
+    "sha256": "563e6fbe8d8e724167fc217558bc921fe946ecb6d291f4f124f63cfa5afd937a",
+    "utc": "2026-12-29T05:18:16.842003+00:00"
+  },
+  "2019-08": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_09122019.htm",
+    "sha256": "bbae9bb77eeaee73449d70db3b1e0995413f3f33f1a20e00f870881cfe7f9338",
+    "utc": "2026-12-29T05:18:21.386119+00:00"
+  },
+  "2019-09": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_10102019.htm",
+    "sha256": "5f6eedbe0b2719cb348efff1eab549e2e45b30c17ad5ac4f9e96f14257ffadca",
+    "utc": "2026-12-29T05:18:26.154240+00:00"
+  },
+  "2019-10": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_11132019.htm",
+    "sha256": "bee29a38a7f365532edfb8c269e3ff423080b38611851d1aebc1ebcf4fb8fcb0",
+    "utc": "2026-12-29T05:18:30.486351+00:00"
+  },
+  "2019-11": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_12112019.htm",
+    "sha256": "f06c0f99bfe5326ae21fb6dd83da329d354050d9ab177017c04ef364273ec549",
+    "utc": "2026-12-29T05:18:35.330475+00:00"
+  },
+  "2019-12": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_01142020.htm",
+    "sha256": "47036254a097bb4b346c05523c5e9c262e3dabae03a5d31149e6a880f7e0629d",
+    "utc": "2026-12-29T05:18:39.718588+00:00"
+  },
+  "2020-01": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+    "sha256": "30396213e3b46215e642e609b4cbb800a36778bda3e54ffd05ad92bef02d7f05",
+    "utc": "2026-12-29T05:18:44.550712+00:00"
+  },
+  "2020-02": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_03112020.htm",
+    "sha256": "2d8d641baf798d96250a234c1b5bc2827e194f11ee526515d6054f97d6d10bcf",
+    "utc": "2026-12-29T05:18:49.230831+00:00"
+  },
+  "2020-03": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+    "sha256": "9c8f1982c4dcc9779fa2135a82488e44de70eb3d3c4f289484e7d511b19ef420",
+    "utc": "2026-12-29T05:18:53.878950+00:00"
+  },
+  "2020-04": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+    "sha256": "97627e1bf418f7b2f2bb7742bf2ba17b3749c361edd53b4e6636ffec40a9ddda",
+    "utc": "2026-12-29T05:18:58.419066+00:00"
+  },
+  "2020-05": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+    "sha256": "a50e0d1684905ab491bc182be1da3f185f0b393bd4fe5282bc66ef150830ba5f",
+    "utc": "2026-12-29T05:19:03.155187+00:00"
+  },
+  "2020-06": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+    "sha256": "e25d6afa6e0fc3a3e70b4461ee082aa7189af688e27e5f67cbb92bb6a3c1f80b",
+    "utc": "2026-12-29T05:19:07.771304+00:00"
+  },
+  "2020-07": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_08122020.htm",
+    "sha256": "986a8dad0a526021d60404f414861e1a383cfcccd58f6a316753015674d8949e",
+    "utc": "2026-12-29T05:19:14.075465+00:00"
+  },
+  "2020-08": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+    "sha256": "939b1c46f108938a601cb8ac6a3f9dc3e2c9212a49c6e9f92a6ea73dd63a427f",
+    "utc": "2026-12-29T05:19:18.803585+00:00"
+  },
+  "2020-09": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+    "sha256": "0c89bc0e4bb603dff3f30d887a4af70eed3e2a9ea57007a2442f958abf189733",
+    "utc": "2026-12-29T05:19:23.343700+00:00"
+  },
+  "2020-10": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+    "sha256": "75df540d336b75dcbe6fdc5257c3a512c2006e3b38ea0adf64e0a72096fcf3ef",
+    "utc": "2026-12-29T05:19:27.687812+00:00"
+  },
+  "2020-11": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+    "sha256": "c4b40d11ae8a1b948d1a3eb2544a519f1bacbc903385f6751977661864a62e75",
+    "utc": "2026-12-29T05:19:33.603963+00:00"
+  },
+  "2020-12": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+    "sha256": "028f285f262d6cbaaa85cb5e4cadab1ed041ab45eab9cef0ba23a3d2fefbc159",
+    "utc": "2026-12-29T05:19:38.540090+00:00"
+  },
+  "2021-01": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+    "sha256": "a8e4adb6534f2932f8d5c99d69f0270e634d332d296386b53f624032909a2f4d",
+    "utc": "2026-12-29T05:19:44.048230+00:00"
+  },
+  "2021-02": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_03102021.htm",
+    "sha256": "5302876f00fa31ee3d636a6b8e6e2a37d4f9cb92a814b8b458709ba70e33f0c4",
+    "utc": "2026-12-29T05:19:48.428342+00:00"
+  },
+  "2021-03": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+    "sha256": "e872fc58057c81c1c21677c8675d726a013f18fec33febe9bea6aff6de1a6b8d",
+    "utc": "2026-12-29T05:19:52.760453+00:00"
+  },
+  "2021-04": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+    "sha256": "506742783de08e99b20d4d4c04d03e4231d02943ed349e4df9df3b5fbc9ff7e6",
+    "utc": "2026-12-29T05:19:57.096564+00:00"
+  },
+  "2021-05": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+    "sha256": "dc0f05fba3c6b6718f69c0085db4dea8f7d3e35aa89848a12ae53718454b6228",
+    "utc": "2026-12-29T05:20:01.520678+00:00"
+  },
+  "2021-06": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+    "sha256": "ffabf62e53dcb46b7b434973b5f5ad965d90f1d1d3d69707efd307fa33f46c61",
+    "utc": "2026-12-29T05:20:06.588807+00:00"
+  },
+  "2021-07": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+    "sha256": "9d0cdd21c0a9579b3142848bbf44d0fb6f4f96ded238d23e6299fabe62edf2c5",
+    "utc": "2026-12-29T05:20:14.273004+00:00"
+  },
+  "2021-08": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+    "sha256": "de046c30214ab528ef32794395be2c79c116cd647db7096a93878e704d2ca008",
+    "utc": "2026-12-29T05:20:20.473163+00:00"
+  },
+  "2021-09": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+    "sha256": "19a59767584bf121534be10275ecacb958b99ac906abedd34364712200e8c0f5",
+    "utc": "2026-12-29T05:20:25.593294+00:00"
+  },
+  "2021-10": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+    "sha256": "d29b0a14a9d8c329cc51a85b7338e0dd37bc953c545824d2906647121ecb07ce",
+    "utc": "2026-12-29T05:20:30.001406+00:00"
+  },
+  "2021-11": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+    "sha256": "00a8592e86aaa8dce0e4d8d01a35526e1cb2a47e465a8b4cbe24cce328e0756d",
+    "utc": "2026-12-29T05:20:35.222102+00:00"
+  },
+  "2021-12": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+    "sha256": "6a5d17711e8fcfd2d495bd982096128e964aca1b51c8ac980f3a38808c3a0807",
+    "utc": "2026-12-29T05:20:40.061663+00:00"
+  },
+  "2022-01": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_02102022.htm",
+    "sha256": "6a5200fbfd9bb825ffd98c6d3e3b3a9966fe905355e29048eb908be744cdb54f",
+    "utc": "2026-12-29T05:20:46.341824+00:00"
+  },
+  "2022-02": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_03102022.htm",
+    "sha256": "fddcd059884b02d6a05f5966679fadd02b1e50b896a89bfaecdab1864f279bc5",
+    "utc": "2026-12-29T05:20:51.449955+00:00"
+  },
+  "2022-03": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_04122022.htm",
+    "sha256": "672a77da6eb4abfa15966f4cf7232b7f50f5fd8a4d60e799f0446002155b40aa",
+    "utc": "2026-12-29T05:20:57.242103+00:00"
+  },
+  "2022-04": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_05112022.htm",
+    "sha256": "c65628282ccde6f30d9aa93f29fea1d73853867a823daf3c38924807c32cd544",
+    "utc": "2026-12-29T05:21:01.950224+00:00"
+  },
+  "2022-05": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+    "sha256": "fd5f222e0fe9d12a12ffe399c756c3739cece6c8ab3fa050d2d4754186482f5b",
+    "utc": "2026-12-29T05:21:06.714346+00:00"
+  },
+  "2022-06": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+    "sha256": "d45d605493dc4ebfd983576b967b9cfebbde6d81731aaa8cace0e875ade49cab",
+    "utc": "2026-12-29T05:21:11.160398+00:00"
+  },
+  "2022-07": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+    "sha256": "7ba0354e96c63a2c4200d5ee2ce45e589d783d7f415dab7875cd3b537857b60f",
+    "utc": "2026-12-29T05:21:15.802578+00:00"
+  },
+  "2022-08": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_09132022.htm",
+    "sha256": "85f339e77ddf1c5b056acc188fba2176e719b351c0c838fca694d58686e94655",
+    "utc": "2026-12-29T05:21:20.534699+00:00"
+  },
+  "2022-09": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+    "sha256": "8ff252409b0967496d3f3f082fd701b8963d1857a38c1d6d963b409a48a091da",
+    "utc": "2026-12-29T05:21:26.706857+00:00"
+  },
+  "2022-10": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+    "sha256": "bc1937598ea9d45380487ccf9e64a94074e6bc9d76d370cc2193d9d9c208bb1b",
+    "utc": "2026-12-29T05:21:31.194972+00:00"
+  },
+  "2022-11": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+    "sha256": "f091dd7d4e1a3effd7a9e8d2cac5951f0b9bb277a4e30f6fd6a5c4297e490fa2",
+    "utc": "2026-12-29T05:21:36.579110+00:00"
+  },
+  "2022-12": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+    "sha256": "6a080db9b0f09de658b68cc995a241524407bd76fedaa933d1b451e5d72b9e5c",
+    "utc": "2026-12-29T05:21:40.887220+00:00"
+  },
+  "2023-01": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+    "sha256": "6322038b51264524a613f41d695ee4307336bdad17652f563515e058015ce352",
+    "utc": "2026-12-29T05:21:46.579366+00:00"
+  },
+  "2023-02": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+    "sha256": "70c7207969d72baf28a9b7e7855895c9236f226d21d45bc112008df612a3805f",
+    "utc": "2026-12-29T05:21:50.975478+00:00"
+  },
+  "2023-03": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_04122023.htm",
+    "sha256": "3b3b9eae49842824eb2b6c76e286733b43cd0bd0d71935361d9273366ea20c3f",
+    "utc": "2026-12-29T05:21:55.215587+00:00"
+  },
+  "2023-04": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_05102023.htm",
+    "sha256": "7bbfaba2dfd3511d095162a73e41d21f053f913a483e10255a8ac1d98ca15ba1",
+    "utc": "2026-12-29T05:22:00.231715+00:00"
+  },
+  "2023-05": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm",
+    "sha256": "6516fe790b74be4d715a53aa92ad7551a64da36b685506b767a292f232cf6d6e",
+    "utc": "2026-12-29T05:22:04.735831+00:00"
+  },
+  "2023-06": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+    "sha256": "33227cb124c0efde0cf5a4492583170888a6343d0218c45907fdc911ad15c3e1",
+    "utc": "2026-12-29T05:22:09.059942+00:00"
+  },
+  "2023-07": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_08102023.htm",
+    "sha256": "79c67bbae8bda7dda00239fbc7b2dba4fc4cad746f100eb1dad9c23c6fb1a4df",
+    "utc": "2026-12-29T05:22:13.104045+00:00"
+  },
+  "2023-08": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_09132023.htm",
+    "sha256": "20a0bbcb1a0a15444f8937809f7285a42a1e9756615f51ff93513db6ff5f0624",
+    "utc": "2026-12-29T05:22:17.936169+00:00"
+  },
+  "2023-09": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_10122023.htm",
+    "sha256": "2c1d70dadf4bbc762e3b6856f403133171e6e3c27b699f12c9baa291e731caa3",
+    "utc": "2026-12-29T05:22:23.644315+00:00"
+  },
+  "2023-10": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+    "sha256": "73edb086de179efe3b701d1fae407d00945938a5203ecf1719cf3b0c09fcc5ae",
+    "utc": "2026-12-29T05:22:28.176430+00:00"
+  },
+  "2023-11": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_12122023.htm",
+    "sha256": "aadb1415aa7e38f5456de8f3b36523a0d096f1f9c4415872cdc2ea0c74bd50a4",
+    "utc": "2026-12-29T05:22:32.732547+00:00"
+  },
+  "2023-12": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
+    "sha256": "60864b1faaf889d98bace35ef1cf93d29f330c6c661130d0cc85989a87ec1b06",
+    "utc": "2026-12-29T05:22:37.068658+00:00"
+  },
+  "2024-01": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+    "sha256": "bb72a8da0721487e5e89e94c7549e7b4968b5ceb561094a981a932e3298ba50b",
+    "utc": "2026-12-29T05:22:41.188763+00:00"
+  },
+  "2024-02": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_03122024.htm",
+    "sha256": "d18143a4caaec68330fb1e43e567065e34efe39cbfb2f0f218afc53868edab7e",
+    "utc": "2026-12-29T05:22:45.424872+00:00"
+  },
+  "2024-03": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_04102024.htm",
+    "sha256": "cf3075603db10e8d13cd73ccd10412ebd5a318fdd1a12dcb3c53581ad6b43517",
+    "utc": "2026-12-29T05:22:49.540977+00:00"
+  },
+  "2024-04": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_05152024.htm",
+    "sha256": "f78fa237813f1dd6b2705fc64ec6aba93b2106bf90c81d20a9640f10fe603108",
+    "utc": "2026-12-29T05:22:58.069194+00:00"
+  },
+  "2024-05": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+    "sha256": "6a7eb14801dc6c02c0c31badbe16176494551b146a6b415f6ee24ce860a682e5",
+    "utc": "2026-12-29T05:23:02.581310+00:00"
+  },
+  "2024-06": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+    "sha256": "24a6d185d0292b9992a5e1308a8855451231d47c990ce4d7364eed976bd0c439",
+    "utc": "2026-12-29T05:23:07.689440+00:00"
+  },
+  "2024-07": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_08142024.htm",
+    "sha256": "a0d703916336ebfe2d364d91eaf81ea00096af12dfc58e26f5140b2a085cb525",
+    "utc": "2026-12-29T05:23:12.949575+00:00"
+  },
+  "2024-08": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_09112024.htm",
+    "sha256": "bcbad97fb429961ff48c20980098f6df96a8befeda5c1035c0e20a1db5249f00",
+    "utc": "2026-12-29T05:23:18.733723+00:00"
+  },
+  "2024-09": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_10102024.htm",
+    "sha256": "1a2b2f4cf19e0eb95f4b408e77f699363a0986ff227a540daabc260cf06e3a27",
+    "utc": "2026-12-29T05:23:22.977831+00:00"
+  },
+  "2024-10": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+    "sha256": "ebc521dedf0b40d4decb10a0abdf03a9f1e7fa6b5e652013b4e7e5448b5142fd",
+    "utc": "2026-12-29T05:23:27.341943+00:00"
+  },
+  "2024-11": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+    "sha256": "c285ff86594acd46027b617c599089a9d3620c7c76ce64cd50233ea493112a87",
+    "utc": "2026-12-29T05:23:31.370047+00:00"
+  },
+  "2024-12": {
+    "url": "https://www.bls.gov/news.release/archives/cpi_01152025.htm",
+    "sha256": "73601e35ed334ceb7820f2504f05df32c676683f6ba682bf6b0f8a8fbba7d75c",
+    "utc": "2026-12-29T05:23:35.370149+00:00"
+  }
+}

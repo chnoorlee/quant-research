@@ -1,0 +1,40 @@
+{
+  "cohorts": [
+    {
+      "year": 2017,
+      "total": 229,
+      "excluded": 2,
+      "denominator": 227,
+      "paired": 101,
+      "coverage": 0.44493392070484583,
+      "numerical_gate": false,
+      "rejects": {
+        "2016_missing": 126
+      },
+      "faster": 55,
+      "unchanged": 21,
+      "slower": 25,
+      "median_change_days": 1
+    },
+    {
+      "year": 2022,
+      "total": 209,
+      "excluded": 2,
+      "denominator": 207,
+      "paired": 176,
+      "coverage": 0.8502415458937198,
+      "numerical_gate": true,
+      "rejects": {
+        "2021_missing": 30,
+        "2021_amended": 1
+      },
+      "faster": 92,
+      "unchanged": 30,
+      "slower": 54,
+      "median_change_days": 1.0
+    }
+  ],
+  "returns": null,
+  "blocked": true,
+  "prospective_days": 0
+}

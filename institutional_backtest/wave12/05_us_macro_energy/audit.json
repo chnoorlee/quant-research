@@ -1,0 +1,2325 @@
+{
+  "flip_months": [
+    "2021-12",
+    "2023-07",
+    "2023-12"
+  ],
+  "comparisons": 411,
+  "changed": 97,
+  "flips": 13,
+  "changed_months": 27,
+  "planned_time_unconfirmed": [],
+  "changes": [
+    {
+      "reference": "2019-12",
+      "later": "2020-01",
+      "before": 14,
+      "after": 16,
+      "flip": false
+    },
+    {
+      "reference": "2019-10",
+      "later": "2020-01",
+      "before": 27,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2019-09",
+      "later": "2020-01",
+      "before": -14,
+      "after": -8,
+      "flip": false
+    },
+    {
+      "reference": "2019-08",
+      "later": "2020-01",
+      "before": -19,
+      "after": -14,
+      "flip": false
+    },
+    {
+      "reference": "2019-07",
+      "later": "2020-01",
+      "before": 13,
+      "after": 9,
+      "flip": false
+    },
+    {
+      "reference": "2019-12",
+      "later": "2020-02",
+      "before": 14,
+      "after": 16,
+      "flip": false
+    },
+    {
+      "reference": "2019-10",
+      "later": "2020-02",
+      "before": 27,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2019-09",
+      "later": "2020-02",
+      "before": -14,
+      "after": -8,
+      "flip": false
+    },
+    {
+      "reference": "2019-08",
+      "later": "2020-02",
+      "before": -19,
+      "after": -14,
+      "flip": false
+    },
+    {
+      "reference": "2019-12",
+      "later": "2020-03",
+      "before": 14,
+      "after": 16,
+      "flip": false
+    },
+    {
+      "reference": "2019-10",
+      "later": "2020-03",
+      "before": 27,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2019-09",
+      "later": "2020-03",
+      "before": -14,
+      "after": -8,
+      "flip": false
+    },
+    {
+      "reference": "2019-12",
+      "later": "2020-04",
+      "before": 14,
+      "after": 16,
+      "flip": false
+    },
+    {
+      "reference": "2019-10",
+      "later": "2020-04",
+      "before": 27,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2019-12",
+      "later": "2020-05",
+      "before": 14,
+      "after": 16,
+      "flip": false
+    },
+    {
+      "reference": "2019-12",
+      "later": "2020-06",
+      "before": 14,
+      "after": 16,
+      "flip": false
+    },
+    {
+      "reference": "2020-12",
+      "later": "2021-01",
+      "before": 40,
+      "after": 26,
+      "flip": false
+    },
+    {
+      "reference": "2020-11",
+      "later": "2021-01",
+      "before": 4,
+      "after": 7,
+      "flip": false
+    },
+    {
+      "reference": "2020-10",
+      "later": "2021-01",
+      "before": 1,
+      "after": 6,
+      "flip": false
+    },
+    {
+      "reference": "2020-09",
+      "later": "2021-01",
+      "before": 8,
+      "after": 14,
+      "flip": false
+    },
+    {
+      "reference": "2020-07",
+      "later": "2021-01",
+      "before": 25,
+      "after": 21,
+      "flip": false
+    },
+    {
+      "reference": "2020-12",
+      "later": "2021-02",
+      "before": 40,
+      "after": 26,
+      "flip": false
+    },
+    {
+      "reference": "2020-11",
+      "later": "2021-02",
+      "before": 4,
+      "after": 7,
+      "flip": false
+    },
+    {
+      "reference": "2020-10",
+      "later": "2021-02",
+      "before": 1,
+      "after": 6,
+      "flip": false
+    },
+    {
+      "reference": "2020-09",
+      "later": "2021-02",
+      "before": 8,
+      "after": 14,
+      "flip": false
+    },
+    {
+      "reference": "2020-12",
+      "later": "2021-03",
+      "before": 40,
+      "after": 26,
+      "flip": false
+    },
+    {
+      "reference": "2020-11",
+      "later": "2021-03",
+      "before": 4,
+      "after": 7,
+      "flip": false
+    },
+    {
+      "reference": "2020-10",
+      "later": "2021-03",
+      "before": 1,
+      "after": 6,
+      "flip": false
+    },
+    {
+      "reference": "2020-09",
+      "later": "2021-03",
+      "before": 8,
+      "after": 14,
+      "flip": false
+    },
+    {
+      "reference": "2020-12",
+      "later": "2021-04",
+      "before": 40,
+      "after": 26,
+      "flip": false
+    },
+    {
+      "reference": "2020-11",
+      "later": "2021-04",
+      "before": 4,
+      "after": 7,
+      "flip": false
+    },
+    {
+      "reference": "2020-10",
+      "later": "2021-04",
+      "before": 1,
+      "after": 6,
+      "flip": false
+    },
+    {
+      "reference": "2020-12",
+      "later": "2021-05",
+      "before": 40,
+      "after": 26,
+      "flip": false
+    },
+    {
+      "reference": "2020-11",
+      "later": "2021-05",
+      "before": 4,
+      "after": 7,
+      "flip": false
+    },
+    {
+      "reference": "2020-12",
+      "later": "2021-06",
+      "before": 40,
+      "after": 26,
+      "flip": false
+    },
+    {
+      "reference": "2021-12",
+      "later": "2022-01",
+      "before": -4,
+      "after": 9,
+      "flip": true
+    },
+    {
+      "reference": "2021-11",
+      "later": "2022-01",
+      "before": 35,
+      "after": 24,
+      "flip": false
+    },
+    {
+      "reference": "2021-10",
+      "later": "2022-01",
+      "before": 48,
+      "after": 37,
+      "flip": false
+    },
+    {
+      "reference": "2021-09",
+      "later": "2022-01",
+      "before": 13,
+      "after": 12,
+      "flip": false
+    },
+    {
+      "reference": "2021-08",
+      "later": "2022-01",
+      "before": 20,
+      "after": 19,
+      "flip": false
+    },
+    {
+      "reference": "2021-12",
+      "later": "2022-02",
+      "before": -4,
+      "after": 9,
+      "flip": true
+    },
+    {
+      "reference": "2021-11",
+      "later": "2022-02",
+      "before": 35,
+      "after": 24,
+      "flip": false
+    },
+    {
+      "reference": "2021-10",
+      "later": "2022-02",
+      "before": 48,
+      "after": 37,
+      "flip": false
+    },
+    {
+      "reference": "2021-09",
+      "later": "2022-02",
+      "before": 13,
+      "after": 12,
+      "flip": false
+    },
+    {
+      "reference": "2021-08",
+      "later": "2022-02",
+      "before": 20,
+      "after": 19,
+      "flip": false
+    },
+    {
+      "reference": "2021-12",
+      "later": "2022-03",
+      "before": -4,
+      "after": 9,
+      "flip": true
+    },
+    {
+      "reference": "2021-11",
+      "later": "2022-03",
+      "before": 35,
+      "after": 24,
+      "flip": false
+    },
+    {
+      "reference": "2021-10",
+      "later": "2022-03",
+      "before": 48,
+      "after": 37,
+      "flip": false
+    },
+    {
+      "reference": "2021-09",
+      "later": "2022-03",
+      "before": 13,
+      "after": 12,
+      "flip": false
+    },
+    {
+      "reference": "2021-12",
+      "later": "2022-04",
+      "before": -4,
+      "after": 9,
+      "flip": true
+    },
+    {
+      "reference": "2021-11",
+      "later": "2022-04",
+      "before": 35,
+      "after": 24,
+      "flip": false
+    },
+    {
+      "reference": "2021-10",
+      "later": "2022-04",
+      "before": 48,
+      "after": 37,
+      "flip": false
+    },
+    {
+      "reference": "2021-12",
+      "later": "2022-05",
+      "before": -4,
+      "after": 9,
+      "flip": true
+    },
+    {
+      "reference": "2021-11",
+      "later": "2022-05",
+      "before": 35,
+      "after": 24,
+      "flip": false
+    },
+    {
+      "reference": "2021-12",
+      "later": "2022-06",
+      "before": -4,
+      "after": 9,
+      "flip": true
+    },
+    {
+      "reference": "2022-12",
+      "later": "2023-01",
+      "before": -45,
+      "after": -31,
+      "flip": false
+    },
+    {
+      "reference": "2022-11",
+      "later": "2023-01",
+      "before": -16,
+      "after": -14,
+      "flip": false
+    },
+    {
+      "reference": "2022-10",
+      "later": "2023-01",
+      "before": 18,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2022-09",
+      "later": "2023-01",
+      "before": -21,
+      "after": -17,
+      "flip": false
+    },
+    {
+      "reference": "2022-08",
+      "later": "2023-01",
+      "before": -50,
+      "after": -39,
+      "flip": false
+    },
+    {
+      "reference": "2022-07",
+      "later": "2023-01",
+      "before": -46,
+      "after": -47,
+      "flip": false
+    },
+    {
+      "reference": "2022-12",
+      "later": "2023-02",
+      "before": -45,
+      "after": -31,
+      "flip": false
+    },
+    {
+      "reference": "2022-11",
+      "later": "2023-02",
+      "before": -16,
+      "after": -14,
+      "flip": false
+    },
+    {
+      "reference": "2022-10",
+      "later": "2023-02",
+      "before": 18,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2022-09",
+      "later": "2023-02",
+      "before": -21,
+      "after": -17,
+      "flip": false
+    },
+    {
+      "reference": "2022-08",
+      "later": "2023-02",
+      "before": -50,
+      "after": -39,
+      "flip": false
+    },
+    {
+      "reference": "2022-12",
+      "later": "2023-03",
+      "before": -45,
+      "after": -31,
+      "flip": false
+    },
+    {
+      "reference": "2022-11",
+      "later": "2023-03",
+      "before": -16,
+      "after": -14,
+      "flip": false
+    },
+    {
+      "reference": "2022-10",
+      "later": "2023-03",
+      "before": 18,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2022-09",
+      "later": "2023-03",
+      "before": -21,
+      "after": -17,
+      "flip": false
+    },
+    {
+      "reference": "2022-12",
+      "later": "2023-04",
+      "before": -45,
+      "after": -31,
+      "flip": false
+    },
+    {
+      "reference": "2022-11",
+      "later": "2023-04",
+      "before": -16,
+      "after": -14,
+      "flip": false
+    },
+    {
+      "reference": "2022-10",
+      "later": "2023-04",
+      "before": 18,
+      "after": 17,
+      "flip": false
+    },
+    {
+      "reference": "2022-12",
+      "later": "2023-05",
+      "before": -45,
+      "after": -31,
+      "flip": false
+    },
+    {
+      "reference": "2022-11",
+      "later": "2023-05",
+      "before": -16,
+      "after": -14,
+      "flip": false
+    },
+    {
+      "reference": "2022-12",
+      "later": "2023-06",
+      "before": -45,
+      "after": -31,
+      "flip": false
+    },
+    {
+      "reference": "2023-12",
+      "later": "2024-01",
+      "before": 4,
+      "after": -2,
+      "flip": true
+    },
+    {
+      "reference": "2023-11",
+      "later": "2024-01",
+      "before": -23,
+      "after": -16,
+      "flip": false
+    },
+    {
+      "reference": "2023-10",
+      "later": "2024-01",
+      "before": -25,
+      "after": -21,
+      "flip": false
+    },
+    {
+      "reference": "2023-09",
+      "later": "2024-01",
+      "before": 15,
+      "after": 12,
+      "flip": false
+    },
+    {
+      "reference": "2023-08",
+      "later": "2024-01",
+      "before": 56,
+      "after": 44,
+      "flip": false
+    },
+    {
+      "reference": "2023-07",
+      "later": "2024-01",
+      "before": 1,
+      "after": 0,
+      "flip": true
+    },
+    {
+      "reference": "2023-12",
+      "later": "2024-02",
+      "before": 4,
+      "after": -2,
+      "flip": true
+    },
+    {
+      "reference": "2023-11",
+      "later": "2024-02",
+      "before": -23,
+      "after": -16,
+      "flip": false
+    },
+    {
+      "reference": "2023-10",
+      "later": "2024-02",
+      "before": -25,
+      "after": -21,
+      "flip": false
+    },
+    {
+      "reference": "2023-09",
+      "later": "2024-02",
+      "before": 15,
+      "after": 12,
+      "flip": false
+    },
+    {
+      "reference": "2023-08",
+      "later": "2024-02",
+      "before": 56,
+      "after": 44,
+      "flip": false
+    },
+    {
+      "reference": "2023-12",
+      "later": "2024-03",
+      "before": 4,
+      "after": -2,
+      "flip": true
+    },
+    {
+      "reference": "2023-11",
+      "later": "2024-03",
+      "before": -23,
+      "after": -16,
+      "flip": false
+    },
+    {
+      "reference": "2023-10",
+      "later": "2024-03",
+      "before": -25,
+      "after": -21,
+      "flip": false
+    },
+    {
+      "reference": "2023-09",
+      "later": "2024-03",
+      "before": 15,
+      "after": 12,
+      "flip": false
+    },
+    {
+      "reference": "2023-12",
+      "later": "2024-04",
+      "before": 4,
+      "after": -2,
+      "flip": true
+    },
+    {
+      "reference": "2023-11",
+      "later": "2024-04",
+      "before": -23,
+      "after": -16,
+      "flip": false
+    },
+    {
+      "reference": "2023-10",
+      "later": "2024-04",
+      "before": -25,
+      "after": -21,
+      "flip": false
+    },
+    {
+      "reference": "2023-12",
+      "later": "2024-05",
+      "before": 4,
+      "after": -2,
+      "flip": true
+    },
+    {
+      "reference": "2023-11",
+      "later": "2024-05",
+      "before": -23,
+      "after": -16,
+      "flip": false
+    },
+    {
+      "reference": "2023-12",
+      "later": "2024-06",
+      "before": 4,
+      "after": -2,
+      "flip": true
+    }
+  ],
+  "parsed": 72,
+  "errors": {},
+  "table_sign_sample": {
+    "groups": [
+      [
+        23,
+        13
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        9
+      ]
+    ],
+    "rho": [
+      0.2242933361820001,
+      -0.01660451604622393,
+      0.05641025641025642
+    ],
+    "effective": 46.11225097666736,
+    "eligible": false
+  },
+  "prior_disagreements": [
+    "2020-01",
+    "2021-01",
+    "2022-01",
+    "2023-01",
+    "2024-01"
+  ],
+  "simple_matches": 63,
+  "prose_unconfirmed": [],
+  "notice_flags": [
+    "2019-01",
+    "2020-12",
+    "2021-01",
+    "2021-11",
+    "2024-04",
+    "2024-05",
+    "2024-06"
+  ],
+  "independent_receipts": 0,
+  "performance_allowed": false,
+  "returns": null,
+  "rows": [
+    {
+      "month": "2019-01",
+      "scheduled_next": "2019-03-12T12:30:00+00:00",
+      "history_tenths": [
+        0,
+        5,
+        -10,
+        21,
+        -28,
+        -26
+      ],
+      "embargo_utc": "2019-02-13T13:30:00+00:00",
+      "change_tenths": -31,
+      "prior_tenths": -26,
+      "prose_values": [
+        -31
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": true,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-02",
+      "scheduled_next": "2019-04-10T12:30:00+00:00",
+      "history_tenths": [
+        5,
+        -10,
+        21,
+        -28,
+        -26,
+        -31
+      ],
+      "embargo_utc": "2019-03-12T12:30:00+00:00",
+      "change_tenths": 4,
+      "prior_tenths": -31,
+      "prose_values": [
+        4
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-03",
+      "scheduled_next": "2019-05-10T12:30:00+00:00",
+      "history_tenths": [
+        -10,
+        21,
+        -28,
+        -26,
+        -31,
+        4
+      ],
+      "embargo_utc": "2019-04-10T12:30:00+00:00",
+      "change_tenths": 35,
+      "prior_tenths": 4,
+      "prose_values": [
+        35
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-04",
+      "scheduled_next": "2019-06-12T12:30:00+00:00",
+      "history_tenths": [
+        21,
+        -28,
+        -26,
+        -31,
+        4,
+        35
+      ],
+      "embargo_utc": "2019-05-10T12:30:00+00:00",
+      "change_tenths": 29,
+      "prior_tenths": 35,
+      "prose_values": [
+        29
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-05",
+      "scheduled_next": "2019-07-11T12:30:00+00:00",
+      "history_tenths": [
+        -28,
+        -26,
+        -31,
+        4,
+        35,
+        29
+      ],
+      "embargo_utc": "2019-06-12T12:30:00+00:00",
+      "change_tenths": -6,
+      "prior_tenths": 29,
+      "prose_values": [
+        -6
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-06",
+      "scheduled_next": "2019-08-13T12:30:00+00:00",
+      "history_tenths": [
+        -26,
+        -31,
+        4,
+        35,
+        29,
+        -6
+      ],
+      "embargo_utc": "2019-07-11T12:30:00+00:00",
+      "change_tenths": -23,
+      "prior_tenths": -6,
+      "prose_values": [
+        -23
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-07",
+      "scheduled_next": "2019-09-12T12:30:00+00:00",
+      "history_tenths": [
+        -31,
+        4,
+        35,
+        29,
+        -6,
+        -23
+      ],
+      "embargo_utc": "2019-08-13T12:30:00+00:00",
+      "change_tenths": 13,
+      "prior_tenths": -23,
+      "prose_values": [
+        13
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-08",
+      "scheduled_next": "2019-10-10T12:30:00+00:00",
+      "history_tenths": [
+        4,
+        35,
+        29,
+        -6,
+        -23,
+        13
+      ],
+      "embargo_utc": "2019-09-12T12:30:00+00:00",
+      "change_tenths": -19,
+      "prior_tenths": 13,
+      "prose_values": [
+        -19
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-09",
+      "scheduled_next": "2019-11-13T13:30:00+00:00",
+      "history_tenths": [
+        35,
+        29,
+        -6,
+        -23,
+        13,
+        -19
+      ],
+      "embargo_utc": "2019-10-10T12:30:00+00:00",
+      "change_tenths": -14,
+      "prior_tenths": -19,
+      "prose_values": [
+        -14
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-10",
+      "scheduled_next": "2019-12-11T13:30:00+00:00",
+      "history_tenths": [
+        29,
+        -6,
+        -23,
+        13,
+        -19,
+        -14
+      ],
+      "embargo_utc": "2019-11-13T13:30:00+00:00",
+      "change_tenths": 27,
+      "prior_tenths": -14,
+      "prose_values": [
+        27
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-11",
+      "scheduled_next": "2020-01-14T13:30:00+00:00",
+      "history_tenths": [
+        -6,
+        -23,
+        13,
+        -19,
+        -14,
+        27
+      ],
+      "embargo_utc": "2019-12-11T13:30:00+00:00",
+      "change_tenths": 8,
+      "prior_tenths": 27,
+      "prose_values": [
+        8
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2019-12",
+      "scheduled_next": "2020-02-13T13:30:00+00:00",
+      "history_tenths": [
+        -23,
+        13,
+        -19,
+        -14,
+        27,
+        8
+      ],
+      "embargo_utc": "2020-01-14T13:30:00+00:00",
+      "change_tenths": 14,
+      "prior_tenths": 8,
+      "prose_values": [
+        14
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-01",
+      "scheduled_next": "2020-03-11T12:30:00+00:00",
+      "history_tenths": [
+        9,
+        -14,
+        -8,
+        17,
+        8,
+        16
+      ],
+      "embargo_utc": "2020-02-13T13:30:00+00:00",
+      "change_tenths": -7,
+      "prior_tenths": 16,
+      "prose_values": [
+        -7
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-02",
+      "scheduled_next": "2020-04-10T12:30:00+00:00",
+      "history_tenths": [
+        -14,
+        -8,
+        17,
+        8,
+        16,
+        -7
+      ],
+      "embargo_utc": "2020-03-11T12:30:00+00:00",
+      "change_tenths": -20,
+      "prior_tenths": -7,
+      "prose_values": [
+        -20
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-03",
+      "scheduled_next": "2020-05-12T12:30:00+00:00",
+      "history_tenths": [
+        -8,
+        17,
+        8,
+        16,
+        -7,
+        -20
+      ],
+      "embargo_utc": "2020-04-10T12:30:00+00:00",
+      "change_tenths": -58,
+      "prior_tenths": -20,
+      "prose_values": [
+        -58
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-04",
+      "scheduled_next": "2020-06-10T12:30:00+00:00",
+      "history_tenths": [
+        17,
+        8,
+        16,
+        -7,
+        -20,
+        -58
+      ],
+      "embargo_utc": "2020-05-12T12:30:00+00:00",
+      "change_tenths": -101,
+      "prior_tenths": -58,
+      "prose_values": [
+        -101
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-05",
+      "scheduled_next": "2020-07-14T12:30:00+00:00",
+      "history_tenths": [
+        8,
+        16,
+        -7,
+        -20,
+        -58,
+        -101
+      ],
+      "embargo_utc": "2020-06-10T12:30:00+00:00",
+      "change_tenths": -18,
+      "prior_tenths": -101,
+      "prose_values": [
+        -18
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-06",
+      "scheduled_next": "2020-08-12T12:30:00+00:00",
+      "history_tenths": [
+        16,
+        -7,
+        -20,
+        -58,
+        -101,
+        -18
+      ],
+      "embargo_utc": "2020-07-14T12:30:00+00:00",
+      "change_tenths": 51,
+      "prior_tenths": -18,
+      "prose_values": [
+        51
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-07",
+      "scheduled_next": "2020-09-11T12:30:00+00:00",
+      "history_tenths": [
+        -7,
+        -20,
+        -58,
+        -101,
+        -18,
+        51
+      ],
+      "embargo_utc": "2020-08-12T12:30:00+00:00",
+      "change_tenths": 25,
+      "prior_tenths": 51,
+      "prose_values": [
+        25
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-08",
+      "scheduled_next": "2020-10-13T12:30:00+00:00",
+      "history_tenths": [
+        -20,
+        -58,
+        -101,
+        -18,
+        51,
+        25
+      ],
+      "embargo_utc": "2020-09-11T12:30:00+00:00",
+      "change_tenths": 9,
+      "prior_tenths": 25,
+      "prose_values": [
+        9
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-09",
+      "scheduled_next": "2020-11-12T13:30:00+00:00",
+      "history_tenths": [
+        -58,
+        -101,
+        -18,
+        51,
+        25,
+        9
+      ],
+      "embargo_utc": "2020-10-13T12:30:00+00:00",
+      "change_tenths": 8,
+      "prior_tenths": 9,
+      "prose_values": [
+        8
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-10",
+      "scheduled_next": "2020-12-10T13:30:00+00:00",
+      "history_tenths": [
+        -101,
+        -18,
+        51,
+        25,
+        9,
+        8
+      ],
+      "embargo_utc": "2020-11-12T13:30:00+00:00",
+      "change_tenths": 1,
+      "prior_tenths": 8,
+      "prose_values": [
+        1
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-11",
+      "scheduled_next": "2021-01-13T13:30:00+00:00",
+      "history_tenths": [
+        -18,
+        51,
+        25,
+        9,
+        8,
+        1
+      ],
+      "embargo_utc": "2020-12-10T13:30:00+00:00",
+      "change_tenths": 4,
+      "prior_tenths": 1,
+      "prose_values": [
+        4
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2020-12",
+      "scheduled_next": "2021-02-10T13:30:00+00:00",
+      "history_tenths": [
+        51,
+        25,
+        9,
+        8,
+        1,
+        4
+      ],
+      "embargo_utc": "2021-01-13T13:30:00+00:00",
+      "change_tenths": 40,
+      "prior_tenths": 4,
+      "prose_values": [
+        40
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": true,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-01",
+      "scheduled_next": "2021-03-10T13:30:00+00:00",
+      "history_tenths": [
+        21,
+        9,
+        14,
+        6,
+        7,
+        26
+      ],
+      "embargo_utc": "2021-02-10T13:30:00+00:00",
+      "change_tenths": 35,
+      "prior_tenths": 26,
+      "prose_values": [
+        35
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": true,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-02",
+      "scheduled_next": "2021-04-13T12:30:00+00:00",
+      "history_tenths": [
+        9,
+        14,
+        6,
+        7,
+        26,
+        35
+      ],
+      "embargo_utc": "2021-03-10T13:30:00+00:00",
+      "change_tenths": 39,
+      "prior_tenths": 35,
+      "prose_values": [
+        39
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-03",
+      "scheduled_next": "2021-05-12T12:30:00+00:00",
+      "history_tenths": [
+        14,
+        6,
+        7,
+        26,
+        35,
+        39
+      ],
+      "embargo_utc": "2021-04-13T12:30:00+00:00",
+      "change_tenths": 50,
+      "prior_tenths": 39,
+      "prose_values": [
+        50
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-04",
+      "scheduled_next": "2021-06-10T12:30:00+00:00",
+      "history_tenths": [
+        6,
+        7,
+        26,
+        35,
+        39,
+        50
+      ],
+      "embargo_utc": "2021-05-12T12:30:00+00:00",
+      "change_tenths": -1,
+      "prior_tenths": 50,
+      "prose_values": [
+        -1
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-05",
+      "scheduled_next": "2021-07-13T12:30:00+00:00",
+      "history_tenths": [
+        7,
+        26,
+        35,
+        39,
+        50,
+        -1
+      ],
+      "embargo_utc": "2021-06-10T12:30:00+00:00",
+      "change_tenths": 0,
+      "prior_tenths": -1,
+      "prose_values": [
+        0
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-06",
+      "scheduled_next": "2021-08-11T12:30:00+00:00",
+      "history_tenths": [
+        26,
+        35,
+        39,
+        50,
+        -1,
+        0
+      ],
+      "embargo_utc": "2021-07-13T12:30:00+00:00",
+      "change_tenths": 15,
+      "prior_tenths": 0,
+      "prose_values": [
+        15
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-07",
+      "scheduled_next": "2021-09-14T12:30:00+00:00",
+      "history_tenths": [
+        35,
+        39,
+        50,
+        -1,
+        0,
+        15
+      ],
+      "embargo_utc": "2021-08-11T12:30:00+00:00",
+      "change_tenths": 16,
+      "prior_tenths": 15,
+      "prose_values": [
+        16
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-08",
+      "scheduled_next": "2021-10-13T12:30:00+00:00",
+      "history_tenths": [
+        39,
+        50,
+        -1,
+        0,
+        15,
+        16
+      ],
+      "embargo_utc": "2021-09-14T12:30:00+00:00",
+      "change_tenths": 20,
+      "prior_tenths": 16,
+      "prose_values": [
+        20
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-09",
+      "scheduled_next": "2021-11-10T13:30:00+00:00",
+      "history_tenths": [
+        50,
+        -1,
+        0,
+        15,
+        16,
+        20
+      ],
+      "embargo_utc": "2021-10-13T12:30:00+00:00",
+      "change_tenths": 13,
+      "prior_tenths": 20,
+      "prose_values": [
+        13
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-10",
+      "scheduled_next": "2021-12-10T13:30:00+00:00",
+      "history_tenths": [
+        -1,
+        0,
+        15,
+        16,
+        20,
+        13
+      ],
+      "embargo_utc": "2021-11-10T13:30:00+00:00",
+      "change_tenths": 48,
+      "prior_tenths": 13,
+      "prose_values": [
+        48
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-11",
+      "scheduled_next": "2022-01-12T13:30:00+00:00",
+      "history_tenths": [
+        0,
+        15,
+        16,
+        20,
+        13,
+        48
+      ],
+      "embargo_utc": "2021-12-10T13:30:00+00:00",
+      "change_tenths": 35,
+      "prior_tenths": 48,
+      "prose_values": [
+        35
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": true,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2021-12",
+      "scheduled_next": "2022-02-10T13:30:00+00:00",
+      "history_tenths": [
+        15,
+        16,
+        20,
+        13,
+        48,
+        35
+      ],
+      "embargo_utc": "2022-01-12T13:30:00+00:00",
+      "change_tenths": -4,
+      "prior_tenths": 35,
+      "prose_values": [
+        -4
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-01",
+      "scheduled_next": "2022-03-10T13:30:00+00:00",
+      "history_tenths": [
+        16,
+        19,
+        12,
+        37,
+        24,
+        9
+      ],
+      "embargo_utc": "2022-02-10T13:30:00+00:00",
+      "change_tenths": 9,
+      "prior_tenths": 9,
+      "prose_values": [
+        9
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-02",
+      "scheduled_next": "2022-04-12T12:30:00+00:00",
+      "history_tenths": [
+        19,
+        12,
+        37,
+        24,
+        9,
+        9
+      ],
+      "embargo_utc": "2022-03-10T13:30:00+00:00",
+      "change_tenths": 35,
+      "prior_tenths": 9,
+      "prose_values": [
+        35
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-03",
+      "scheduled_next": "2022-05-11T12:30:00+00:00",
+      "history_tenths": [
+        12,
+        37,
+        24,
+        9,
+        9,
+        35
+      ],
+      "embargo_utc": "2022-04-12T12:30:00+00:00",
+      "change_tenths": 110,
+      "prior_tenths": 35,
+      "prose_values": [
+        110
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-04",
+      "scheduled_next": "2022-06-10T12:30:00+00:00",
+      "history_tenths": [
+        37,
+        24,
+        9,
+        9,
+        35,
+        110
+      ],
+      "embargo_utc": "2022-05-11T12:30:00+00:00",
+      "change_tenths": -27,
+      "prior_tenths": 110,
+      "prose_values": [
+        -27
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-05",
+      "scheduled_next": "2022-07-13T12:30:00+00:00",
+      "history_tenths": [
+        24,
+        9,
+        9,
+        35,
+        110,
+        -27
+      ],
+      "embargo_utc": "2022-06-10T12:30:00+00:00",
+      "change_tenths": 39,
+      "prior_tenths": -27,
+      "prose_values": [
+        39
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-06",
+      "scheduled_next": "2022-08-10T12:30:00+00:00",
+      "history_tenths": [
+        9,
+        9,
+        35,
+        110,
+        -27,
+        39
+      ],
+      "embargo_utc": "2022-07-13T12:30:00+00:00",
+      "change_tenths": 75,
+      "prior_tenths": 39,
+      "prose_values": [
+        75
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-07",
+      "scheduled_next": "2022-09-13T12:30:00+00:00",
+      "history_tenths": [
+        9,
+        35,
+        110,
+        -27,
+        39,
+        75
+      ],
+      "embargo_utc": "2022-08-10T12:30:00+00:00",
+      "change_tenths": -46,
+      "prior_tenths": 75,
+      "prose_values": [
+        -46
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-08",
+      "scheduled_next": "2022-10-13T12:30:00+00:00",
+      "history_tenths": [
+        35,
+        110,
+        -27,
+        39,
+        75,
+        -46
+      ],
+      "embargo_utc": "2022-09-13T12:30:00+00:00",
+      "change_tenths": -50,
+      "prior_tenths": -46,
+      "prose_values": [
+        -50
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-09",
+      "scheduled_next": "2022-11-10T13:30:00+00:00",
+      "history_tenths": [
+        110,
+        -27,
+        39,
+        75,
+        -46,
+        -50
+      ],
+      "embargo_utc": "2022-10-13T12:30:00+00:00",
+      "change_tenths": -21,
+      "prior_tenths": -50,
+      "prose_values": [
+        -21
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-10",
+      "scheduled_next": "2022-12-13T13:30:00+00:00",
+      "history_tenths": [
+        -27,
+        39,
+        75,
+        -46,
+        -50,
+        -21
+      ],
+      "embargo_utc": "2022-11-10T13:30:00+00:00",
+      "change_tenths": 18,
+      "prior_tenths": -21,
+      "prose_values": [
+        18
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-11",
+      "scheduled_next": "2023-01-12T13:30:00+00:00",
+      "history_tenths": [
+        39,
+        75,
+        -46,
+        -50,
+        -21,
+        18
+      ],
+      "embargo_utc": "2022-12-13T13:30:00+00:00",
+      "change_tenths": -16,
+      "prior_tenths": 18,
+      "prose_values": [
+        -16
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2022-12",
+      "scheduled_next": "2023-02-14T13:30:00+00:00",
+      "history_tenths": [
+        75,
+        -46,
+        -50,
+        -21,
+        18,
+        -16
+      ],
+      "embargo_utc": "2023-01-12T13:30:00+00:00",
+      "change_tenths": -45,
+      "prior_tenths": -16,
+      "prose_values": [
+        -45
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-01",
+      "scheduled_next": "2023-03-14T12:30:00+00:00",
+      "history_tenths": [
+        -47,
+        -39,
+        -17,
+        17,
+        -14,
+        -31
+      ],
+      "embargo_utc": "2023-02-14T13:30:00+00:00",
+      "change_tenths": 20,
+      "prior_tenths": -31,
+      "prose_values": [
+        20
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-02",
+      "scheduled_next": "2023-04-12T12:30:00+00:00",
+      "history_tenths": [
+        -39,
+        -17,
+        17,
+        -14,
+        -31,
+        20
+      ],
+      "embargo_utc": "2023-03-14T12:30:00+00:00",
+      "change_tenths": -6,
+      "prior_tenths": 20,
+      "prose_values": [
+        -6
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-03",
+      "scheduled_next": "2023-05-10T12:30:00+00:00",
+      "history_tenths": [
+        -17,
+        17,
+        -14,
+        -31,
+        20,
+        -6
+      ],
+      "embargo_utc": "2023-04-12T12:30:00+00:00",
+      "change_tenths": -35,
+      "prior_tenths": -6,
+      "prose_values": [
+        -35
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-04",
+      "scheduled_next": "2023-06-13T12:30:00+00:00",
+      "history_tenths": [
+        17,
+        -14,
+        -31,
+        20,
+        -6,
+        -35
+      ],
+      "embargo_utc": "2023-05-10T12:30:00+00:00",
+      "change_tenths": 6,
+      "prior_tenths": -35,
+      "prose_values": [
+        6
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-05",
+      "scheduled_next": "2023-07-12T12:30:00+00:00",
+      "history_tenths": [
+        -14,
+        -31,
+        20,
+        -6,
+        -35,
+        6
+      ],
+      "embargo_utc": "2023-06-13T12:30:00+00:00",
+      "change_tenths": -36,
+      "prior_tenths": 6,
+      "prose_values": [
+        -36
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-06",
+      "scheduled_next": "2023-08-10T12:30:00+00:00",
+      "history_tenths": [
+        -31,
+        20,
+        -6,
+        -35,
+        6,
+        -36
+      ],
+      "embargo_utc": "2023-07-12T12:30:00+00:00",
+      "change_tenths": 6,
+      "prior_tenths": -36,
+      "prose_values": [
+        6
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-07",
+      "scheduled_next": "2023-09-13T12:30:00+00:00",
+      "history_tenths": [
+        20,
+        -6,
+        -35,
+        6,
+        -36,
+        6
+      ],
+      "embargo_utc": "2023-08-10T12:30:00+00:00",
+      "change_tenths": 1,
+      "prior_tenths": 6,
+      "prose_values": [
+        1
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-08",
+      "scheduled_next": "2023-10-12T12:30:00+00:00",
+      "history_tenths": [
+        -6,
+        -35,
+        6,
+        -36,
+        6,
+        1
+      ],
+      "embargo_utc": "2023-09-13T12:30:00+00:00",
+      "change_tenths": 56,
+      "prior_tenths": 1,
+      "prose_values": [
+        56
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-09",
+      "scheduled_next": "2023-11-14T13:30:00+00:00",
+      "history_tenths": [
+        -35,
+        6,
+        -36,
+        6,
+        1,
+        56
+      ],
+      "embargo_utc": "2023-10-12T12:30:00+00:00",
+      "change_tenths": 15,
+      "prior_tenths": 56,
+      "prose_values": [
+        15
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-10",
+      "scheduled_next": "2023-12-12T13:30:00+00:00",
+      "history_tenths": [
+        6,
+        -36,
+        6,
+        1,
+        56,
+        15
+      ],
+      "embargo_utc": "2023-11-14T13:30:00+00:00",
+      "change_tenths": -25,
+      "prior_tenths": 15,
+      "prose_values": [
+        -25
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-11",
+      "scheduled_next": "2024-01-11T13:30:00+00:00",
+      "history_tenths": [
+        -36,
+        6,
+        1,
+        56,
+        15,
+        -25
+      ],
+      "embargo_utc": "2023-12-12T13:30:00+00:00",
+      "change_tenths": -23,
+      "prior_tenths": -25,
+      "prose_values": [
+        -23
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2023-12",
+      "scheduled_next": "2024-02-13T13:30:00+00:00",
+      "history_tenths": [
+        6,
+        1,
+        56,
+        15,
+        -25,
+        -23
+      ],
+      "embargo_utc": "2024-01-11T13:30:00+00:00",
+      "change_tenths": 4,
+      "prior_tenths": -23,
+      "prose_values": [
+        4
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-01",
+      "scheduled_next": "2024-03-12T12:30:00+00:00",
+      "history_tenths": [
+        0,
+        44,
+        12,
+        -21,
+        -16,
+        -2
+      ],
+      "embargo_utc": "2024-02-13T13:30:00+00:00",
+      "change_tenths": -9,
+      "prior_tenths": -2,
+      "prose_values": [
+        -9
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-02",
+      "scheduled_next": "2024-04-10T12:30:00+00:00",
+      "history_tenths": [
+        44,
+        12,
+        -21,
+        -16,
+        -2,
+        -9
+      ],
+      "embargo_utc": "2024-03-12T12:30:00+00:00",
+      "change_tenths": 23,
+      "prior_tenths": -9,
+      "prose_values": [
+        23
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-03",
+      "scheduled_next": "2024-05-15T12:30:00+00:00",
+      "history_tenths": [
+        12,
+        -21,
+        -16,
+        -2,
+        -9,
+        23
+      ],
+      "embargo_utc": "2024-04-10T12:30:00+00:00",
+      "change_tenths": 11,
+      "prior_tenths": 23,
+      "prose_values": [
+        11
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-04",
+      "scheduled_next": "2024-06-12T12:30:00+00:00",
+      "history_tenths": [
+        -21,
+        -16,
+        -2,
+        -9,
+        23,
+        11
+      ],
+      "embargo_utc": "2024-05-15T12:30:00+00:00",
+      "change_tenths": 11,
+      "prior_tenths": 11,
+      "prose_values": [
+        11
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": true
+    },
+    {
+      "month": "2024-05",
+      "scheduled_next": "2024-07-11T12:30:00+00:00",
+      "history_tenths": [
+        -16,
+        -2,
+        -9,
+        23,
+        11,
+        11
+      ],
+      "embargo_utc": "2024-06-12T12:30:00+00:00",
+      "change_tenths": -20,
+      "prior_tenths": 11,
+      "prose_values": [
+        -20
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": true,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-06",
+      "scheduled_next": "2024-08-14T12:30:00+00:00",
+      "history_tenths": [
+        -2,
+        -9,
+        23,
+        11,
+        11,
+        -20
+      ],
+      "embargo_utc": "2024-07-11T12:30:00+00:00",
+      "change_tenths": -20,
+      "prior_tenths": -20,
+      "prose_values": [
+        -20
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": true,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-07",
+      "scheduled_next": "2024-09-11T12:30:00+00:00",
+      "history_tenths": [
+        -9,
+        23,
+        11,
+        11,
+        -20,
+        -20
+      ],
+      "embargo_utc": "2024-08-14T12:30:00+00:00",
+      "change_tenths": 0,
+      "prior_tenths": -20,
+      "prose_values": [
+        0
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-08",
+      "scheduled_next": "2024-10-10T12:30:00+00:00",
+      "history_tenths": [
+        23,
+        11,
+        11,
+        -20,
+        -20,
+        0
+      ],
+      "embargo_utc": "2024-09-11T12:30:00+00:00",
+      "change_tenths": -8,
+      "prior_tenths": 0,
+      "prose_values": [
+        -8
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-09",
+      "scheduled_next": "2024-11-13T13:30:00+00:00",
+      "history_tenths": [
+        11,
+        11,
+        -20,
+        -20,
+        0,
+        -8
+      ],
+      "embargo_utc": "2024-10-10T12:30:00+00:00",
+      "change_tenths": -19,
+      "prior_tenths": -8,
+      "prose_values": [
+        -19
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-10",
+      "scheduled_next": "2024-12-11T13:30:00+00:00",
+      "history_tenths": [
+        11,
+        -20,
+        -20,
+        0,
+        -8,
+        -19
+      ],
+      "embargo_utc": "2024-11-13T13:30:00+00:00",
+      "change_tenths": 0,
+      "prior_tenths": -19,
+      "prose_values": [
+        0
+      ],
+      "simple_match": false,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-11",
+      "scheduled_next": "2025-01-15T13:30:00+00:00",
+      "history_tenths": [
+        -20,
+        -20,
+        0,
+        -8,
+        -19,
+        0
+      ],
+      "embargo_utc": "2024-12-11T13:30:00+00:00",
+      "change_tenths": 2,
+      "prior_tenths": 0,
+      "prose_values": [
+        2
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    },
+    {
+      "month": "2024-12",
+      "scheduled_next": "2025-02-12T13:30:00+00:00",
+      "history_tenths": [
+        -20,
+        0,
+        -8,
+        -19,
+        0,
+        2
+      ],
+      "embargo_utc": "2025-01-15T13:30:00+00:00",
+      "change_tenths": 26,
+      "prior_tenths": 2,
+      "prose_values": [
+        26
+      ],
+      "simple_match": true,
+      "prose_match": true,
+      "reissue": false,
+      "known_early_file_notice": false
+    }
+  ]
+}

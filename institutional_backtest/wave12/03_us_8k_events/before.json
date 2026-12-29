@@ -1,0 +1,102 @@
+{
+  "id": "W12_03_utility_obligations_203_v1",
+  "status": "BLOCKED",
+  "performance": null,
+  "alpha_found": false,
+  "proxy": {
+    "proxy_only": true,
+    "events": {
+      "0000092122-26-000063": {
+        "issuer": "SO",
+        "accepted": "2026-08-06T15:15:47+00:00",
+        "items": [
+          "2.03",
+          "3.02",
+          "9.01"
+        ],
+        "signal": "2026-08-06",
+        "entry": "2026-08-07",
+        "exit": "2026-08-21",
+        "peers": [
+          "ED",
+          "PPL"
+        ],
+        "matched": false
+      },
+      "0001193125-26-449951": {
+        "issuer": "XEL",
+        "accepted": "2026-11-05T21:24:52+00:00",
+        "items": [
+          "2.03",
+          "3.02",
+          "9.01"
+        ],
+        "signal": "2026-11-06",
+        "entry": "2026-11-09",
+        "exit": "2026-11-23",
+        "peers": [],
+        "matched": false
+      },
+      "0001193125-26-475911": {
+        "issuer": "DTE",
+        "accepted": "2026-11-24T21:36:50+00:00",
+        "items": [
+          "1.01",
+          "2.03",
+          "9.01"
+        ],
+        "signal": "2026-11-25",
+        "entry": "2026-11-27",
+        "exit": "2026-12-11",
+        "peers": [
+          "AEP",
+          "ES",
+          "ETR",
+          "EXC",
+          "NEE",
+          "PEG",
+          "PPL",
+          "XEL"
+        ],
+        "matched": true
+      }
+    },
+    "overlaps": 0,
+    "unmatched": 2,
+    "matched_dates": 1,
+    "matched_issuers": 1,
+    "components": 1,
+    "peer_slots": 8,
+    "peer_signals_before_exit_observed": 0,
+    "censored_peer_slots": 8
+  },
+  "quality": {
+    "issuers_requested": 16,
+    "identities": 16,
+    "coverage_failed": [
+      "EXC",
+      "XEL",
+      "WEC",
+      "ES",
+      "ETR",
+      "DTE"
+    ],
+    "archive_index_matches": 3,
+    "verified_public_and_receipt": 0,
+    "records": 126,
+    "amendments": 0,
+    "duplicates": 0
+  },
+  "price_manifest": {
+    "sha256": "7cbc25c84a61dbdd066344ef1ff9241c50e0a92d57bf5a68b25d16be6b53578c",
+    "end": "2026-08-07",
+    "covered": []
+  },
+  "missing": [
+    "point_in_time_universe_and_delistings",
+    "original_publication_receipt_pair",
+    "verified_original_bytes",
+    "authorized_independent_prices",
+    "corporate_actions_halts_auction_fills"
+  ]
+}

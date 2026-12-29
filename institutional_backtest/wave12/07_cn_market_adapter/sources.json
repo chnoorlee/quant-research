@@ -1,0 +1,36 @@
+{
+  "XSHG": {
+    "terms": "https://www.sse.com.cn/home/legal/",
+    "route": "https://www.sse.com.cn/market/sseindex/overview/focus/",
+    "calendar": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20241223_10767110.shtml",
+    "exit": "https://www.sse.com.cn/disclosure/announcement/listing/stock/c/c_20251229_10803360.shtml",
+    "exception": "https://www.sse.com.cn/disclosure/announcement/tradingsuspension/index_article_detail.shtml?id=36EE6FA1B3D011F0AE311484775095AE",
+    "rule": "https://www.sse.com.cn/lawandrules/sselawsrules2025/repeal/rules/c/c_20250612_10824490.shtml",
+    "fee": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20230818_5725378.shtml",
+    "product": "https://www.sseinfo.com/services/assortment/market/hqywwd/wdcpsms/c/10782125/files/f2ba70dea74a4323bf13b76fffce0e40.pdf#page=3"
+  },
+  "XSHE": {
+    "terms": "https://www.szse.cn/application/laws/index.html",
+    "route": "https://www.szse.cn/market/trend/index.html",
+    "calendar": "https://www.szse.cn/disclosure/notice/general/t20241223_611283.html",
+    "exit": "https://www.szse.cn/disclosure/notice/t20250612_613999.html",
+    "exception": "https://www.szse.cn/disclosure/notice/temp/t20250609_613959.html",
+    "rule": "https://www.szse.cn/www/investor/index/update/t20200729_580056.html",
+    "fee": "https://www.szse.cn/disclosure/notice/t20230818_602805.html",
+    "product": "https://www.szsi.cn/cpfw/fwsq/hq/yw-2.htm",
+    "exit_confirmation": "https://static.cninfo.com.cn/finalpage/2025-07-11/1224131634.PDF#page=1",
+    "settlement_reference": "https://www.szse.cn/lawrules/rule/repeal/rules/P020231230545186475126.pdf#page=6"
+  },
+  "XBSE": {
+    "terms": "https://www.bse.cn/application/guide.html",
+    "route": "https://www.bse.cn/market_data/bse_indices/bse_bz50.html",
+    "calendar": "https://www.bse.cn/important_news/200024437.html",
+    "exit": "https://www.bse.cn/disclosure/2025/2025-12-31/8690dbac1d5c42db98e9c7388e562129.pdf#page=1",
+    "exception": "https://www.bse.cn/important_news/200026735.html",
+    "rule": "https://www.bse.cn/jygl_list/200010919.html",
+    "fee": "https://www.bse.cn/important_news/200018086.html",
+    "mapping": "https://www.bse.cn/service/code_mapping.html",
+    "education": "https://www.bse.cn/uploads/6/file/public/202509/20250916143055_4sxt0kkec4.pdf#page=7",
+    "resumption": "https://www.bse.cn/disclosure/2025/2025-07-30/1d12ac07c684412ab327dc2aa5a49435.pdf#page=2"
+  }
+}

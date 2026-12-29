@@ -1,0 +1,8 @@
+{
+ "prior_trials":50,"nonbaseline_trials":1,"historical_survivors":0,
+ "prospective_days":0,"alpha_found":false,"status":"NO_LIVE_ALPHA_FOUND",
+ "candidates":[{"id":"w12_04_cot_cr4_unwind_v1","scope":"research_only",
+ "status":"data_blocked","results":"archive_audit.json","performance":null,
+ "observed_prospective_slots":0,"required_slots":52,
+ "reason":"Future receipts, independent anchors and approved executable price evidence missing. No historical fitting."}]
+}

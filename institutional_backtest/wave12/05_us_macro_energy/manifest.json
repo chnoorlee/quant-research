@@ -1,0 +1,33 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "preregistration": "43888546075280f6053033d5596b741fc6e31e19",
+  "sources": "sources.json",
+  "license": "https://www.bls.gov/bls/linksite.htm",
+  "runtime": "Python 3.12.16, curl, zoneinfo America/New_York",
+  "commands": [
+    "python collect_bls.py",
+    "python audit_bls.py",
+    "python receipt_check.py",
+    "python -m unittest -v test_w12_cpi"
+  ],
+  "initial_index": "curl -sS --max-time 30 -o .cache/index -w \"%{http_code}\" https://www.bls.gov/bls/news-release/cpi.htm",
+  "outputs": [
+    "sources.json",
+    "audit.json"
+  ],
+  "tests": "11 original + 1 integration witness alias regression",
+  "sha256": {
+    ".gitignore": "70a213afeabe5ac38ae4c88b2c7002ce5068b91a3e57a032245ab809dc6fa460",
+    "README.md": "5fb456022362d33a35808cabe77fe4996ccc410a1fe1148a578a0a2b1185dbce",
+    "REVIEW.md": "b56bbe1f34a94977038964f423e25ff6f29b3fd3adb7d27b26360faefc293b19",
+    "audit.json": "4f4a269c4e1a858a373af84c63be36409e2c38f21fb241864f6bd4c5c7cb3eba",
+    "audit_bls.py": "eed5f27006a5c04283a24b841f2d3489803b16324f698640ffa01b076430adf8",
+    "candidate_ledger.json": "e8fa769203c5946ad8f22e915797aa165f9222b91b74428f0e2c1b633fee3c7f",
+    "collect_bls.py": "884c2418b2850d4cea478a64d064674598eb7badb3728fbaea70a195d94dc3d9",
+    "preregistration.json": "951434f3572efdd3e702418901dc1bae28f989c64603e3e2b8409b641c93c4f3",
+    "receipt_check.py": "1c2f3a176b184ac4fadaf3c57cf7490b9e073595eb46040d999bcceef3b297db",
+    "sources.json": "4ab869d052650ce942a4c6a63c66ae57b5ebd3076b15421709460ae6df202df9",
+    "test_w12_cpi.py": "6edd7279c5256eea620bf0c513fd97e1e3792574db9e81463d445c5068510149"
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/14195/000001419516000075/0000014195-16-000075.txt",
+    "utc": "2026-12-29T05:20:41.561894+00:00",
+    "status": 200,
+    "prefix_bytes": 65536,
+    "sha256": "c81d233b50997529d59e5fae39b3281e4e78ec763b102cd7b58fec36bcb4d657",
+    "period_june": false,
+    "acceptance": true,
+    "filing_match": true,
+    "accession_match": true
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/15357/000157104916018390/0001571049-16-018390.txt",
+    "utc": "2026-12-29T05:20:51.189239+00:00",
+    "status": 200,
+    "prefix_bytes": 65536,
+    "sha256": "be1fb7cd6ca715502f31faa3ad275c46ca64e88499227d11f8a68e0b14e31264",
+    "period_june": true,
+    "acceptance": true,
+    "filing_match": true,
+    "accession_match": true
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/33533/000117494716003138/0001174947-16-003138.txt",
+    "utc": "2026-12-29T05:20:57.174290+00:00",
+    "status": 200,
+    "prefix_bytes": 65536,
+    "sha256": "0c32aaa29c288b458b1fd3bad3d54720400305966d4691273e6db8857764323a",
+    "period_june": true,
+    "acceptance": true,
+    "filing_match": true,
+    "accession_match": true
+  }
+]

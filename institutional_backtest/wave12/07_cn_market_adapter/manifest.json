@@ -1,0 +1,30 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "prereg": "5cd08c5692bcf934213f64098f484d2fce5f40f4",
+  "runtime": "Python 3.12.16 stdlib",
+  "review_utc": "2026-12-29T05:24:17.864271+00:00",
+  "sources": "sources.json, calendar_evidence.json UTC and body hashes, first_pass.json initial failure; other indexed notices reviewed manually without original file hashes",
+  "license": "Public notice references and derived diagnostics only. No quote rights assumed.",
+  "commands": [
+    "python3 -B calendar_probe.py",
+    "python3 -B source12.py > evidence.json",
+    "python3 -B -m unittest -v"
+  ],
+  "tests": "20/20 after repairs",
+  "sha256": {
+    "calendar_probe.py": "1e7dcba19443dba90d23dec7ea00a3b4d330c2a09bb55ba55fc0d2c4c7318bcd",
+    "README.md": "d1402c29d0579d96fb7e06af2a33c71bb5f7c4982c28a8c13d218abb728be97b",
+    "REVIEW.md": "abaa75406084a17a39bfa602ba34afc527508f8e45625ef0ad26788ba7afa751",
+    "first_pass.json": "e7a3693a0a211773e37b74b57b528ca87922861da136c5257648c530cf7f8613",
+    "events.json": "4e47ce7426d11d70c8339248db4304d0e69ba456917875772135863ac4d04e89",
+    "candidate_ledger.json": "eed39d1ba2d3786fc7b158f67ca01382f545002ab4c7ab08f4c2d04a7a0779f1",
+    "preregistration.json": "ad6696b64e7ccb6af49204962093ca9a76b63c6b6dd7d0c599baffc1d3ac20a0",
+    "evidence.json": "24f8ea284347adc6a1497653d782eb869a321940eeba13750fec12fe046c0811",
+    "test_cn12_sources.py": "cfd6ad9eba50f51dfdcb6959bd1905d4f5ea02375f90f8a414726202e36b42bc",
+    "grid12.py": "023a52cdb031608a3f1b63194956e4ec41eca4bd489f39b0fd80b47d5cb3ffe0",
+    "source12.py": "43fb4c24fc423e820d3a780e26df86d81b2e441e54a8bae9ba2fb71ff43a6576",
+    "sources.json": "8510f6b5ecd28af8f8ee57b9d2f1df0102fe69d6b4b0a0c96ac6a1426963600a",
+    "calendar_evidence.json": "9bdcb2008a61f6922bfe89dde38ca4bedbb11ee3e6f99382700e1beafae41662"
+  }
+}

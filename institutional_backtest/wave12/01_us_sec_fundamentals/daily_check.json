@@ -1,0 +1,32 @@
+{
+  "source": {
+    "name": "master.20160909.idx",
+    "url": "https://www.sec.gov/Archives/edgar/daily-index/2016/QTR3/master.20160909.idx",
+    "start": "2026-12-29T05:22:19.507437+00:00",
+    "status": 200,
+    "sha256": "e3e7a8e917a47e6f42c30698279960c912bbb3e5ff952c6cadce890d53cd951f",
+    "size": 258308,
+    "modified": "Fri, 24 Nov 2017 14:44:03 GMT",
+    "end": "2026-12-29T05:22:23.172295+00:00"
+  },
+  "index": {
+    "day": "2016-09-09",
+    "duplicates": 40,
+    "expected_url": "https://www.sec.gov/Archives/edgar/daily-index/2016/QTR3/master.20160909.idx",
+    "forms": {
+      "10-K": 16,
+      "10-K/A": 3,
+      "25": 0,
+      "25-NSE": 2
+    },
+    "late_quarantined": 206,
+    "name": "master.20160909.idx",
+    "rows": 2899,
+    "sha256": "e3e7a8e917a47e6f42c30698279960c912bbb3e5ff952c6cadce890d53cd951f"
+  },
+  "tip": "cdb268f2f6e27f286a60b275a9133c84d30b3cffd5b8026a35f949bf7fbcb8dc",
+  "prospective_days": 0,
+  "daily_only": 0,
+  "quarterly_only": 0,
+  "matched": 21
+}

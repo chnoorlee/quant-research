@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "deletion_cases": 756,
+  "naive_missed": 756,
+  "reconciled_rejections": 756,
+  "matching_boundaries_checked": 2000,
+  "market_observations": 0,
+  "performance": null
+}

@@ -1,0 +1,54 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "commands": [
+    "python3 -B -m unittest -v test_sec12",
+    "python3 -B fetch_sec12.py",
+    "python3 -B sec12.py | cmp - results.json"
+  ],
+  "initial_commit": "1d59f6693e292a2a944a0b380279746925dcce17",
+  "license": "SEC public filing facts, aggregate research diagnostics only. No raw redistribution or downstream price permissions assumed.",
+  "preregistration_commit": "53bdab28af6abe1da94871842d501fd48b7c0b50",
+  "runtime": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0"
+  },
+  "sha256": {
+    "../../alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+    "../../wave11/10_integration/candidate_ledger.json": "6cf3895dabc1b21ff6904396bf3377f0d0b63ec3d1636d791e65d3bbf701045c",
+    ".gitignore": "5fe496a917a6009e370a0368f1f3bf898b3972513ffa0ba7bb8d4ff69c67fdf5",
+    "README.md": "6c84d8b67c1ce1ca8b3b3fa8340c004c23c836a88e63c079d30e215366e460ed",
+    "REVIEW.md": "97424128813319fdf95d3527c18a8dbc732bb27994c5b9bc65a28cbe2ef7e498",
+    "candidate_ledger.json": "26e067db242be69b2cde5437b7471cf69434d7dcb6b4839e1d3e1619fa4763a1",
+    "fetch_sec12.py": "3a11a4ca4d17e694ac29f7b693fbcffb76602ae3fda579c99343040f8f274d51",
+    "initial.json": "0fad9cabfbf70c58c405a18f9ff70a1ddd1390ae04a6801fedb6d5ffa823513a",
+    "preregistration.json": "7cbeb6cdc94e02ae1a59d525c53c0e652fcad73409b61e69697679a45e39d919",
+    "results.json": "bba8e7337117d266eb715068f26d5485595f06911f1f9d84b4b343df27aa1960",
+    "sec12.py": "d14d5115d05a69391323ac62e4fe6fe7b13cfa219bd4c29625ab059ba1e57fe6",
+    "sec12_clock.py": "ab379910e08c10726f58b83602889ec93cfc6fee180cf892dd7bd21dc4eeddc0",
+    "sources.jsonl": "f1e01978144a9d71e8e220da530d68167ef30bd2a8260623666118b988d0c183",
+    "test_sec12.py": "0cd34401e03f178a2e6ec53574477017297fde67b0dfd3f6c116b690c0ff3e02",
+    "verify_sec12.py": "f9aec28c8fc6e2b843871f3ecb0ab1588ac9e50bb4e568500a9f73d01d6f8a01"
+  },
+  "source_attempts": [
+    {
+      "failure": "HTTPError HTTP Error 404: Not Found",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip",
+      "utc": "2026-12-29T05:17:14.266875+00:00"
+    },
+    {
+      "bytes": 11498860,
+      "sha256": "11f1b2bbbdcbe6347a34437c02d04202fda0eca1dbb023726e4b56504b802e27",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q2_form345.zip",
+      "utc": "2026-12-29T05:17:38.408149+00:00"
+    },
+    {
+      "bytes": 8660776,
+      "sha256": "a4e6a681cfcfa43a3d9e4ca9cfec1fd26a59d0a01eac7e9f7b5a0122092c90f3",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q3_form345.zip",
+      "utc": "2026-12-29T05:17:44.104239+00:00"
+    }
+  ],
+  "source_index": "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets",
+  "tests": "14 PASS, bytewise replay identical. Artificial tests and real aggregate regression. No return evaluations.",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281"
+}

@@ -1,0 +1,64 @@
+{
+  "cohorts": [
+    {
+      "missing_prior_with_q3_10k": 101,
+      "missing_prior_with_q4_10k": 10,
+      "q3_form25_ciks": 173,
+      "q3_form25_current": 4,
+      "q3_form25_paired": 2,
+      "q3_all_index_10k_ciks": 499,
+      "q4_form25_ciks": 222,
+      "q4_form25_current": 3,
+      "q4_form25_paired": 1,
+      "q4_all_index_10k_ciks": 504,
+      "current_original_verified": 227,
+      "year": 2017,
+      "total": 229,
+      "excluded": 2,
+      "denominator": 227,
+      "paired": 88,
+      "coverage": 0.3876651982378855,
+      "numerical_gate": false,
+      "rejects": {
+        "2016_missing": 126,
+        "index_amendment": 13
+      },
+      "faster": 47,
+      "unchanged": 19,
+      "slower": 22,
+      "median_change_days": 1.0
+    },
+    {
+      "missing_prior_with_q3_10k": 2,
+      "missing_prior_with_q4_10k": 11,
+      "q3_form25_ciks": 194,
+      "q3_form25_current": 0,
+      "q3_form25_paired": 0,
+      "q3_all_index_10k_ciks": 397,
+      "q4_form25_ciks": 351,
+      "q4_form25_current": 3,
+      "q4_form25_paired": 2,
+      "q4_all_index_10k_ciks": 429,
+      "current_original_verified": 207,
+      "year": 2022,
+      "total": 209,
+      "excluded": 2,
+      "denominator": 207,
+      "paired": 153,
+      "coverage": 0.7391304347826086,
+      "numerical_gate": false,
+      "rejects": {
+        "2021_missing": 30,
+        "index_amendment": 23,
+        "2021_amended": 1
+      },
+      "faster": 80,
+      "unchanged": 25,
+      "slower": 48,
+      "median_change_days": 1
+    }
+  ],
+  "returns": null,
+  "blocked": true,
+  "prospective_days": 0
+}

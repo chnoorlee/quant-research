@@ -1,0 +1,49 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "registered": "dc852b91152ff0b122ec8c899567466e06c3c649",
+  "round_b": "2306c3c5d46a9dc1663ed6883805d47b6935faa2",
+  "utc_host": "2026-12-29T05:23:44.946630+00:00",
+  "environment": "Python 3.12.16 stdlib Linux",
+  "sources": "sources.json official agency documentation. intake.json role hashes. Historical pins below.",
+  "license": "Public metadata, schedule facts and own repo only. No market returns, private sources or external timestamping.",
+  "inputs": {
+    "alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+    "results/research_ledger.json": "4830d75538987d93faf30263bd66414c6678d4b099e5bda901678dfa6c9d7d84",
+    "next_wave/06_us_pit_quality/evidence.json": "dd28367b3ff6933fc43fc88ab0a0c9937f53a7ec29387f0c1f50675274d49eda",
+    "next_wave/integration/ledger.json": "e1b82822b2f77da0447323d541ee655741b0c01a295b88f908e8bd67cfa2d335",
+    "wave10/10_integration/global_ledger.json": "16ede5983a01182f637f45c81cdafac614b4b4552a3ad856d9c7073df0d7e020",
+    "wave11/10_integration/candidate_ledger.json": "6cf3895dabc1b21ff6904396bf3377f0d0b63ec3d1636d791e65d3bbf701045c"
+  },
+  "generated": [
+    "calendar_facts.json",
+    "intake.json",
+    "evidence.json",
+    "candidate_ledger.json"
+  ],
+  "commands": [
+    "python -B audit12.py",
+    "python -B -m unittest -v test_review06",
+    "python -B audit12.py --require-admission"
+  ],
+  "expected_exit": [
+    0,
+    0,
+    2
+  ],
+  "tests": "12 passed, evidence byte replay matched. Independent worker paths checked against intake hashes.",
+  "sha256": {
+    "README.md": "45823267e8f5d70017b43542cc6507e5252b57a03e01b90eadbaa62b118afb4e",
+    "REVIEW.md": "8a568af7bffc9600ae03c3e919c438703f04ee555e6c0e530869d39d10bfa495",
+    "audit12.py": "cd70f6cae65cede34e51ba441566675054a4e9734070d11fafee68f16bc0936b",
+    "calendar_facts.json": "60d4061a2dae90b1a83df3fb535aad730a41367402481bc60968f7d8500f66a7",
+    "candidate_ledger.json": "a44c74492d75169fb54069175eb9a991b7580218308b93018994a2d1bb7a9f9c",
+    "evidence.json": "121df02b1338dfba9fc865b1ac5aa659ef45d696827babb634f7d25b1a975b58",
+    "freeze12.py": "feff01e477306249c4e283117a191fde00c694956cd22c34bc4c49ecc559a331",
+    "intake.json": "f5fe523c781ca898b0551054ac47b100f5384140ad8cd9f452059f2eb779bfc0",
+    "intake06.py": "3c4df3282c637c9b1eeb22b276df07d3d6c65a554551270e06a793963f91b2c2",
+    "preregistration.json": "bcfe4d4264453300b4c799ffaa7d1fa12e841685c22d1dd98121dcb4eed7d1b2",
+    "sources.json": "8798431f60e0aa75b040258b93038e9fc4e3c190047514931d0817234792f032",
+    "test_review06.py": "95ef2136f45c318860dd24cf2733b475d3bcdfabcc5595693470940c11225b11"
+  }
+}

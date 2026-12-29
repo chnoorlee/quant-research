@@ -1,0 +1,15 @@
+{
+ "id":"W12_03_utility_obligations_203_v1",
+ "base":"d87eaacd4f7224772445cd034a3834f4c454995f",
+ "prior_trials":50,"attempts":1,
+ "mechanism":"Formal disclosure of material direct or off-balance-sheet obligations may prompt delayed repricing of leverage and financing risk for capital-intensive US utilities. Avoidance contrast, no short or trade. Includes refinancing and subsidiary obligations, no interpretation as net leverage increase.",
+ "issuers":{"DUK":1326160,"SO":92122,"NEE":753308,"AEP":4904,"EXC":1109357,"D":715957,"XEL":72903,"SRE":1032208,"PEG":788784,"ED":1047862,"WEC":783325,"ES":72741,"ETR":65984,"DTE":936340,"FE":1031296,"PPL":922224},
+ "period":"Signal closes 2026-07-01 through 2026-11-30 NY, June warmup, exit through Dec 15. Different issuers and signal period from prior 2.02 studies. Historical pilot only. No holdout search.",
+ "event":"Original 8-K exact comma token 2.03 excluding concurrent 2.02, 1.03 or 2.04. No text or amounts. De-duplicate accession and block conflicts. Same issuer keep first if gap under ten sessions. Shared accession across parents blocks. Amendments exclude peers only.",
+ "clock":"Require verified first public EDGAR dissemination and receipt of original. First NY close at least 60min after latest of acceptance, dissemination and receipt, no earlier than filingDate. For feasibility only compute proxy using acceptance +60min with same filingDate floor. Decision t, regular open t+1 to open t+11.",
+ "control":"Equal other frozen names with no 8-K including amendments at t-10..t. Minimum 4 peers. Future filings never censor. Equal events within date then equal dates. Gross SPY and XLU descriptive controls. No shorts.",
+ "cost":"Avoidance score bp = 10000*(mean adjusted peer return - event return)-2*c. One round trip in replacement basket, one-way c=10 (5+5), stress 0/5/25/50. Not a portfolio.",
+ "source":"Public EDGAR static submissions files one per CIK. Check archive index original acceptance and item for earliest five qualifying accessions in date then CIK order or all if fewer. One public official exchange coverage check. No quota services or restricted data. Stop on denial for source.",
+ "gates":"Require all 16 CIK/ticker, metadata spanning June 1 through Dec 15, no missing/ambiguous items or timestamps, independent PIT mapping and delisting coverage, all original releases + public/receipt evidence, independent authorized prices and auction/halts/corporate actions for all endpoints. Block performance if any absent. Archive pilot is not full verification.",
+ "test":"One primary one-sided H0 mean score <=0. At least 40 matched signal dates, 12 issuers and 20 nonoverlapping connected components required. Below minimum insufficient even if favorable. Calendar zero-filled centered Bartlett HAC lag 20 normal approximation, BH m=1 and Bonferroni >=51, reject candidate if adjusted p>=0.05 or score <=0 at 10 or 25 bp. No revival and no promotion from pilot."
+}

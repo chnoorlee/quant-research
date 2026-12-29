@@ -1,0 +1,86 @@
+{
+  "venues": {
+    "XBSE": {
+      "scheduled_sessions": 243,
+      "schedule_sha256": "08d75aacfd77a8485c23bdb8b5c3f70811f9f65346a61cf01f51e14fb72e0a93",
+      "route": "index",
+      "terminal_cash": null,
+      "earliest_exit_notice_use": null,
+      "security_day_denominator": null,
+      "coverage": null,
+      "gaps": [
+        "reuse_scope",
+        "historical_security_grid",
+        "raw_open",
+        "daily_bands_and_halts",
+        "rights_and_exit_cash",
+        "settled_inventory",
+        "complete_fees_and_impact",
+        "auction_allocation",
+        "independent_replay"
+      ],
+      "exchange_component_bps_if_unbundled": "1.25",
+      "retrospective_halt_sessions": 10,
+      "earliest_resumption_notice_use": "2025-07-31",
+      "alias_boundary": [
+        "2025-09-30",
+        "2025-10-09"
+      ],
+      "same_identity": true,
+      "phase_sessions": 15,
+      "right_censored": true
+    },
+    "XSHE": {
+      "scheduled_sessions": 243,
+      "schedule_sha256": "08d75aacfd77a8485c23bdb8b5c3f70811f9f65346a61cf01f51e14fb72e0a93",
+      "route": "history_interface",
+      "terminal_cash": null,
+      "earliest_exit_notice_use": "2025-06-13",
+      "security_day_denominator": null,
+      "coverage": null,
+      "gaps": [
+        "reuse_scope",
+        "historical_security_grid",
+        "raw_open",
+        "daily_bands_and_halts",
+        "rights_and_exit_cash",
+        "settled_inventory",
+        "complete_fees_and_impact",
+        "auction_allocation",
+        "independent_replay"
+      ],
+      "exchange_component_bps_if_unbundled": "0.341",
+      "opening_from_exception_only": "halt",
+      "phase_day_15_if_uninterrupted": "2025-07-10",
+      "retrospective_match": true,
+      "earliest_confirmation_use": "2025-07-14"
+    },
+    "XSHG": {
+      "scheduled_sessions": 243,
+      "schedule_sha256": "08d75aacfd77a8485c23bdb8b5c3f70811f9f65346a61cf01f51e14fb72e0a93",
+      "route": "index",
+      "terminal_cash": null,
+      "earliest_exit_notice_use": "2025-12-30",
+      "security_day_denominator": null,
+      "coverage": null,
+      "gaps": [
+        "reuse_scope",
+        "historical_security_grid",
+        "raw_open",
+        "daily_bands_and_halts",
+        "rights_and_exit_cash",
+        "settled_inventory",
+        "complete_fees_and_impact",
+        "auction_allocation",
+        "independent_replay"
+      ],
+      "exchange_component_bps_if_unbundled": "0.341",
+      "opening_from_exception_only": "unknown",
+      "sessions_between_phase_and_removal": 1
+    }
+  },
+  "execution_eligible": false,
+  "returns": null,
+  "tested_alpha_count": 0,
+  "prospective_days": 0
+}

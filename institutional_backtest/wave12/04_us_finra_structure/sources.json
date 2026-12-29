@@ -1,0 +1,25 @@
+{
+ "reviewed_utc_date":"2026-12-29",
+ "basis":"Manual public document review and one static US government archive download. No subscription, API, secret, polling or automated recurring job.",
+ "finra":{
+   "terms":"https://www.finra.org/terms-of-use",
+   "schedule":"https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
+   "decision":"Website terms restrict scraping and extraction. No automated collection or assumption of a CDN exception. Publication by 18 ET and possible updates make same-close availability unsafe."
+ },
+ "cftc":{
+   "copyright":"https://www.cftc.gov/WebPolicy/index.htm",
+   "methods":"https://www.cftc.gov/MarketReports/CommitmentsofTraders/ExplanatoryNotes/index.htm",
+   "archive_index":"https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm",
+   "launch":"https://www.cftc.gov/PressRoom/PressReleases/9336-26",
+   "schedule":"https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm",
+   "faq":"https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+   "decision":"CFTC government material is public domain subject to third-party exceptions. Acknowledge CFTC. Documented programmatic PRE exists, excluded by task. One linked static federal government download. Recurring unattended static-file retrieval not cleared. FAQ section 6 says no historical backdating. No per-release receipt or signed original found in the compressed annual file. General weekly FAQ timing superseded by launch notice and dated schedule.",
+   "semiweekly_start":"2026-12-16",
+   "december_2026_planned_days":[4,11,16,18,23,30],
+   "scheduled_hour_et":"15:30"
+ },
+ "nyse":{
+   "schedule":"https://www.nyse.com/trade/hours-calendars",
+   "decision":"Manual calendar sanity check only. No automatic market data collection. No price or execution entitlement inferred."
+ }
+}

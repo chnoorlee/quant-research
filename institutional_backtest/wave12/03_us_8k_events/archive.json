@@ -1,0 +1,44 @@
+{
+  "0000092122-26-000063": {
+    "requested": "2026-12-29T05:19:14.376833+00:00",
+    "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000063/0000092122-26-000063-index.html",
+    "received": "2026-12-29T05:19:19.676419+00:00",
+    "status": 200,
+    "sha256": "a19de800e608f7a2e2a81fda88e0d4cc0b06924e3dcde66b60aa198e405527d1",
+    "checks": {
+      "accession": true,
+      "form": true,
+      "item": true,
+      "accepted_matches": true,
+      "filing_date": true
+    }
+  },
+  "0001193125-26-449951": {
+    "requested": "2026-12-29T05:19:19.683946+00:00",
+    "url": "https://www.sec.gov/Archives/edgar/data/72903/000119312526449951/0001193125-26-449951-index.html",
+    "received": "2026-12-29T05:19:24.863653+00:00",
+    "status": 200,
+    "sha256": "1c849e52858f425e5401a54dbc9f84c2a25195f343f499c614c4d256381dd0da",
+    "checks": {
+      "accession": true,
+      "form": true,
+      "item": true,
+      "accepted_matches": true,
+      "filing_date": true
+    }
+  },
+  "0001193125-26-475911": {
+    "requested": "2026-12-29T05:19:24.872719+00:00",
+    "url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526475911/0001193125-26-475911-index.html",
+    "received": "2026-12-29T05:19:29.487050+00:00",
+    "status": 200,
+    "sha256": "79168f336645df9ddedd922622b7bfac97c4af5b3bf9428627f2e7cb0f7e94d3",
+    "checks": {
+      "accession": true,
+      "form": true,
+      "item": true,
+      "accepted_matches": true,
+      "filing_date": true
+    }
+  }
+}

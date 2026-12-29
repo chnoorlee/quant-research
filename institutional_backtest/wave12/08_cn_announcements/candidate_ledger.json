@@ -1,0 +1,27 @@
+{
+  "worker": "08_cn_announcements",
+  "prior_nonbaseline_count": 50,
+  "nonbaseline_count": 1,
+  "historical_survivors": 0,
+  "alpha_found": false,
+  "prospective_days": 0,
+  "candidates": [
+    {
+      "candidate_id": "cn12_cancel_only_completion_v1",
+      "status": "BLOCKED_PERMISSION_AND_PROSPECTIVE_COVERAGE",
+      "research_only": true,
+      "selected": false,
+      "new_formula": true,
+      "observed_events": null,
+      "verified_event_count": 0,
+      "performance": null,
+      "p_value": null,
+      "reasons": [
+        "Automated collection, storage and cloud use not fully verified",
+        "No original publication and observation receipts or revision feed",
+        "No full contemporaneous security universe or auction and delisting audit",
+        "No locked prospective window"
+      ]
+    }
+  ]
+}

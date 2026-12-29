@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-29T05:17:48Z",
+  "query": "site:sse.com.cn \"首次回购股份\" \"用于注销\" \"集中竞价\" 2025",
+  "first_six": [
+    {
+      "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-01-23/688472_20250123_I0FR.pdf",
+      "screen": "STAR"
+    },
+    {
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-12-30/688023_20251230_QW9G.pdf",
+      "screen": "STAR"
+    },
+    {
+      "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-03-24/603337_20250324_A9MD.pdf",
+      "screen": "later_result_2025_009"
+    },
+    {
+      "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202501/3c3e1b_20250126_CWS1.pdf",
+      "screen": "bond"
+    },
+    {
+      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/2019-01-26/600478_20190126_3.pdf",
+      "screen": "outside_year"
+    },
+    {
+      "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-02-25/601619_20260225_X110.pdf",
+      "screen": "outside_year"
+    }
+  ]
+}
