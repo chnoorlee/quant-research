@@ -1,0 +1,45 @@
+{
+  "freeze": "2026-12-29T05:58:14.387482+00:00",
+  "base": "1a26ee70f6a7866e1bdbb2c001c1b49b4829854d",
+  "tree": "24a045eb68552d09661285623218f1151d17f24c",
+  "pins": {
+    "alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+    "wave13/10_integration/NEXT_STUDY.md": "502dafae99837a8e1945ff8cc4a6660f600bbc6a81e0d7639908c2467e1c9d1d",
+    "wave13/10_integration/global_ledger.json": "bac26f970b6a892c522298fbdc4702905a05d424ea2d84626aa074cca23226f9"
+  },
+  "candidate_id": "W14_OSAP_REVERSAL_3_SKIP_1",
+  "mechanism": "Temporary selling pressure across published academic anomaly portfolios. Reversal only. NEXT_STUDY.md incorporated in full, no substitute.",
+  "prior": 60,
+  "prior_floor": 68,
+  "reserved": 1,
+  "attempts": 1,
+  "total": 61,
+  "bh_batch": 1,
+  "bonferroni": 69,
+  "rule": "68 + max(1, all attempts), no refunds, overflow halts study. Workers implement one trial, no double count. Include failures. Both adjusted p strictly below 0.05.",
+  "metadata": "02 and 03 independently seal full source census, dates and signed definitions before comparison. 06 independently verifies rights, vintage, coverage and prior overlaps. No reviewer may see actual returns. Latest of original last sample month, first public date, formal publication by 2007-12 with 12 whole months embargo. Exclude late/unclear orientation, replications, duplicates and prior trials. Same DOI or economic mechanism groups collapse transitively to ASCII-first original ID. At least 20 independent jointly certified mechanisms.",
+  "file": "OpenSourceAP/CrossSection Data-Release-2026.10 Portfolios/Full Sets OP/PredictorLSretWide.parquet",
+  "file_sha256": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+  "license": "CC BY 4.0 dataset card plus explicit file, publisher, upstream and permitted processing audit required. Academic summary only. Stop on uncertainty or withdrawal.",
+  "sample": [
+    [
+      2009,
+      2015,
+      80
+    ],
+    [
+      2016,
+      2020,
+      56
+    ],
+    [
+      2021,
+      2025,
+      56
+    ]
+  ],
+  "portfolio": "Independent 4 month warmup each segment, t-4..t-2 arithmetic sum with t-1 unused. Ascending then ASCII, bottom floor(N/5) equal, versus all equal. Full fixed columns and dates only. No missing, duplicated, nonfinite, unit ambiguity or substitutions.",
+  "cost": "0/10/25/50 bp full L1 turnover including open and close plus 100bp annual drag /12 to both.",
+  "primary": "Three 10bp net differential mean one-sided normal Bartlett HAC(6) tests with intercept. Maximum p. Each segment positive advantage at 10/25bp, base Sharpe >=.5 and stress >=0, drawdown <=25%. Validation and final veto only.",
+  "release": "SEALED; NO RETURN ACCESS. Requires independent reviews, exact version and code digests, full eligibility, locked pool, explicit supervisor permission before single 01 access. No auto authorization. No live claims or trading."
+}

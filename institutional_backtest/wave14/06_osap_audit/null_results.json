@@ -1,0 +1,30 @@
+{
+  "synthetic_only": true,
+  "one_sided_nominal": "1/1380",
+  "strict_z": 3.184653279,
+  "min_plus_one_draws": 1380,
+  "simulations": [
+    {
+      "n": 80,
+      "hits": 360,
+      "draws": 100000,
+      "rate": 0.0036,
+      "wilson95": [
+        0.0032474,
+        0.0039908
+      ],
+      "ratio_to_nominal": 4.968
+    },
+    {
+      "n": 56,
+      "hits": 507,
+      "draws": 100000,
+      "rate": 0.00507,
+      "wilson95": [
+        0.0046484,
+        0.0055296
+      ],
+      "ratio_to_nominal": 6.9966
+    }
+  ]
+}

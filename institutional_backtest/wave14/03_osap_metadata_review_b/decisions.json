@@ -1,0 +1,2410 @@
+{
+ "status": "STOP_BEFORE_RETURNS",
+ "order_sha256": "844246c5627125ef11a803f6e24ab7efa5cac05656aaccb69183acbcef6598a4",
+ "records": {
+  "AM": {
+   "osap_sign": 1.0,
+   "citation_lead": "AM",
+   "doi": "10.1111/j.1540-6261.1992.tb04398.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "AOP": {
+   "osap_sign": -1.0,
+   "citation_lead": "AOP",
+   "doi": "10.1016/S0165-4101(98)00026-3",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "AbnormalAccruals": {
+   "osap_sign": -1.0,
+   "citation_lead": "AbnormalAccruals",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "Accruals": {
+   "osap_sign": -1.0,
+   "citation_lead": "Accruals",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "AccrualsBM": {
+   "osap_sign": 1.0,
+   "citation_lead": "AccrualsBM",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "Activism1": {
+   "osap_sign": 1.0,
+   "citation_lead": "Activism1",
+   "doi": "10.1111/j.1540-6261.2005.00819.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "Activism2": {
+   "osap_sign": 1.0,
+   "citation_lead": "Activism1",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "AdExp": {
+   "osap_sign": 1.0,
+   "citation_lead": "AdExp",
+   "doi": "10.1111/0022-1082.00411",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "AgeIPO": {
+   "osap_sign": 1.0,
+   "citation_lead": "AgeIPO",
+   "doi": "10.1111/j.1540-6261.1991.tb03743.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "AnalystRevision": {
+   "osap_sign": 1.0,
+   "citation_lead": "AnalystRevision",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "AnalystValue": {
+   "osap_sign": 1.0,
+   "citation_lead": "AOP",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "AnnouncementReturn": {
+   "osap_sign": 1.0,
+   "citation_lead": "AnnouncementReturn",
+   "doi": "10.1111/j.1540-6261.1996.tb05222.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "AssetGrowth": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "BM": {
+   "osap_sign": 1.0,
+   "citation_lead": "BM",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "BMdec": {
+   "osap_sign": 1.0,
+   "citation_lead": "AM",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "BPEBM": {
+   "osap_sign": -1.0,
+   "citation_lead": "BPEBM",
+   "doi": "10.1111/j.1475-679X.2007.00240.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "Beta": {
+   "osap_sign": 1.0,
+   "citation_lead": "Beta",
+   "doi": "10.1086/260061",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "BetaFP": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "BetaLiquidityPS": {
+   "osap_sign": 1.0,
+   "citation_lead": "BetaLiquidityPS",
+   "doi": "10.1086/374184",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "BetaTailRisk": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "BidAskSpread": {
+   "osap_sign": 1.0,
+   "citation_lead": "BidAskSpread",
+   "doi": "10.1016/0304-405X(86)90065-6",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "BookLeverage": {
+   "osap_sign": -1.0,
+   "citation_lead": "AM",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "BrandInvest": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "CBOperProf": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "CF": {
+   "osap_sign": 1.0,
+   "citation_lead": "CF",
+   "doi": "10.1111/j.1540-6261.1994.tb04772.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "CPVolSpread": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "Cash": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "CashProd": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ChAssetTurnover": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ChEQ": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ChForecastAccrual": {
+   "osap_sign": 1.0,
+   "citation_lead": "ChForecastAccrual",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "ChInv": {
+   "osap_sign": -1.0,
+   "citation_lead": "ChInv",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "ChInvIA": {
+   "osap_sign": -1.0,
+   "citation_lead": "ChInvIA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "ChNAnalyst": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ChNNCOA": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ChNWC": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ChTax": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ChangeInRecommendation": {
+   "osap_sign": 1.0,
+   "citation_lead": "ChangeInRecommendation",
+   "doi": "10.1111/j.1540-6261.2004.00657.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "CitationsRD": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "CompEquIss": {
+   "osap_sign": -1.0,
+   "citation_lead": "CompEquIss",
+   "doi": "10.1111/j.1540-6261.2006.00884.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "CompositeDebtIssuance": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ConsRecomm": {
+   "osap_sign": -1.0,
+   "citation_lead": "ConsRecomm",
+   "doi": "10.1111/0022-1082.00336",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "ConvDebt": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "CoskewACX": {
+   "osap_sign": -1.0,
+   "citation_lead": "CoskewACX",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "Coskewness": {
+   "osap_sign": -1.0,
+   "citation_lead": "Coskewness",
+   "doi": "10.1111/0022-1082.00247",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "CredRatDG": {
+   "osap_sign": -1.0,
+   "citation_lead": "CredRatDG",
+   "doi": "10.1111/0022-1082.00322",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "CustomerMomentum": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "DebtIssuance": {
+   "osap_sign": -1.0,
+   "citation_lead": "DebtIssuance",
+   "doi": "10.1016/S0304-405X(99)00031-8",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "DelBreadth": {
+   "osap_sign": 1.0,
+   "citation_lead": "DelBreadth",
+   "doi": "10.1016/S0304-405X(02)00223-4",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "DelCOA": {
+   "osap_sign": -1.0,
+   "citation_lead": "DelCOA",
+   "doi": "10.1016/j.jacceco.2005.04.005",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "DelCOL": {
+   "osap_sign": -1.0,
+   "citation_lead": "DelCOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DelDRC": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "DelEqu": {
+   "osap_sign": -1.0,
+   "citation_lead": "DelCOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DelFINL": {
+   "osap_sign": -1.0,
+   "citation_lead": "DelCOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DelLTI": {
+   "osap_sign": -1.0,
+   "citation_lead": "DelCOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DelNetFin": {
+   "osap_sign": 1.0,
+   "citation_lead": "DelCOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DivInit": {
+   "osap_sign": 1.0,
+   "citation_lead": "DivInit",
+   "doi": "10.1111/j.1540-6261.1995.tb04796.x",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "partial"
+  },
+  "DivOmit": {
+   "osap_sign": -1.0,
+   "citation_lead": "DivInit",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DivSeason": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "DivYieldST": {
+   "osap_sign": 1.0,
+   "citation_lead": "DivYieldST",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DolVol": {
+   "osap_sign": -1.0,
+   "citation_lead": "DolVol",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "DownRecomm": {
+   "osap_sign": -1.0,
+   "citation_lead": "ConsRecomm",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "EBM": {
+   "osap_sign": 1.0,
+   "citation_lead": "BPEBM",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "EP": {
+   "osap_sign": 1.0,
+   "citation_lead": "EP",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "EarnSupBig": {
+   "osap_sign": 1.0,
+   "citation_lead": "EarnSupBig",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "EarningsConsistency": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "EarningsForecastDisparity": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "EarningsStreak": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "EarningsSurprise": {
+   "osap_sign": 1.0,
+   "citation_lead": "EarningsSurprise",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "EntMult": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "EquityDuration": {
+   "osap_sign": -1.0,
+   "citation_lead": "EquityDuration",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "ExchSwitch": {
+   "osap_sign": -1.0,
+   "citation_lead": "ExchSwitch",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "ExclExp": {
+   "osap_sign": -1.0,
+   "citation_lead": "ExclExp",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "FEPS": {
+   "osap_sign": 1.0,
+   "citation_lead": "FEPS",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "FR": {
+   "osap_sign": 1.0,
+   "citation_lead": "FR",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "FirmAge": {
+   "osap_sign": -1.0,
+   "citation_lead": "FirmAge",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "FirmAgeMom": {
+   "osap_sign": 1.0,
+   "citation_lead": "FirmAgeMom",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "ForecastDispersion": {
+   "osap_sign": -1.0,
+   "citation_lead": "ForecastDispersion",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Frontier": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "GP": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "Governance": {
+   "osap_sign": -1.0,
+   "citation_lead": "Governance",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "GrAdExp": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "GrLTNOA": {
+   "osap_sign": 1.0,
+   "citation_lead": "GrLTNOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "GrSaleToGrInv": {
+   "osap_sign": 1.0,
+   "citation_lead": "ChInvIA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "GrSaleToGrOverhead": {
+   "osap_sign": 1.0,
+   "citation_lead": "ChInvIA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Herf": {
+   "osap_sign": -1.0,
+   "citation_lead": "Herf",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "HerfAsset": {
+   "osap_sign": -1.0,
+   "citation_lead": "Herf",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "HerfBE": {
+   "osap_sign": -1.0,
+   "citation_lead": "Herf",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "High52": {
+   "osap_sign": 1.0,
+   "citation_lead": "High52",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IO_ShortInterest": {
+   "osap_sign": 1.0,
+   "citation_lead": "IO_ShortInterest",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IdioVol3F": {
+   "osap_sign": -1.0,
+   "citation_lead": "IdioVol3F",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IdioVolAHT": {
+   "osap_sign": -1.0,
+   "citation_lead": "IdioVolAHT",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Illiquidity": {
+   "osap_sign": 1.0,
+   "citation_lead": "Illiquidity",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IndIPO": {
+   "osap_sign": -1.0,
+   "citation_lead": "AgeIPO",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IndMom": {
+   "osap_sign": 1.0,
+   "citation_lead": "IndMom",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IndRetBig": {
+   "osap_sign": 1.0,
+   "citation_lead": "EarnSupBig",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "IntMom": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "IntanBM": {
+   "osap_sign": -1.0,
+   "citation_lead": "CompEquIss",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IntanCFP": {
+   "osap_sign": -1.0,
+   "citation_lead": "CompEquIss",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IntanEP": {
+   "osap_sign": -1.0,
+   "citation_lead": "CompEquIss",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "IntanSP": {
+   "osap_sign": -1.0,
+   "citation_lead": "CompEquIss",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "InvGrowth": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "InvestPPEInv": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "Investment": {
+   "osap_sign": -1.0,
+   "citation_lead": "Investment",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "LRreversal": {
+   "osap_sign": -1.0,
+   "citation_lead": "LRreversal",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Leverage": {
+   "osap_sign": 1.0,
+   "citation_lead": "Leverage",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "MRreversal": {
+   "osap_sign": -1.0,
+   "citation_lead": "LRreversal",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "MS": {
+   "osap_sign": 1.0,
+   "citation_lead": "MS",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "MaxRet": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MeanRankRevGrowth": {
+   "osap_sign": 1.0,
+   "citation_lead": "CF",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Mom12m": {
+   "osap_sign": 1.0,
+   "citation_lead": "Mom12m",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Mom12mOffSeason": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "Mom6m": {
+   "osap_sign": 1.0,
+   "citation_lead": "Mom12m",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Mom6mJunk": {
+   "osap_sign": 1.0,
+   "citation_lead": "Mom6mJunk",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "MomOffSeason": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomOffSeason06YrPlus": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomOffSeason11YrPlus": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomOffSeason16YrPlus": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomRev": {
+   "osap_sign": 1.0,
+   "citation_lead": "MomRev",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "MomSeason": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomSeason06YrPlus": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomSeason11YrPlus": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomSeason16YrPlus": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomSeasonShort": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "MomVol": {
+   "osap_sign": 1.0,
+   "citation_lead": "MomVol",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "NOA": {
+   "osap_sign": -1.0,
+   "citation_lead": "NOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "NetDebtFinance": {
+   "osap_sign": -1.0,
+   "citation_lead": "NetDebtFinance",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "NetDebtPrice": {
+   "osap_sign": -1.0,
+   "citation_lead": "BPEBM",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "NetEquityFinance": {
+   "osap_sign": -1.0,
+   "citation_lead": "NetDebtFinance",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "NetPayoutYield": {
+   "osap_sign": 1.0,
+   "citation_lead": "NetPayoutYield",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "NumEarnIncrease": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "OPLeverage": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "OScore": {
+   "osap_sign": -1.0,
+   "citation_lead": "OScore",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "OperProf": {
+   "osap_sign": 1.0,
+   "citation_lead": "OperProf",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "OperProfRD": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "OptionVolume1": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "OptionVolume2": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "OrderBacklog": {
+   "osap_sign": -1.0,
+   "citation_lead": "OrderBacklog",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "OrderBacklogChg": {
+   "osap_sign": 1.0,
+   "citation_lead": "OrderBacklogChg",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "OrgCap": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "PS": {
+   "osap_sign": 1.0,
+   "citation_lead": "PS",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "PatentsRD": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "PayoutYield": {
+   "osap_sign": 1.0,
+   "citation_lead": "NetPayoutYield",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "PctAcc": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "PctTotAcc": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "PredictedFE": {
+   "osap_sign": -1.0,
+   "citation_lead": "AOP",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Price": {
+   "osap_sign": -1.0,
+   "citation_lead": "Price",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "PriceDelayRsq": {
+   "osap_sign": 1.0,
+   "citation_lead": "PriceDelayRsq",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "PriceDelaySlope": {
+   "osap_sign": 1.0,
+   "citation_lead": "PriceDelayRsq",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "PriceDelayTstat": {
+   "osap_sign": 1.0,
+   "citation_lead": "PriceDelayRsq",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "ProbInformedTrading": {
+   "osap_sign": 1.0,
+   "citation_lead": "ProbInformedTrading",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RD": {
+   "osap_sign": 1.0,
+   "citation_lead": "AdExp",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RDAbility": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "RDIPO": {
+   "osap_sign": -1.0,
+   "citation_lead": "RDIPO",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RDS": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "RDcap": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "REV6": {
+   "osap_sign": 1.0,
+   "citation_lead": "AnnouncementReturn",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RIO_Disp": {
+   "osap_sign": 1.0,
+   "citation_lead": "RIO_Disp",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RIO_MB": {
+   "osap_sign": 1.0,
+   "citation_lead": "RIO_Disp",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RIO_Turnover": {
+   "osap_sign": 1.0,
+   "citation_lead": "RIO_Disp",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RIO_Volatility": {
+   "osap_sign": 1.0,
+   "citation_lead": "RIO_Disp",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RIVolSpread": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "RealizedVol": {
+   "osap_sign": -1.0,
+   "citation_lead": "IdioVol3F",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Recomm_ShortInterest": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ResidualMomentum": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ReturnSkew": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ReturnSkew3F": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "RevenueSurprise": {
+   "osap_sign": 1.0,
+   "citation_lead": "RevenueSurprise",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "RoE": {
+   "osap_sign": 1.0,
+   "citation_lead": "RoE",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "SP": {
+   "osap_sign": 1.0,
+   "citation_lead": "SP",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "STreversal": {
+   "osap_sign": -1.0,
+   "citation_lead": "STreversal",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "ShareIss1Y": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "ShareIss5Y": {
+   "osap_sign": -1.0,
+   "citation_lead": "CompEquIss",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "ShareRepurchase": {
+   "osap_sign": 1.0,
+   "citation_lead": "ShareRepurchase",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "ShareVol": {
+   "osap_sign": -1.0,
+   "citation_lead": "ShareVol",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "ShortInterest": {
+   "osap_sign": -1.0,
+   "citation_lead": "ShortInterest",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Size": {
+   "osap_sign": -1.0,
+   "citation_lead": "Size",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "SmileSlope": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "Spinoff": {
+   "osap_sign": 1.0,
+   "citation_lead": "Spinoff",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "SurpriseRD": {
+   "osap_sign": 1.0,
+   "citation_lead": "SurpriseRD",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "Tax": {
+   "osap_sign": 1.0,
+   "citation_lead": "Tax",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "TotalAccruals": {
+   "osap_sign": -1.0,
+   "citation_lead": "DelCOA",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "TrendFactor": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "UpRecomm": {
+   "osap_sign": 1.0,
+   "citation_lead": "ConsRecomm",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "VarCF": {
+   "osap_sign": -1.0,
+   "citation_lead": "RoE",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "VolMkt": {
+   "osap_sign": -1.0,
+   "citation_lead": "RoE",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "VolSD": {
+   "osap_sign": -1.0,
+   "citation_lead": "VolSD",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "VolumeTrend": {
+   "osap_sign": -1.0,
+   "citation_lead": "RoE",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "XFIN": {
+   "osap_sign": -1.0,
+   "citation_lead": "NetDebtFinance",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "betaVIX": {
+   "osap_sign": -1.0,
+   "citation_lead": "IdioVol3F",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "cfp": {
+   "osap_sign": 1.0,
+   "citation_lead": "cfp",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "unverified"
+  },
+  "dCPVolSpread": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "dNoa": {
+   "osap_sign": -1.0,
+   "citation_lead": "dNoa",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "dVolCall": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "dVolPut": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "fgr5yrLag": {
+   "osap_sign": -1.0,
+   "citation_lead": "fgr5yrLag",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "grcapx": {
+   "osap_sign": -1.0,
+   "citation_lead": "grcapx",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "grcapx3y": {
+   "osap_sign": -1.0,
+   "citation_lead": "grcapx",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "hire": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "iomom_cust": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "iomom_supp": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "realestate": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "retConglomerate": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "roaq": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "sfe": {
+   "osap_sign": 1.0,
+   "citation_lead": "sfe",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "sinAlgo": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "skew1": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "std_turn": {
+   "osap_sign": -1.0,
+   "citation_lead": "VolSD",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "tang": {
+   "state": "EXCLUDE_YEAR",
+   "reason": "OSAP year or sample end after 2007"
+  },
+  "zerotrade12M": {
+   "osap_sign": 1.0,
+   "citation_lead": "zerotrade12M",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "zerotrade1M": {
+   "osap_sign": 1.0,
+   "citation_lead": "zerotrade12M",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  },
+  "zerotrade6M": {
+   "osap_sign": 1.0,
+   "citation_lead": "zerotrade12M",
+   "state": "BLOCKED",
+   "gaps": [
+    "original_doi",
+    "unique_mechanism_prior_overlap",
+    "original_orientation",
+    "substitution_unresolved",
+    "sample_end",
+    "first_public",
+    "publication"
+   ],
+   "review": "bibliographic_lead"
+  }
+ },
+ "year_excluded": 73,
+ "unresolved": 139,
+ "confirmed_mechanisms": 0,
+ "minimum": 20,
+ "new_trials": 0,
+ "eligible": [],
+ "reason": "No independently complete first-publication and original direction dossiers."
+}

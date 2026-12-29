@@ -1,0 +1,7 @@
+{
+  "publisher": {
+    "source": "https://www.openassetpricing.com/data/",
+    "status": 403,
+    "error": "HTTP"
+  }
+}

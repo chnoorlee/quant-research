@@ -1,0 +1,27 @@
+{
+  "base": "1a26ee70f6a7866e1bdbb2c001c1b49b4829854d",
+  "tree": "24a045eb68552d09661285623218f1151d17f24c",
+  "registration": "8106cd71dd4ee30f62c49f211e8d519a4c1b8e2b",
+  "checked_utc": "2026-12-29",
+  "index": "https://huggingface.co/api/datasets/OpenSourceAP/CrossSection/tree/Data-Release-2026.10",
+  "source": "SignalDoc.parquet",
+  "author": "Chen and Zimmermann, OSAP",
+  "license": "CC BY 4.0 for public metadata, no upstream rights inferred",
+  "declared_lfs_sha256": "81a30a0e85e12cb74b219a43d6e6044159ef3ed3a90d00d561645140948dcb53",
+  "observed_ranges": "ranges.json",
+  "tests": "4 passed, offline decisions byte-identical, online range replay matched",
+  "runtime": "Python 3.12 pyarrow 25.0.1",
+  "sha256": {
+    "README.md": "3e731420d96bd9c7611f79fff116c9b481b5ba9d1f5819fe013da41d06811926",
+    "candidate_ledger.json": "234d1d7e195927a37ff2e1ea2385767ae965dd376b16375bc04c345bc5efdb5a",
+    "preregistration.json": "58c01fc688e21d0be5ccbf527dae34cb2acf090677c77233a11f85e355bda994",
+    "catalogue.json": "1b0c431568b22c25ca851920616a6d36cbac9134f950a9461cdc2691b62677d5",
+    "decisions.json": "384df68a8c17764aadda91f55b68b7b2bb99f6ad23005c4a3f3ae1caae7f0636",
+    "papers.json": "2ca1ff7c5a4bde46de5a651babb3a6beb2d5b9a8f433b41b72d8bf7b09eaee29",
+    "project_a.py": "d8f35929b03cab8ba98271540db4c22536b6fae620079b6504ded4b47fc773ff",
+    "ranges.json": "3314c242c51b5aa76433912f6d43c817b28793afdc14625f2d4e688eac1e62e5",
+    "review_a.py": "34b572d188d6437d5e59de689cdba612ae4e1a50f35a82fac10bdcf5741f43d6",
+    "test_review_a.py": "c3a740e800ed6f7a417e32e8e065fcb11a506a8ef59115ea99d78f3b426e79dd",
+    "../../wave13/10_integration/NEXT_STUDY.md": "502dafae99837a8e1945ff8cc4a6660f600bbc6a81e0d7639908c2467e1c9d1d"
+  }
+}

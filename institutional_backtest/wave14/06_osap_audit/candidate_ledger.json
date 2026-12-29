@@ -1,0 +1,11 @@
+{
+  "worker":"06_osap_audit",
+  "prior":60,"prior_floor":68,"new_trials":0,"nonbaseline_trials":0,"candidates":[],
+  "shared_registration":"W14_OSAP_REVERSAL_3_SKIP_1",
+  "shared_registration_owner":"10_integration",
+  "shared_denominator":69,
+  "role":"metadata control only",
+  "status":"BLOCKED_BEFORE_RETURNS",
+  "joint_mechanisms":0,"return_access":false,"p":null,
+  "verified_days":0,"alpha_found":false,"capital":0
+}

@@ -1,0 +1,73 @@
+{
+  "capital": 0,
+  "census": 212,
+  "design": {
+    "fixed_monthly_drag_bp": "100/12",
+    "overflow": false,
+    "raw_p_strict": "1/1380",
+    "required_cells": 4080,
+    "spans": [
+      {
+        "first": "2009-05",
+        "hac_pairs_at_lag6": 74,
+        "last": "2015-12",
+        "mean_over_long_run_sd_strict": 0.35605506,
+        "scored": 80
+      },
+      {
+        "first": "2016-05",
+        "hac_pairs_at_lag6": 50,
+        "last": "2020-12",
+        "mean_over_long_run_sd_strict": 0.4255672,
+        "scored": 56
+      },
+      {
+        "first": "2021-05",
+        "hac_pairs_at_lag6": 50,
+        "last": "2025-12",
+        "mean_over_long_run_sd_strict": 0.4255672,
+        "scored": 56
+      }
+    ],
+    "stress_l1_increment_bp": 15,
+    "z_strict": 3.184653279
+  },
+  "license": {
+    "panel_rehashed_this_wave": false,
+    "pointer_agreement": true,
+    "publisher_license": "CC BY 4.0",
+    "real_data_permission": false,
+    "tag_card_status": 404,
+    "upstream_independent_clearance": false
+  },
+  "return_access": false,
+  "status": "BLOCKED",
+  "synthetic_only": [
+    {
+      "draws": 100000,
+      "hits": 360,
+      "n": 80,
+      "rate": 0.0036,
+      "ratio_to_nominal": 4.968,
+      "wilson95": [
+        0.0032474,
+        0.0039908
+      ]
+    },
+    {
+      "draws": 100000,
+      "hits": 507,
+      "n": 56,
+      "rate": 0.00507,
+      "ratio_to_nominal": 6.9966,
+      "wilson95": [
+        0.0046484,
+        0.0055296
+      ]
+    }
+  ],
+  "trial": "W14_OSAP_REVERSAL_3_SKIP_1",
+  "trials_added_by_06": 0,
+  "verified_days": 0,
+  "year_screen_upper": 139
+}

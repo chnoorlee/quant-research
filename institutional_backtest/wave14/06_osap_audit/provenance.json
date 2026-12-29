@@ -1,0 +1,20 @@
+{
+  "card": {
+    "source": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/Data-Release-2026.10/README.md",
+    "status": 404,
+    "error": "HTTP",
+    "host_utc": "2026-12-29T05:59:19.274493+00:00"
+  },
+  "pointer": {
+    "source": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/Data-Release-2026.10/Portfolios/Full%20Sets%20OP/PredictorLSretWide.parquet",
+    "status": 200,
+    "content_type": "text/plain",
+    "commit": "dd1054254c4501776432caa6d7ce5ecd9586f6a9",
+    "sha256": "1fc84af88c99308008cadc21135aaf95812e88425e7bda7e2a8bb6df0fdcb6e6",
+    "bytes": 132,
+    "oid": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+    "size": 1439671,
+    "matches": true,
+    "host_utc": "2026-12-29T05:59:23.311576+00:00"
+  }
+}

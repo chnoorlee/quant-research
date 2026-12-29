@@ -1,0 +1,34 @@
+{
+  "author_orientation": {
+    "-1.0": 99,
+    "1.0": 113
+  },
+  "code_sha": "63254e5a184a6258b4934d46f573251eca752dc56e807b6fc3e4f99f9c8bd7b2",
+  "documentation_names": 212,
+  "exact_pool_verified": false,
+  "manual_prior_checks": {
+    "prior_price": [
+      "High52",
+      "Illiquidity",
+      "Mom12m",
+      "RealizedVol",
+      "ResidualMomentum",
+      "STreversal"
+    ],
+    "style": [
+      "BM",
+      "BMdec",
+      "Investment",
+      "OperProf",
+      "Size"
+    ]
+  },
+  "name_overlap": 173,
+  "names_missing_from_scripts": 39,
+  "names_sha": "f3ac66605127e6167e687be60bbb0a55611e303c44a58e2738b87419050287e3",
+  "projection_sha": "162b83b8c6c192322473505fab2f5321ed53176901b54c3970c1fd204e04e184",
+  "return_access": false,
+  "script_names": 193,
+  "script_only": 20,
+  "year_screen_upper": 139
+}

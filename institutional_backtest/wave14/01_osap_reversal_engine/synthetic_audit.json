@@ -1,0 +1,35 @@
+{
+  "synthetic_only": true,
+  "synthetic_pool_size": 23,
+  "synthetic_preflight": {
+    "batch": 1,
+    "family": 69,
+    "raw_p_strictly_below": 0.0007246376811594203,
+    "one_sided_z": 3.1846532790063167,
+    "minimum_cells": 4692,
+    "segments": {
+      "development": {
+        "n": 80,
+        "lag6_pairs": 74,
+        "iid_effect_at_80pct_power": 0.4501511753100997
+      },
+      "validation": {
+        "n": 56,
+        "lag6_pairs": 50,
+        "iid_effect_at_80pct_power": 0.5380335632561333
+      },
+      "historical_veto": {
+        "n": 56,
+        "lag6_pairs": 50,
+        "iid_effect_at_80pct_power": 0.5380335632561333
+      }
+    }
+  },
+  "scored_months": [
+    80,
+    56,
+    56
+  ],
+  "observed_returns": false,
+  "verified_days": 0
+}

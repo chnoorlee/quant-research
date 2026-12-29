@@ -1,0 +1,30 @@
+{
+  "base": "1a26ee70f6a7866e1bdbb2c001c1b49b4829854d",
+  "base_tree": "24a045eb68552d09661285623218f1151d17f24c",
+  "initial_registration": "00fceaba1827e43afd244d6e7c6de9c5e6bc99a9",
+  "review_commit": "db14412",
+  "candidate_id": "W14_OSAP_REVERSAL_3_SKIP_1",
+  "source": "../../wave13/10_integration/NEXT_STUDY.md",
+  "director_metadata": "wave14/10_integration/preregistration.json",
+  "synthetic_only": true,
+  "real_returns_read": false,
+  "permission": false,
+  "license": "No dataset accessed. Rights pending independent verification.",
+  "runtime": "Python 3.12.16 NumPy 2.3.5",
+  "commands": [
+    "python -B -m unittest -v test_osap_reversal_engine",
+    "python -B synthetic_check.py | cmp - synthetic_audit.json"
+  ],
+  "test_status": "14 passed, synthetic byte replay identical",
+  "sha256": {
+    ".gitignore": "a51104264729e7b362ea8c739de0ada29ba6e4f6047580ec3a3fd330ad20fd47",
+    "README.md": "c4ecde1d98dcb75a7b40a46e4190ed7bce06c77953c5645dadb8e708497b67fb",
+    "REVIEW.md": "199cb0b0eb1152246ea8fdfce1c785b336288d7dc09aaf7c2cf5fc449f40b624",
+    "candidate_ledger.json": "9c3ef1e35b7f0d130e10744f55f09722971c5fa8ba2e034b953f65953e24f924",
+    "preregistration.json": "b47152df4bd161c4c5e597e558993f2e33e8088db2f99ddbc62952323915cdf7",
+    "reversal.py": "85d6e9613f1c309d22699f09c147255e0c79be52973de7edcb9512b760706441",
+    "synthetic_audit.json": "30da691cd8a57e4ad8b83e74b8d54b330637db90a0aaa7036d35b96ce0bd9431",
+    "synthetic_check.py": "2004acf9dd3e567bd975f6f790546aaa9e5483637a3b1243e9fbe2d1d0ae5bf6",
+    "test_osap_reversal_engine.py": "8c3511804fd93134a10d7f975d9fdc0a8b559ff57727097084553b020a81d270"
+  }
+}

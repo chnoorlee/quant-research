@@ -1,0 +1,327 @@
+{
+  "AM": {
+    "doi": "10.1111/j.1540-6261.1992.tb04398.x",
+    "issue": "1992-06",
+    "sample_observed": "1990-12",
+    "sample_source": "https://www.efalken.com/LowVolClassics/famafrench1992.pdf#page=9",
+    "mechanism": "asset-market valuation",
+    "note": "Original sample date visible on p.434. Same paper for BMdec and BookLeverage. Different definitions require separate direction evidence."
+  },
+  "AOP": {
+    "doi": "10.1016/S0165-4101(98)00026-3",
+    "issue": "1998-06",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0165410198000263",
+    "mechanism": "analyst optimism",
+    "note": "Related 1998 postings have different titles. First version and direction linkage unresolved."
+  },
+  "AbnormalAccruals": {
+    "doi_lead": "10.2308/accr.2001.76.3.357",
+    "mechanism": "discretionary accrual persistence",
+    "note": "Journal citation lead only. Separate from aggregate accruals only if demonstrated."
+  },
+  "Accruals": {
+    "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2598",
+    "mechanism": "accrual persistence",
+    "note": "Repository record does not establish the first release or the last measured month."
+  },
+  "AccrualsBM": {
+    "doi_lead": "10.1023/B:REQU.0000049321.34133.95",
+    "mechanism": "accrual and value interaction",
+    "note": "Overlap with standalone definitions unresolved. DOI lead only."
+  },
+  "Activism1": {
+    "doi": "10.1111/j.1540-6261.2005.00819.x",
+    "issue": "2005-12",
+    "mechanism": "control and monitoring interaction",
+    "note": "Different conditioning legs of one paper. Do not count twice."
+  },
+  "AdExp": {
+    "doi": "10.1111/0022-1082.00411",
+    "issue": "2001-12",
+    "release_observed": "1999-07",
+    "release_source": "https://www.nber.org/papers/w7223",
+    "mechanism": "expensed advertising capital",
+    "note": "Journal issue precedes Wiley web posting in Dec 2002. NBER paper title stresses R&D. Advertising definition and prior orientation not established."
+  },
+  "AgeIPO": {
+    "doi": "10.1111/j.1540-6261.1991.tb03743.x",
+    "issue": "1991-03",
+    "sample_source": "https://site.warrington.ufl.edu/ritter/files/The-Long-Run-Performance-of-Initial-Public-Offerings-1991-03.pdf#page=1",
+    "mechanism": "IPO age",
+    "note": "1987 cohort endpoint does not establish end of multiyear follow-up. Earlier conference presentations do not date public manuscript release."
+  },
+  "AnalystRevision": {
+    "doi_lead": "10.2469/faj.v40.n5.24",
+    "mechanism": "analyst revision",
+    "note": "Journal issue identifier requires direct verification. Potential overlap with REV6."
+  },
+  "AnnouncementReturn": {
+    "doi": "10.1111/j.1540-6261.1996.tb05222.x",
+    "issue": "1996-12",
+    "release_observed": "1995-12",
+    "release_source": "https://www.nber.org/papers/w5375",
+    "mechanism": "announcement response",
+    "note": "Original table and working paper alignment not verified. Check earnings-event and momentum overlap."
+  },
+  "BM": {
+    "mechanism": "book-market value",
+    "note": "Stattman 1980. No verified original DOI or public timestamp. Check prior value style."
+  },
+  "BPEBM": {
+    "doi": "10.1111/j.1475-679X.2007.00240.x",
+    "issue": "2007-05",
+    "online": "2007-03-16",
+    "release_observed": "2005-08-30",
+    "release_source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=789804",
+    "mechanism": "leverage component of book-price",
+    "note": "Posting date differs from manuscript date. Earliest public release not established."
+  },
+  "Beta": {
+    "doi": "10.1086/260061",
+    "source": "https://www.journals.uchicago.edu/doi/pdfplus/10.1086/260061",
+    "mechanism": "market beta",
+    "note": "Cannot infer historical endpoints or direction from later applications."
+  },
+  "BetaLiquidityPS": {
+    "doi": "10.1086/374184",
+    "issue": "2003-06",
+    "release_observed": "2001-09",
+    "release_source": "https://www.nber.org/papers/w8462",
+    "mechanism": "aggregate liquidity exposure",
+    "note": "NBER issue is only an observed release. Verify orientation against the exact liquidity construction."
+  },
+  "BidAskSpread": {
+    "doi": "10.1016/0304-405X(86)90065-6",
+    "issue": "1986-12",
+    "source": "https://www.sciencedirect.com/science/article/pii/0304405X86900656",
+    "mechanism": "spread compensation",
+    "note": "Check earlier illiquidity mechanisms before assigning independence."
+  },
+  "CF": {
+    "doi": "10.1111/j.1540-6261.1994.tb04772.x",
+    "issue": "1994-12",
+    "release_observed": "1993-05",
+    "release_source": "https://www.nber.org/papers/w4360",
+    "sample_observed": "1990-04",
+    "sample_source": "https://moodle.novasbe.pt/pluginfile.php/664906/mod_folder/content/0/Articles/Lakonishok_Shleifer_Vishny_1994.pdf#page=5",
+    "mechanism": "cash flow valuation",
+    "note": "April endpoint appears in sample description. Check multi-year follow-up and style overlap."
+  },
+  "ChForecastAccrual": {
+    "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=524904",
+    "mechanism": "analyst revision and accrual interaction"
+  },
+  "ChInv": {
+    "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=295247",
+    "mechanism": "inventory accumulation"
+  },
+  "ChInvIA": {
+    "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2827",
+    "mechanism": "industry relative investment"
+  },
+  "ChangeInRecommendation": {
+    "doi": "10.1111/j.1540-6261.2004.00657.x",
+    "issue": "2004-06",
+    "mechanism": "recommendation change"
+  },
+  "CompEquIss": {
+    "doi": "10.1111/j.1540-6261.2006.00884.x",
+    "issue": "2006-08",
+    "mechanism": "equity financing"
+  },
+  "ConsRecomm": {
+    "doi": "10.1111/0022-1082.00336",
+    "issue": "2001-04",
+    "mechanism": "consensus recommendations"
+  },
+  "CoskewACX": {
+    "release_observed": "2005-12",
+    "release_source": "https://www.nber.org/papers/w11824",
+    "mechanism": "downside exposure"
+  },
+  "Coskewness": {
+    "doi": "10.1111/0022-1082.00247",
+    "issue": "2000-06",
+    "mechanism": "systematic coskewness"
+  },
+  "CredRatDG": {
+    "doi": "10.1111/0022-1082.00322",
+    "issue": "2001-02",
+    "mechanism": "credit downgrade"
+  },
+  "DebtIssuance": {
+    "doi": "10.1016/S0304-405X(99)00031-8",
+    "issue": "1999-10",
+    "mechanism": "debt financing"
+  },
+  "DelBreadth": {
+    "doi": "10.1016/S0304-405X(02)00223-4",
+    "release_observed": "2001-03",
+    "release_source": "https://www.nber.org/papers/w8151",
+    "mechanism": "ownership breadth"
+  },
+  "DelCOA": {
+    "doi": "10.1016/j.jacceco.2005.04.005",
+    "mechanism": "accrual reliability"
+  },
+  "DivInit": {
+    "doi": "10.1111/j.1540-6261.1995.tb04796.x",
+    "issue": "1995-06",
+    "release_observed": "1994-06",
+    "release_source": "https://www.nber.org/papers/w4778",
+    "mechanism": "payout initiation"
+  },
+  "DivYieldST": {
+    "source_lead": "https://www.sciencedirect.com/science/article/abs/pii/0304405X79900126"
+  },
+  "EP": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1977.tb01979.x"
+  },
+  "EquityDuration": {
+    "source_lead": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=551647"
+  },
+  "ExchSwitch": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1995.tb05188.x"
+  },
+  "ExclExp": {
+    "source_lead": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=485543"
+  },
+  "FR": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2006.00859.x"
+  },
+  "GrLTNOA": {
+    "source_lead": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=322520"
+  },
+  "Herf": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2006.00893.x"
+  },
+  "High52": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1540-6261.2004.00695.x"
+  },
+  "IO_ShortInterest": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0304405X05001170"
+  },
+  "IdioVol3F": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2006.00836.x"
+  },
+  "IdioVolAHT": {
+    "source_lead": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X03001168"
+  },
+  "Illiquidity": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S1386418101000246"
+  },
+  "IndMom": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00146"
+  },
+  "LRreversal": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1985.tb05004.x/full"
+  },
+  "Leverage": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1988.tb03952.x"
+  },
+  "Mom12m": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1993.tb04702.x"
+  },
+  "Mom6mJunk": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2007.01282.x"
+  },
+  "MomVol": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00280"
+  },
+  "NOA": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0165410104000795"
+  },
+  "NetDebtFinance": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0165410106000371"
+  },
+  "NetPayoutYield": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.2007.01226.x"
+  },
+  "OperProf": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0304405X06001164"
+  },
+  "OrderBacklog": {
+    "source_lead": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=390483"
+  },
+  "Price": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.1973.tb01772.x"
+  },
+  "RDIPO": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-5957.2006.00610.x"
+  },
+  "RevenueSurprise": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0165410106000061"
+  },
+  "RoE": {
+    "source_lead": "https://www.sciencedirect.com/science/article/abs/pii/0304405X9500868F"
+  },
+  "STreversal": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1990.tb05110.x"
+  },
+  "ShareRepurchase": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/0304405X9500826Z"
+  },
+  "ShareVol": {
+    "source_lead": "https://www.sciencedirect.com/science/article/abs/pii/S1386418197000049"
+  },
+  "ShortInterest": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0304405X01000563"
+  },
+  "Spinoff": {
+    "source_lead": "https://www.sciencedirect.com/science/article/abs/pii/0304405X9390009Z"
+  },
+  "SurpriseRD": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2004.00644.x#page=1"
+  },
+  "Tax": {
+    "source_lead": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=554242"
+  },
+  "VolSD": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0304405X00000805"
+  },
+  "dNoa": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0165410104000795"
+  },
+  "fgr5yrLag": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1996.tb05223.x"
+  },
+  "grcapx": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.2006.00833.x"
+  },
+  "sfe": {
+    "source_lead": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=272322"
+  },
+  "zerotrade12M": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0304405X0600064X"
+  },
+  "DolVol": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/S0304405X98000282"
+  },
+  "FirmAge": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/0304405X84900266"
+  },
+  "FirmAgeMom": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.2006.00831.x?issn=0022-1082"
+  },
+  "ForecastDispersion": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/0022-1082.00490"
+  },
+  "RIO_Disp": {
+    "source_lead": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X05000735"
+  },
+  "Governance": {
+    "source_lead": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=278920"
+  },
+  "Investment": {
+    "source_lead": "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/abs/capital-investments-and-stock-returns/2C5E2AD6BEBB31D61A126FC4AB6FBFA2"
+  },
+  "OScore": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00046"
+  },
+  "ProbInformedTrading": {
+    "source_lead": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1540-6261.00493"
+  },
+  "Size": {
+    "source_lead": "https://www.sciencedirect.com/science/article/pii/0304405X81900180"
+  }
+}
