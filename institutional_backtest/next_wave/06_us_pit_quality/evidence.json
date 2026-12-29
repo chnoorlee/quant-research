@@ -1,0 +1,331 @@
+{
+  "base": "c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "history": {
+    "ids": {
+      "cost_control_extension_v1": [
+        "monthly_maxir",
+        "monthly_positive_icir",
+        "momentum_monthly",
+        "momentum_buffered_weekly",
+        "momentum_lowvol_monthly"
+      ],
+      "orthogonal_ohlcv_v2": [
+        "residual_momentum",
+        "idiosyncratic_lowvol",
+        "high_52week",
+        "trend_efficiency",
+        "overnight_reversal",
+        "intraday_reversal",
+        "volume_shock_reversal"
+      ],
+      "cross_asset_etf_v1": [
+        "dual_momentum_12_1_top4",
+        "dual_momentum_6_1_top4",
+        "time_series_momentum_12_1",
+        "ensemble_trend_3_6_12",
+        "sma_200_defensive"
+      ],
+      "sector_rotation_breadth_v1": [
+        "industry_momentum_12_1_top3",
+        "industry_momentum_6_1_top3",
+        "industry_momentum_12_1_trend_filtered",
+        "sector_breadth_switch_6_of_9",
+        "breadth_scaled_industry_momentum"
+      ],
+      "vix_term_structure_timing_v1": [
+        "vix_curve_contango",
+        "vix_curve_hysteresis",
+        "vix_curve_and_equity_trend",
+        "vix_percentile_and_trend",
+        "vix_implied_vol_target"
+      ],
+      "cftc_financial_positioning_v1": [
+        "equity_asset_manager_positive",
+        "equity_leveraged_contrarian",
+        "equity_leveraged_crowding_guard",
+        "treasury_asset_manager_duration",
+        "asset_manager_relative_rotation"
+      ],
+      "cboe_skew_vvix_tailrisk_v1": [
+        "skew_high_premium",
+        "skew_low_stress",
+        "vvix_high_premium",
+        "vvix_low_stress",
+        "joint_extreme_tail_guard"
+      ],
+      "fred_curve_credit_macro_v2": [
+        "positive_curve_slope",
+        "steep_curve_premium",
+        "low_credit_stress",
+        "tightening_credit_trend",
+        "joint_curve_credit_guard"
+      ]
+    },
+    "status": "NO_LIVE_ALPHA_FOUND",
+    "global_nonbaseline_trial_count": 42,
+    "historical_survivor_count": 0,
+    "live_ready_count": 0,
+    "acceptance_contract": {
+      "path": "alpha_acceptance_contract.yaml",
+      "sha256": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75"
+    }
+  },
+  "panels": {
+    "data_cache": {
+      "downloaded_at_utc": "2026-08-08T06:55:03.766222+00:00",
+      "actual_start": "2013-01-02",
+      "actual_end": "2026-08-07",
+      "bars": 3420,
+      "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+      "dropped_symbols": [],
+      "requested_start": "2013-01-01",
+      "manifest_sha256": "7cbc25c84a61dbdd066344ef1ff9241c50e0a92d57bf5a68b25d16be6b53578c",
+      "assets": 30,
+      "spy_in_pool": false,
+      "zero_volume": 1,
+      "zero_volume_keys": [
+        [
+          "2015-01-02",
+          "AMD"
+        ]
+      ],
+      "omitted_prefix": 0,
+      "gaps": [],
+      "extra": [],
+      "n_returns": 3419,
+      "spy_ann_sd": 0.16804575136618558,
+      "spy_drawdown": -0.3371725779466055
+    },
+    "etf_data_cache": {
+      "downloaded_at_utc": "2026-08-08T09:20:02.373372+00:00",
+      "actual_start": "2007-06-01",
+      "actual_end": "2026-08-07",
+      "bars": 4827,
+      "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+      "dropped_symbols": [],
+      "requested_start": "2007-06-01",
+      "manifest_sha256": "41cda74624239478d6cba732dd2459e33c624fa9384d190ecea6c34524433891",
+      "assets": 12,
+      "spy_in_pool": true,
+      "zero_volume": 0,
+      "zero_volume_keys": [],
+      "omitted_prefix": 0,
+      "gaps": [],
+      "extra": [],
+      "n_returns": 4826,
+      "spy_ann_sd": 0.19749921415612878,
+      "spy_drawdown": -0.5518943877610356
+    },
+    "macro_market_cache": {
+      "downloaded_at_utc": "2026-08-08T11:36:21.574462+00:00",
+      "actual_start": "2003-01-02",
+      "actual_end": "2026-08-07",
+      "bars": 5937,
+      "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+      "dropped_symbols": [],
+      "requested_start": "2003-01-01",
+      "manifest_sha256": "b668c2f777c50b386b3cb66b7c451569ca12a071cf712f1ae87b2cec96603344",
+      "assets": 2,
+      "spy_in_pool": true,
+      "zero_volume": 0,
+      "zero_volume_keys": [],
+      "omitted_prefix": 0,
+      "gaps": [],
+      "extra": [],
+      "n_returns": 5936,
+      "spy_ann_sd": 0.18558029553016137,
+      "spy_drawdown": -0.5518943734765623
+    },
+    "positioning_market_cache": {
+      "downloaded_at_utc": "2026-08-08T10:52:14.575518+00:00",
+      "actual_start": "2010-01-04",
+      "actual_end": "2026-08-07",
+      "bars": 4174,
+      "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+      "dropped_symbols": [],
+      "requested_start": "2010-01-01",
+      "manifest_sha256": "8605f255749ac9da2bba082b0020ccc6d0be0fc306980e5510998495d3d9170a",
+      "assets": 3,
+      "spy_in_pool": true,
+      "zero_volume": 0,
+      "zero_volume_keys": [],
+      "omitted_prefix": 0,
+      "gaps": [],
+      "extra": [],
+      "n_returns": 4173,
+      "spy_ann_sd": 0.17102543186765934,
+      "spy_drawdown": -0.33717251235755286
+    },
+    "sector_data_cache": {
+      "downloaded_at_utc": "2026-08-08T09:44:10.766620+00:00",
+      "actual_start": "2002-07-30",
+      "actual_end": "2026-08-07",
+      "bars": 6045,
+      "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+      "dropped_symbols": [],
+      "requested_start": "1998-12-01",
+      "manifest_sha256": "862c6fc81d7fdd9ac49e657c212059a25a367f43cc1b8b5ae162e557ed14b9ce",
+      "assets": 11,
+      "spy_in_pool": true,
+      "zero_volume": 0,
+      "zero_volume_keys": [],
+      "omitted_prefix": 918,
+      "gaps": [],
+      "extra": [],
+      "n_returns": 6044,
+      "spy_ann_sd": 0.1880634556156141,
+      "spy_drawdown": -0.5518944007418819
+    },
+    "tailrisk_market_cache": {
+      "downloaded_at_utc": "2026-08-08T11:12:35.408327+00:00",
+      "actual_start": "2007-01-03",
+      "actual_end": "2026-08-07",
+      "bars": 4930,
+      "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+      "dropped_symbols": [],
+      "requested_start": "2007-01-01",
+      "manifest_sha256": "d5aaeea83021a229cc42613d403f5a08993cccbdb85e0dcf98beeda027b5f86e",
+      "assets": 2,
+      "spy_in_pool": true,
+      "zero_volume": 0,
+      "zero_volume_keys": [],
+      "omitted_prefix": 0,
+      "gaps": [],
+      "extra": [],
+      "n_returns": 4929,
+      "spy_ann_sd": 0.19608445831769855,
+      "spy_drawdown": -0.5518946273102171
+    },
+    "volatility_market_cache": {
+      "downloaded_at_utc": "2026-08-08T10:13:21.930283+00:00",
+      "actual_start": "2007-01-03",
+      "actual_end": "2026-08-07",
+      "bars": 4930,
+      "adjustment": "Adj Close and same-day Adj Close/Close factor applied to OHLC",
+      "dropped_symbols": [],
+      "requested_start": "2007-01-01",
+      "manifest_sha256": "510401dc36cbcb022d6aeadff65cf569f552ee64d814f59eb566c720e29d4773",
+      "assets": 2,
+      "spy_in_pool": true,
+      "zero_volume": 0,
+      "zero_volume_keys": [],
+      "omitted_prefix": 0,
+      "gaps": [],
+      "extra": [],
+      "n_returns": 4929,
+      "spy_ann_sd": 0.19608440952682737,
+      "spy_drawdown": -0.5518943153747864
+    }
+  },
+  "spy_pairs": {
+    "data_cache / etf_data_cache": {
+      "common": 3420,
+      "unequal": 2488,
+      "max_abs_relative_bp": 0.007667835499880482
+    },
+    "data_cache / macro_market_cache": {
+      "common": 3420,
+      "unequal": 2554,
+      "max_abs_relative_bp": 0.010302366978409694
+    },
+    "data_cache / positioning_market_cache": {
+      "common": 3420,
+      "unequal": 2582,
+      "max_abs_relative_bp": 0.009246435823673238
+    },
+    "data_cache / sector_data_cache": {
+      "common": 3420,
+      "unequal": 2534,
+      "max_abs_relative_bp": 0.009460240089076422
+    },
+    "data_cache / tailrisk_market_cache": {
+      "common": 3420,
+      "unequal": 2566,
+      "max_abs_relative_bp": 0.009219186151154801
+    },
+    "data_cache / volatility_market_cache": {
+      "common": 3420,
+      "unequal": 2570,
+      "max_abs_relative_bp": 0.007730478914780292
+    },
+    "etf_data_cache / macro_market_cache": {
+      "common": 4827,
+      "unequal": 3834,
+      "max_abs_relative_bp": 0.01123894579402318
+    },
+    "etf_data_cache / positioning_market_cache": {
+      "common": 4174,
+      "unequal": 3240,
+      "max_abs_relative_bp": 0.010125038601982439
+    },
+    "etf_data_cache / sector_data_cache": {
+      "common": 4827,
+      "unequal": 3798,
+      "max_abs_relative_bp": 0.010876994546160645
+    },
+    "etf_data_cache / tailrisk_market_cache": {
+      "common": 4827,
+      "unequal": 3813,
+      "max_abs_relative_bp": 0.009400345455379266
+    },
+    "etf_data_cache / volatility_market_cache": {
+      "common": 4827,
+      "unequal": 3806,
+      "max_abs_relative_bp": 0.010800400263022425
+    },
+    "macro_market_cache / positioning_market_cache": {
+      "common": 4174,
+      "unequal": 3193,
+      "max_abs_relative_bp": 0.011695420834012538
+    },
+    "macro_market_cache / sector_data_cache": {
+      "common": 5937,
+      "unequal": 4694,
+      "max_abs_relative_bp": 0.011009752438617681
+    },
+    "macro_market_cache / tailrisk_market_cache": {
+      "common": 4930,
+      "unequal": 3856,
+      "max_abs_relative_bp": 0.011589607367135102
+    },
+    "macro_market_cache / volatility_market_cache": {
+      "common": 4930,
+      "unequal": 3803,
+      "max_abs_relative_bp": 0.010239080111551502
+    },
+    "positioning_market_cache / sector_data_cache": {
+      "common": 4174,
+      "unequal": 3187,
+      "max_abs_relative_bp": 0.008254733530055347
+    },
+    "positioning_market_cache / tailrisk_market_cache": {
+      "common": 4174,
+      "unequal": 3184,
+      "max_abs_relative_bp": 0.011695407154954651
+    },
+    "positioning_market_cache / volatility_market_cache": {
+      "common": 4174,
+      "unequal": 3203,
+      "max_abs_relative_bp": 0.008376179234659276
+    },
+    "sector_data_cache / tailrisk_market_cache": {
+      "common": 4930,
+      "unequal": 3819,
+      "max_abs_relative_bp": 0.010691750305102943
+    },
+    "sector_data_cache / volatility_market_cache": {
+      "common": 4930,
+      "unequal": 3870,
+      "max_abs_relative_bp": 0.011077596457909067
+    },
+    "tailrisk_market_cache / volatility_market_cache": {
+      "common": 4930,
+      "unequal": 3800,
+      "max_abs_relative_bp": 0.01079149047789052
+    }
+  },
+  "capital": 0,
+  "orders": [],
+  "alpha_found": false,
+  "status": "research_only"
+}

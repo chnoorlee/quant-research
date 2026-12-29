@@ -1,0 +1,72 @@
+{
+  "index": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/",
+    "utc": "2026-12-29T02:03:43.743049+00:00",
+    "sha256": "cd185001392af3138e4d8cbb797b329df1ef873f5b10824d24b68686edc00ef8"
+  },
+  "2024_01_04": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_01_04/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:47.616950+00:00",
+    "sha256": "c4d11ead350f6f9244d4f18cdf866da3a5b24c49cf3e5c991188a142917aa187"
+  },
+  "2024_01_10": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_01_10/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:47.758741+00:00",
+    "sha256": "feb0d13618c32b59f6964af363060d81c6585b9464ac9a61d83281bf95f62215"
+  },
+  "2024_01_18": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_01_18/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:47.797164+00:00",
+    "sha256": "f019cf23c8f2df76b2405db300d7317417eae040a228971c10d3a93abcd11103"
+  },
+  "2024_01_24": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_01_24/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:51.837952+00:00",
+    "sha256": "0ba3d2d0428efa2a98ec85c144d93682f8cd68c9ad1f440ea4b0191be8d5e7e5"
+  },
+  "2024_01_31": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_01_31/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:51.822273+00:00",
+    "sha256": "3fef9dd63124ea109f176a6e7570aa19ed96f7e7f4f5488c83dfef22a49a07e1"
+  },
+  "2024_02_07": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_02_07/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:51.892852+00:00",
+    "sha256": "e2c2c0ca1d8253eb0ca82d50883f7fd826a0e7b58e51053975ca66af4992225a"
+  },
+  "2024_02_14": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_02_14/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:54.604129+00:00",
+    "sha256": "dccce67777aa65231e03f2bbb46a58cf1220d910d40586173e67aa3553d5d205"
+  },
+  "2024_02_22": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_02_22/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:54.663394+00:00",
+    "sha256": "5a120a03491c03639f96d11e804e71d6084056e8509afcaf85dbe7264ee76814"
+  },
+  "2024_02_28": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_02_28/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:54.649035+00:00",
+    "sha256": "fa1aea308d47f45b3fb1226e61e500b5b447f1abb5d3a7f10886533b7f0db9e1"
+  },
+  "2024_03_06": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_03_06/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:57.946416+00:00",
+    "sha256": "ff90beae44507afca60871c9e1e75ca7fcccb43f69b6105cc8af98aade26b107"
+  },
+  "2024_03_13": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_03_13/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:58.027280+00:00",
+    "sha256": "94be619e0da0e0ecd5f0cba48d1252774cfa559efffd48d63438052ccce70cbe"
+  },
+  "2024_03_20": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_03_20/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:03:57.995511+00:00",
+    "sha256": "2deed557a953c9c2b80155ff9106d1c37491900af4888ff872a5c9ccd6886924"
+  },
+  "2024_03_27": {
+    "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2024/2024_03_27/pdf/wpsrall.pdf",
+    "utc": "2026-12-29T02:04:01.136142+00:00",
+    "sha256": "601e3cc4250708a985a5cf41e20ba32572096f87c293fc53873d1161b7f17f77"
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "base":"c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+ "preregistration":"12c5812a1595fa0335a4abb5551a5f8aaf626e3f",
+ "runtime":"Python 3.12.16 stdlib",
+ "commands":["python3 -B demo.py fixture.json","python3 -B demo.py --probe > evidence.json","python3 -B -m unittest -v"],
+ "tests":"10 passed", "generated":["evidence.json"], "sources_file":"evidence.json",
+ "license":"Public web observation only. Redistribution rights unverified. No raw responses retained.",
+ "time_basis":"cloud host UTC, not market vintage",
+ "checks_2026_12_29_utc":[
+ ["02:03:01","https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600519,day,2024-01-02,2024-01-04,3,","ebf17084efd0ac127d338a2e21a4435154b255cb603cee5ff3eba2cbbbedd39c"],
+ ["02:03:22","https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600519,day,2024-01-02,2024-01-04,3,qfq","e61dd55831d0ec4f08d74d6b3d08eb32c1f67d7d0112636b710bbff03088fae9"],
+ ["02:03:02","https://www.mof.gov.cn/jrttts/202308/t20230828_3904235.htm","5ee44881ff4e13099204c268b0ff30a167e5c0a7775903836df579091f86448a"],
+ ["02:03:04","https://jrj.wuhan.gov.cn/ynzx_57/xwzx/202204/t20220429_1964160.shtml","75b1d3ca4c4559be1534846c9c0b065df1694177de16334274419f36df0d9a1a"],
+ ["02:05:33","https://edu.sse.com.cn/tib/ysptj/c/4768085.shtml","f949c55b80bac54d299952aa50d98e4e78f590e58a6192531c232ec2dbda87b8"],
+ ["02:03:22","SSE 603603 announcement HTML shell","963635668fa0e523dd848da2efc2e51cb896efd58a5f02c810addeb185de8211"],
+ ["02:03:23","SSE 600519 profile HTML shell","6972a08fb6d260843d4189063a0931a4f694cb4bd63c5bd2a776c7f4c4d67d37"],
+ ["02:05:32","https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-10-10/601211_20241010_T07F.pdf","non-PDF challenge, stopped. Public search PDF text cited in README, no document digest"],
+ ["02:03","https://query1.finance.yahoo.com/v8/finance/chart/600519.SS?period1=1704153600&period2=1704412800&interval=1d","429 stopped, no data"]
+ ]
+}

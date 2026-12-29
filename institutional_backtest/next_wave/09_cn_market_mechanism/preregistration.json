@@ -1,0 +1,13 @@
+{
+ "registered_utc":"2026-12-29T02:02:49Z",
+ "candidate_id":"CN09_SSE_CAPPED_CLOSE_V1",
+ "nonbaseline_attempts":1,
+ "hypothesis":"Positive information censored by an upper price bound diffuses beyond the next auction.",
+ "sample":"Exploratory 2024 SSE main board ordinary A, PIT including later delistings, >=60 listed sessions, no risk alerts or special/no-limit regimes. No selection, holdout or additional formulas.",
+ "signal":"Official unadjusted closing price in fen equals official upper bound on an active full session t. Freeze by 18:00 Asia/Shanghai on t after publication, never revise. No inferred bands.",
+ "execution":"Independent 100 share long event probes, no borrowing. Next exchange opening auction only, buy limit upper minus one fen, require clearing strictly below order and auction shares >=100000, regular eligible regime. Skip otherwise. Sell from second exchange open after signal, limit lower plus one fen, require clearing strictly above order and same volume floor. Retry blocked sales each session. Require auction eligibility and official bands, track halts, no forced exits. Unresolved actions/delistings or missing evidence block performance.",
+ "costs":"CNY each side max(5,5bp) commission plus 0.1bp transfer, sell 5bp stamp, 5bp base impact/slippage replaced by 0/10/25/50bp stress.",
+ "benchmark":"Zero cash and long SSE Composite same open interval price change. Equal event net excess, cluster by session. Not a portfolio.",
+ "reject":"Insufficient PIT, calendar, auction, corporate action, terminal or benchmark data => data_blocked. Nonpositive mean net excess or fewer than 100 distinct filled signal dates => reject exploratory effect. Frozen contract remains mandatory, no live qualification.",
+ "coverage_only":"If blocked check small real 2024 public records for observable inputs, never use convenience sample for inference. Synthetic tests only for logic."
+}

@@ -1,0 +1,9 @@
+{
+  "worker":"06_us_pit_quality",
+  "status":"research_only",
+  "alpha_found":false,
+  "prior_global_nonbaseline_trials":42,
+  "nonbaseline_trials":0,
+  "candidates":[],
+  "audits":[{"id":"06_us_pit_quality_v1","result":"capital_disabled","evidence":"evidence.json","limitations":["zero_volume","sector_prefix","cross_cache_SPY_drift","PIT_and_raw_actions_unverified"]}]
+}

@@ -1,0 +1,61 @@
+{
+  "git_base": "c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "registered_commit": "1541863a4db7d52ef96d44976a7a0fd20ae515b8",
+  "recorded_utc_host": "2026-12-29T02:06:07.275915+00:00",
+  "command": ".venv/bin/python -B audit.py > evidence.json",
+  "test_command": ".venv/bin/python -B -m unittest -v test_pit",
+  "tests": "7 passed (6 synthetic, 1 real replay)",
+  "environment": "Python 3.12.16, numpy 2.3.5, pandas 2.2.3, pyarrow 25.0.1, exchange-calendars 4.11.3",
+  "sources": "https://github.com/chnoorlee/quant-research/tree/c0f4f874a6443715eaa73fc306055de2ecb7ebba/institutional_backtest",
+  "license": "Repository yfinance cache for local audit only. Redistribution rights unverified. No raw market data included.",
+  "inputs": {
+    "config.yaml": "8d29777ebadffc6b3afd8363e85dab04e10cf4c49324e26e99308e9ca0e40adf",
+    "src/institutional_backtest/data.py": "cbfca27baae48276d8cc3fe008780d9af76dd649e7442d6a476ce2472be4bd86",
+    "src/institutional_backtest/research_ledger.py": "4da73966c696b8e55cec25c76511e0645f6f05962ce03b357ba709bb1e7962c5",
+    "alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+    "results/research_ledger.json": "4830d75538987d93faf30263bd66414c6678d4b099e5bda901678dfa6c9d7d84"
+  },
+  "cache_manifests": {
+    "data_cache/manifest.json": {
+      "downloaded_at_utc": "2026-08-08T06:55:03.766222+00:00",
+      "manifest_sha256": "7cbc25c84a61dbdd066344ef1ff9241c50e0a92d57bf5a68b25d16be6b53578c"
+    },
+    "etf_data_cache/manifest.json": {
+      "downloaded_at_utc": "2026-08-08T09:20:02.373372+00:00",
+      "manifest_sha256": "41cda74624239478d6cba732dd2459e33c624fa9384d190ecea6c34524433891"
+    },
+    "macro_market_cache/manifest.json": {
+      "downloaded_at_utc": "2026-08-08T11:36:21.574462+00:00",
+      "manifest_sha256": "b668c2f777c50b386b3cb66b7c451569ca12a071cf712f1ae87b2cec96603344"
+    },
+    "positioning_market_cache/manifest.json": {
+      "downloaded_at_utc": "2026-08-08T10:52:14.575518+00:00",
+      "manifest_sha256": "8605f255749ac9da2bba082b0020ccc6d0be0fc306980e5510998495d3d9170a"
+    },
+    "sector_data_cache/manifest.json": {
+      "downloaded_at_utc": "2026-08-08T09:44:10.766620+00:00",
+      "manifest_sha256": "862c6fc81d7fdd9ac49e657c212059a25a367f43cc1b8b5ae162e557ed14b9ce"
+    },
+    "tailrisk_market_cache/manifest.json": {
+      "downloaded_at_utc": "2026-08-08T11:12:35.408327+00:00",
+      "manifest_sha256": "d5aaeea83021a229cc42613d403f5a08993cccbdb85e0dcf98beeda027b5f86e"
+    },
+    "volatility_market_cache/manifest.json": {
+      "downloaded_at_utc": "2026-08-08T10:13:21.930283+00:00",
+      "manifest_sha256": "510401dc36cbcb022d6aeadff65cf569f552ee64d814f59eb566c720e29d4773"
+    }
+  },
+  "generated_files": [
+    "evidence.json",
+    "candidate_ledger.json"
+  ],
+  "sha256": {
+    "audit.py": "f2ceeb39e4852d939b1a61502867db8b7402c98cacff1d2e8faa99534a7b65b1",
+    "pit.py": "9b5ca8b5d2309da5c68cc60975158f7776de9523f67fd7421517937f4d9a1f24",
+    "test_pit.py": "bd38740c58c20059dd0454999fcf3053fc4a309abe8e9f719496fbd5b137b542",
+    "preregistration.json": "90763462078c9824e4990179a3880c1025e7ca2dca45c93fcad7e0a676ca0c5e",
+    "candidate_ledger.json": "b0987ba53a4366401a7a860c6a2fbc695755061f2f06c3c9d833da04baa4f4a1",
+    "evidence.json": "dd28367b3ff6933fc43fc88ab0a0c9937f53a7ec29387f0c1f50675274d49eda",
+    "README.md": "8ad9919404ddff4d0c42512a15e2524bd26101a859226c16cb227290b3d89fda"
+  }
+}

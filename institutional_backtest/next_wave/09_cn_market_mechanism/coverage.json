@@ -1,0 +1,67 @@
+[
+  {
+    "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-12-02/600327_20241202_Y83R.pdf",
+    "utc": "2026-12-29T02:03:23.197856+00:00",
+    "license": "Public reading only assumed; no redistribution of source",
+    "status": 200,
+    "resolved": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-12-02/600327_20241202_Y83R.pdf",
+    "sha256": "fa5c7922c92110be2ea17275e906ed5c938923645af112303c9d6e7e01dc497a",
+    "bytes": 3872,
+    "pdf": false,
+    "field_mentions": []
+  },
+  {
+    "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-12-25/603777_20241225_I8C2.pdf",
+    "utc": "2026-12-29T02:03:27.714711+00:00",
+    "license": "Public reading only assumed; no redistribution of source",
+    "status": 200,
+    "resolved": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-12-25/603777_20241225_I8C2.pdf",
+    "sha256": "72a3200be66fda592c8676ae9db7d1cafd977dd7af5f83e417c8b0d60df8c1c4",
+    "bytes": 3872,
+    "pdf": false,
+    "field_mentions": []
+  },
+  {
+    "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-11-30/600628_20241130_6P00.pdf",
+    "utc": "2026-12-29T02:03:29.885587+00:00",
+    "license": "Public reading only assumed; no redistribution of source",
+    "status": 200,
+    "resolved": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-11-30/600628_20241130_6P00.pdf",
+    "sha256": "a44d830ebc68fc6ca3d4b4e224d83a58f7a5d98e39fafaa3cdd1dcc3f28b8416",
+    "bytes": 3872,
+    "pdf": false,
+    "field_mentions": []
+  },
+  {
+    "url": "https://tushare.pro/document/2?doc_id=353",
+    "utc": "2026-12-29T02:03:32.015985+00:00",
+    "license": "Public reading only assumed; no redistribution of source",
+    "status": 200,
+    "resolved": "https://tushare.pro/document/2?doc_id=353",
+    "sha256": "652905e31eb12426b78c86342688987df7aaf07fa2f916071c7cb9c477b57ce2",
+    "bytes": 43722,
+    "pdf": false,
+    "field_mentions": [
+      "stk_auction",
+      "vol",
+      "开盘集合竞价"
+    ]
+  },
+  {
+    "url": "https://tushare.pro/document/2?doc_id=183",
+    "utc": "2026-12-29T02:03:36.042104+00:00",
+    "license": "Public reading only assumed; no redistribution of source",
+    "status": 200,
+    "resolved": "https://tushare.pro/document/2?doc_id=183",
+    "sha256": "14837ce03c961f0dbbd9c85d48ee660341dfa9acaf00fe05b4709e8719942980",
+    "bytes": 44206,
+    "pdf": false,
+    "field_mentions": [
+      "stk_limit",
+      "up_limit",
+      "down_limit",
+      "积分",
+      "开盘集合竞价"
+    ]
+  }
+]

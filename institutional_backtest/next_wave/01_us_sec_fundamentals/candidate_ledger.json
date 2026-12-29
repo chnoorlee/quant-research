@@ -1,0 +1,45 @@
+[
+  {
+    "candidate_id": "w9_sec_cash_conversion_annual_v1",
+    "status": "rejected",
+    "research_only": true,
+    "alpha_found": false,
+    "historical_survivor": false,
+    "results": "results.json",
+    "attempt": 1,
+    "splits": {
+      "development": {
+        "ic_mean": -0.04421768707482996,
+        "ic_se_nw1": 0.0926906378792612,
+        "excess10_se_nw1": 0.11928430897631523,
+        "n_ic": 7,
+        "excess10_mean": 0.023775420731389163,
+        "excess10_se_iid": 0.12303831690000916
+      },
+      "validation": {
+        "ic_mean": 0.10000000000000002,
+        "ic_se_nw1": null,
+        "excess10_se_nw1": null,
+        "n_ic": 3,
+        "excess10_mean": -0.036869613375614785,
+        "excess10_se_iid": 0.014766739125166461
+      },
+      "confirmation": {
+        "ic_mean": 0.15,
+        "ic_se_nw1": null,
+        "excess10_se_nw1": null,
+        "n_ic": 3,
+        "excess10_mean": 0.016059420019749693,
+        "excess10_se_iid": 0.07867655591748571
+      },
+      "all": {
+        "ic_mean": 0.03388278388278388,
+        "ic_se_nw1": 0.07495990951039724,
+        "excess10_se_nw1": 0.06371202791965573,
+        "n_ic": 13,
+        "excess10_mean": 0.00799979731170222,
+        "excess10_se_iid": 0.06613113675406584
+      }
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "base": "c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "preregistration": "125aa99a2ca1383e3080a6d680382c25406d5e0b",
+  "checked_utc": "2026-12-29T02:06:06.369208+00:00",
+  "python": "3.12.16",
+  "commands": [
+    "python3 coverage.py > coverage.json (script subsequently renamed audit_sources.py, same bytes)",
+    ".venv/bin/python mechanism.py > diagnostic.json",
+    ".venv/bin/python -m pytest -o addopts=\"\" -q test_cn09.py",
+    "python3 -m unittest -q test_cn09",
+    "python3 mechanism.py | cmp - diagnostic.json"
+  ],
+  "generated": [
+    "coverage.json",
+    "diagnostic.json"
+  ],
+  "tests": "12 passed, pytest 9.2.0 and unittest, diagnostic reproducible",
+  "sources": "coverage.json contains exact direct URLs, UTC, SHA256 and license assumptions. README.md contains separately read public indexed disclosures and rule references, checked 2026-12-29 UTC, no original bytes/hash available for web index. No redistribution.",
+  "sha256": {
+    "README.md": "a09aabcd9465d4f7cbd916bea392aebff890813892f45893388e5d4b254a2cab",
+    "audit_sources.py": "1019f55678bb74f06d09e35350347ba361cdb90d55f79150c98c1320c0151a9d",
+    "candidate_ledger.json": "9104289f188576b8b440740ebbd34051fa8c4c7f963c1fa5f6ee97eade067bb6",
+    "coverage.json": "9ef9b88d0bcf58b0db9094a32dd4e6a06807baf2bc96522aceb8b79f5ce67d1a",
+    "diagnostic.json": "302febc734f96c6da4248181d076429cc293d4d6e8772c4b5094d5c2a15c21f5",
+    "mechanism.py": "abf0dd6a9bef563db5c97c40626263f4a5577de22522ca343a69d25b66b72feb",
+    "preregistration.json": "c0ee1d625ebe0c3ca0e3b57fc83ad35a71d265489b1af9cbe3c368044c2c8971",
+    "test_cn09.py": "932877d2e9bfba57d626bc477f6465ec61a9aea6fb92b8ba0629b3c4399a0a76"
+  }
+}

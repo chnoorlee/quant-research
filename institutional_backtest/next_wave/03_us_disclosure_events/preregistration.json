@@ -1,0 +1,12 @@
+{
+ "id":"W9_03_SEC202_attention_v1","attempts":1,"base":"c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+ "mechanism":"Post-disclosure attention and delayed demand may raise returns after formal operating results become visible. Unsigned event only. No forecasts, text, surprise or price filter.",
+ "universe":{"AAPL":320193,"MSFT":789019,"CSCO":858877,"ORCL":1341439,"ADBE":796343,"NVDA":1045810,"AMD":2488,"CRM":1108524},
+ "data":"SEC submissions recent, full 2023-25 coverage plus Dec 2022 buffer required per name, else exclude issuer and record. Pinned yfinance data_cache and sector_data_cache. Survivors only.",
+ "sample":"Signal years 2023-24 descriptive development and 2025 descriptive veto, all previously exposed historical research only, no selection or fresh confirmation",
+ "event":"Original 8-K exact comma token 2.02 including co-items, once per accession. First US close at or after acceptance UTC + 60 minutes, never before filingDate NY. Next session open to open five sessions later. First eligible signal wins, ignore overlapping same name, group same day. No shorts.",
+ "controls":"Same signal date equal weight of covered peers with no 8-K or 8-K/A signal in current or preceding five sessions. Never censor later filings. SPY and XLK separate descriptive benchmarks. Missing peer set excludes whole date. Missing or nonpositive open/volume on either end fails study.",
+ "estimand":"Equal signal-day mean of equal event-name simple return less 2 times one-way bps minus gross peer simple return. 10 bps primary, 0/5/25/50 diagnostics. No portfolio inference.",
+ "inference":"Single one-sided positive primary pooled test using calendar session Bartlett HAC lag 10 on centered daily contrasts with zeros on idle dates, normal approximation and two-sided 95% CI, BH m=1, Bonferroni lower bound m=43 pending integration.",
+ "reject":"Reject if fewer than 30 pooled dates, nonpositive development or veto primary mean, or adjusted p >= .05. Missing evidence blocked. Even positive historical results cannot pass frozen contract."
+}

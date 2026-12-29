@@ -1,0 +1,16 @@
+{
+  "nonbaseline_count": 1,
+  "historical_survivors": 0,
+  "alpha_found": false,
+  "candidates": [{
+    "id": "w9_05_wpsr_draw_v1",
+    "status": "historical_exploratory",
+    "research_only": true,
+    "result": "result.json",
+    "events": 13,
+    "draws": 5,
+    "net_pct_10bps": 1.6705,
+    "p_one_sided": 0.35664335664335667,
+    "reason": "No significant evidence, lagged continuous holding, negative at 50 bps. Archive first-print integrity unverified. No untouched OOS."
+  }]
+}

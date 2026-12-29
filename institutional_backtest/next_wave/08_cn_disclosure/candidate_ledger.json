@@ -1,0 +1,19 @@
+{
+  "worker": "08_cn_disclosure",
+  "nonbaseline_count": 1,
+  "historical_survivors": 0,
+  "alpha_found": false,
+  "candidates": [{
+    "candidate_id": "cn08_cash_backed_growth_v1",
+    "status": "BLOCKED_PIT",
+    "stage": "historical_exploratory",
+    "research_only": true,
+    "selected": false,
+    "documents": 4,
+    "qualifying_documents": 3,
+    "executable_events": 0,
+    "performance": null,
+    "reason": "Date-only metadata, original vintage and execution path unverified",
+    "evidence": "evidence.json"
+  }]
+}

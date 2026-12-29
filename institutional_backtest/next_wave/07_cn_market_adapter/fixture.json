@@ -1,0 +1,10 @@
+{
+  "symbol":"000000.XSHE",
+  "calendar":["2024-01-02","2024-01-03","2024-01-04"],
+  "sessions":[
+    {"date":"2024-01-03","raw_open":"10","listed":true,"halted":false,"action_clear":true,"band":"bounded","lower":"8","upper":"12"},
+    {"date":"2024-01-04","raw_open":"10","listed":true,"halted":false,"action_clear":true,"band":"exempt"}
+  ],
+  "orders":[["2024-01-02",100],["2024-01-02",-100],["2024-01-03",-100]],
+  "fees":{"2022-04-29":["0.0003","5","0.00001","0.001"],"2023-08-28":["0.0003","5","0.00001","0.0005"]}
+}
