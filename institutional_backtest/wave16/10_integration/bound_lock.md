@@ -1,0 +1,3 @@
+# Post-structure mathematical audit
+
+After fixing the graph and the terminal block, evaluate the exact range of the variance ratio in a hypothetical unit-variance block model. No data input, new economic trial, retuning or changed edge. Inter-group covariance zero. Within group g a separate common correlation r_g in [0,1]. Compute sharp minimum and maximum over the box by fractional-linear threshold sorting, compare a small exhaustive control and the identical-size case. For a common market covariance share c, correlation matrix c J + (1-c) B, derive the maximum c permitting a ratio at or below 0.90 even with favorable r_g. No c or r is estimated, proposed or selected for actual observations. This is an explanatory sensitivity bound only.

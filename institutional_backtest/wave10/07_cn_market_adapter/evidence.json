@@ -1,0 +1,33 @@
+{
+  "report": {
+    "601211.XSHG": {
+      "disclosure_date": "2024-10-10",
+      "retrospective": [
+        "halt",
+        "halt",
+        "resume"
+      ],
+      "decisions": {
+        "2024-10-08": "unverified_asof",
+        "2024-10-09": "unverified_asof",
+        "2024-10-10": "unverified_asof"
+      }
+    },
+    "600837.XSHG": {
+      "disclosure_date": "2024-10-15",
+      "retrospective": [
+        "halt",
+        "halt",
+        "resume"
+      ],
+      "decisions": {
+        "2024-10-08": "unverified_asof",
+        "2024-10-09": "unverified_asof",
+        "2024-10-10": "unverified_asof"
+      }
+    }
+  },
+  "status_days": 6,
+  "complete_days": 0,
+  "returns": null
+}

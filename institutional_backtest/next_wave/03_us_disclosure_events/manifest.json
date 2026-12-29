@@ -1,0 +1,108 @@
+{
+  "base": "c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "preregistration_commit": "e5d8825f26ccdb73a3d600b7c0830ca6509b20b2",
+  "role": "03_us_disclosure_events",
+  "command": "python -B study.py evidence.json",
+  "start": "2026-12-29T02:04:15.299667+00:00",
+  "end": "2026-12-29T02:04:38.825655+00:00",
+  "exit_code": 0,
+  "sources": {
+    "data_cache": {
+      "downloaded": "2026-08-08T06:55:03.766222+00:00",
+      "open.parquet": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+      "volume.parquet": "ab5c48548c4cf5f49c8b942fcd49b5f7f45e9a735fa665456fc2401d77ab50d3"
+    },
+    "sector_data_cache": {
+      "downloaded": "2026-08-08T09:44:10.766620+00:00",
+      "open.parquet": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+      "volume.parquet": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b"
+    },
+    "AAPL": {
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "requested": "2026-12-29T02:04:15.375530+00:00",
+      "received": "2026-12-29T02:04:17.231902+00:00",
+      "sha256": "221a81c10669d7a810d5ced67d05a99b87751a0ea497564b2c52ac51786ee0b6",
+      "first": "2015-11-03",
+      "last": "2026-12-23"
+    },
+    "MSFT": {
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "requested": "2026-12-29T02:04:18.250099+00:00",
+      "received": "2026-12-29T02:04:19.850159+00:00",
+      "sha256": "79ffac766dceefdf0106ec4152e1b7d401cb804c791cf99c05abe3f59dbf1ff4",
+      "first": "2020-12-02",
+      "last": "2026-12-15"
+    },
+    "CSCO": {
+      "url": "https://data.sec.gov/submissions/CIK0000858877.json",
+      "requested": "2026-12-29T02:04:20.855512+00:00",
+      "received": "2026-12-29T02:04:22.877241+00:00",
+      "sha256": "240e91e7c554571ecf71b98e7a52442e1eaf71c7ced08021a5228acf933ab228",
+      "first": "2020-11-17",
+      "last": "2026-12-22"
+    },
+    "ORCL": {
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "requested": "2026-12-29T02:04:23.881173+00:00",
+      "received": "2026-12-29T02:04:25.734452+00:00",
+      "sha256": "adaa18e843f9b1c902063816b07e7167392ecfe18b4551c04125ffb8a2525558",
+      "first": "2016-06-22",
+      "last": "2026-12-15"
+    },
+    "ADBE": {
+      "url": "https://data.sec.gov/submissions/CIK0000796343.json",
+      "requested": "2026-12-29T02:04:26.741490+00:00",
+      "received": "2026-12-29T02:04:27.930523+00:00",
+      "sha256": "d48c60129ad20206ea1c209be17515acb4a20d8d0aba78785dab8a0ae92215f5",
+      "first": "2018-07-19",
+      "last": "2026-12-17"
+    },
+    "NVDA": {
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "requested": "2026-12-29T02:04:28.945168+00:00",
+      "received": "2026-12-29T02:04:31.389355+00:00",
+      "sha256": "9a1463ce21ca9cd0275d89a329cdf2b4a4d9098b0c0131742235e2988592e18b",
+      "first": "2020-12-11",
+      "last": "2026-12-28"
+    },
+    "AMD": {
+      "url": "https://data.sec.gov/submissions/CIK0000002488.json",
+      "requested": "2026-12-29T02:04:32.391981+00:00",
+      "received": "2026-12-29T02:04:34.997253+00:00",
+      "sha256": "52cdbe2a661456d66d72c69bee5104e7ca19bf1317044cf8924f715686827874",
+      "first": "2018-03-19",
+      "last": "2026-12-17"
+    },
+    "CRM": {
+      "url": "https://data.sec.gov/submissions/CIK0001108524.json",
+      "requested": "2026-12-29T02:04:35.999489+00:00",
+      "received": "2026-12-29T02:04:37.653422+00:00",
+      "sha256": "b877bcd6a25031f98dff83209d46b49e273fb02a937992ac8b43df9d35b8dfba",
+      "first": "2023-08-31",
+      "last": "2026-12-23",
+      "excluded": "incomplete coverage"
+    }
+  },
+  "license": {
+    "SEC": "Public API metadata, https://www.sec.gov/about/developer-resources, no filing text redistributed",
+    "market": "Pinned institutional_backtest/{data_cache,sector_data_cache} yfinance research only. No raw redistribution."
+  },
+  "tests": {
+    "python -B -m unittest -v test_disclosures": "6 passed",
+    ".venv/bin/python -B -m pytest -p no:cacheprovider -q test_disclosures.py": "pytest 9.2.0, 6 passed, one anyio deprecation warning"
+  },
+  "generated": [
+    "evidence.json",
+    "candidate_ledger.json",
+    "manifest.json",
+    "WORKER_DONE.md"
+  ],
+  "sha256": {
+    "study.py": "25614ce719a53c82deb223e3cae67228beeeeeffbe89223d374ec4ace0fb6c09",
+    "test_disclosures.py": "01af4fdf80292eb95ad65f6833890be25a834f7a6a842bc181eca5d19252b7d4",
+    "preregistration.json": "d1c9c6ed4513eabf3ea9ee92ac74e7d5958cee5f5902d9b97973f18d8b89de15",
+    "candidate_ledger.json": "d1a9012f73ba3dd3f8ddfc54f7177b8052b7a42e7f78ed1b6c12a2289ccf268c",
+    "evidence.json": "2b0bfdb5d2d4aa6fdfe6f675527f0f906d08130eda016d6c8b6ccf64e2a014d4",
+    "README.md": "7063611aef2a4ae7d5e105f6943103ffc294cfd3aca9df78af01f5f1f90c9722"
+  }
+}

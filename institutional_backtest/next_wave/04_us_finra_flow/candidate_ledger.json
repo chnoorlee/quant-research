@@ -1,0 +1,29 @@
+{
+  "nonbaseline_trials": 1,
+  "historical_survivors": 0,
+  "alpha_found": false,
+  "status": "NO_LIVE_ALPHA_FOUND",
+  "candidates": [
+    {
+      "id": "w9_04_cnms_intermediation_v1",
+      "status": "rejected",
+      "scope": "research_only",
+      "results": "results.json",
+      "checks": {
+        "development": [
+          "coverage",
+          "sharpe",
+          "relative",
+          "stress",
+          "drawdown"
+        ],
+        "veto": [
+          "relative"
+        ]
+      },
+      "development_coverage": "19/48",
+      "veto_coverage": "36/36",
+      "inference": "blocked by development coverage; historical veto underperformed equal weight"
+    }
+  ]
+}

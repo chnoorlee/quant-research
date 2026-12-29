@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-12-29 02:02:34 UTC",
+  "attempts": 1,
+  "candidate_id": "w9_sec_cash_conversion_annual_v1",
+  "hypothesis": "Earnings with greater operating cash backing relative to assets are less dependent on transitory accruals and should outperform.",
+  "score": "(NetCashProvidedByUsedInOperatingActivities - NetIncomeLoss) / Assets; higher better. USD, common original 10-K accession, matched fiscal period end and 350-380 inclusive days with identical flow starts, FY, positive assets. Use latest period of each accession only, reject ambiguous values. Ignore amendments and comparative reprints.",
+  "availability": "First observed SPY session strictly after SEC filed date at close; if submissions available require matching accession, report date and filed, use later of filed and acceptance UTC date. If submissions unavailable allow filed + 7 calendar days then strictly next session. Newest period known, first vintage, maximum 550 days from period end.",
+  "universe": "First 12 config stocks in order excluding BRK-B, JPM (financials) from those 12, fixed 10, no replacements. Missing score excluded, minimum 6 per June. If <6 issuers obtained, data audit only.",
+  "history": "June last session closes 2013-2025 with July first session open to next July first open through July 2026, entirely recycled exploratory. Development entries 2013-19, validation 2020-22, confirmation 2023-25 veto only. No fitting.",
+  "portfolio": "Long only equal top ceil(n/3), ties ticker ascending, vs equal eligible. Adjusted open proxy, positive open and volume required on both boundaries for all eligible else invalidate year. Drifted weight L1 traded, initial purchases and final liquidation charged, one-way 0/10 (5 fee +5 slippage)/25/50 bp. Spearman IC annually.",
+  "decision": "Require complete 13 years and positive average annual net excess at 10bp and mean IC in each split; otherwise insufficient or reject. Immutable original gates still required, no promotion. BH m=1 and global Bonferroni >=43 if testing. No live use."
+}

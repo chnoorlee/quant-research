@@ -1,0 +1,40 @@
+{
+  "base": "1a26ee70f6a7866e1bdbb2c001c1b49b4829854d",
+  "tree": "24a045eb68552d09661285623218f1151d17f24c",
+  "role": "10_integration",
+  "returns": "SEALED",
+  "tests": {
+    "01": 14,
+    "02": 4,
+    "03": 7,
+    "06": 15,
+    "10": 18
+  },
+  "sha256": {
+    "GUIDE.md": "8da25542a5d6fdeaefe09aa006ca91fdbb2cc4556feb3dae596a423efc0c3a92",
+    "NEXT_REVIEW.md": "088943e4da9cbbb938b1d505fa1cd36041727a622cbf4db4a9a7ad5c06caabf6",
+    "README.md": "5a4a1fb13136673e96374e3b0c48458ecc87f6503421b3bee42e5539d8b763bd",
+    "REPORT.md": "29b79740f7078762861163a75b9c4edf838e3d780f231b673c42240b3b7c2e35",
+    "SOURCES.md": "7d1e656d74e2fd12eed443af4dd2d383dd12c640d27662c3cd4a8830e5292396",
+    "STATISTICS.md": "86dde141c4467d2862f083d503a122bca47003f39b291284aafa56f0a11bf99f",
+    "WORKER_DONE.md": "ef068cf163f70bb2c83ab7020f56793b08a50929d4e029bf31c5d03b04e97514",
+    "analytic.json": "79e1a14a4eb1bab8c4b00a1fa8be697bbe027dc454961813d6df7d43e3f9c9bc",
+    "calibration.json": "7c5441cd5c72e95800e5e6f31cbbc5ee04f2a27ce95cb105996fa6fcc67d3515",
+    "calibration_lock.json": "c091c5c75b1b63e57ba7cf7dd8d7f606177e03adfd56360c76141f69b59db200",
+    "design.json": "ad30d011686e84f5bab5665e7fab8527321ccaf284a68a68bc1a1e41bdd123e0",
+    "gate14.py": "b36803a1819cd87de18b36b54614fbe62792adb4069dbd2f6386d2327f580311",
+    "gaussian14.py": "386cd5422ef1b847970fe0ed0a67bc5a17b17dc51de49e9cb2d8be6b8e1ddb53",
+    "global_ledger.json": "906d0b69c8e02949950ff003c11be1bb4db8cd3f44658d77207e1f688197f7bf",
+    "initial_engine.json": "5d974bd2b1d855a950c291a210621cc6c13b4456886c80443c765fcd5512fa27",
+    "null_size14.py": "62a9f6e1020bb317688e0f3ddc36e9174016cb445185269c4b26089c4b83f4ab",
+    "peers.json": "660fbb66cb9dd969e62a9cabbe084a5b5bdb16f74a0f57f9170ce57722451c35",
+    "policy_receipts.json": "62623f7624bad3eb3bb8e961096dd449bf71f2a0118c9a865614d5b285734511",
+    "preregistration.json": "280e2b4ac0a402f5eee2ba483742541c2d0ba1a3ec16a19968379bc54d80d17e",
+    "public_scope.py": "63a1ed3eea66e2b92d01509d0bc923be6c3e753a7b0547c68390c3d168117c22",
+    "referee14.py": "c7c3a0d1091ea797e84b607c3df0ed00fdfa340dfbc1bfcb269e3b04aab435ca",
+    "run_checks.py": "d073944299c1ae5a8d7494bd6e86b1a4c4720ae3b33e393f4e1448fdf9206a10",
+    "stop.json": "65b45de475a569a84dcbdf98e5b7a41c6ae79b6c579419abb9c15326eac07c22",
+    "test_gate14.py": "bf985d861a38ab4ceef4d757871cfce1abc8fc5705568f613335bed7e99adae6",
+    "test_null14.py": "3b7ba8f3155b9b403f8dbb9ae841e0b8ec6b1be49b6212bff4202ddbedac8a70"
+  }
+}

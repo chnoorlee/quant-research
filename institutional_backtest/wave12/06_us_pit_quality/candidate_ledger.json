@@ -1,0 +1,15 @@
+{
+ "worker":"06_us_pit_quality",
+ "prior":50,
+ "new":0,
+ "nonbaseline_trials":0,
+ "candidates":[],
+ "scope":"independent metadata and governance audit, sibling registrations counted only by integrator",
+ "historical_survivors":0,
+ "verified_prospective_days":0,
+ "alpha_found":false,
+ "capital":0,
+ "status":"research_only",
+ "failed_controls":["test_relabel","test_reuse"],
+ "retest":"12 passed"
+}

@@ -1,0 +1,88 @@
+{
+  "as_of": "2026-12-29T05:20:40Z",
+  "packets": {
+    "01": {
+      "attempts": [
+        {
+          "id": "w12_sec_10k_filing_delay_change_v1",
+          "status": "registered",
+          "proposal_sha256": "3a0b15146ab9d88a887806238522cc38f1566bf98abd7906c2021080beca1ac3"
+        }
+      ],
+      "exclusions": []
+    },
+    "02": {
+      "attempts": [
+        {
+          "id": "W12_02_plan_flag",
+          "status": "registered",
+          "proposal_sha256": "7cbeb6cdc94e02ae1a59d525c53c0e652fcad73409b61e69697679a45e39d919"
+        },
+        {
+          "id": "W12_02_director_alignment",
+          "status": "registered",
+          "proposal_sha256": "7cbeb6cdc94e02ae1a59d525c53c0e652fcad73409b61e69697679a45e39d919"
+        }
+      ],
+      "exclusions": []
+    },
+    "03": {
+      "attempts": [
+        {
+          "id": "W12_03_utility_obligations_203_v1",
+          "status": "registered",
+          "proposal_sha256": "894df071cbe92495c8537369812755cf7cf115d17eb04f455c83219ca1d8da1c"
+        }
+      ],
+      "exclusions": []
+    },
+    "04": {
+      "attempts": [
+        {
+          "id": "w12_04_cot_cr4_unwind_v1",
+          "status": "registered",
+          "proposal_sha256": "a9727438f19d1e4f43de94096dc1969bf538a2bd61a9501fec6068d27e27cb4a"
+        }
+      ],
+      "exclusions": []
+    },
+    "05": {
+      "attempts": [
+        {
+          "id": "w12_05_cpi_energy_pass_v1",
+          "status": "registered",
+          "proposal_sha256": "951434f3572efdd3e702418901dc1bae28f989c64603e3e2b8409b641c93c4f3"
+        }
+      ],
+      "exclusions": []
+    },
+    "06": {
+      "attempts": [],
+      "exclusions": []
+    },
+    "07": {
+      "attempts": [],
+      "exclusions": []
+    },
+    "08": {
+      "attempts": [
+        {
+          "id": "cn12_cancel_only_completion_v1",
+          "status": "registered",
+          "proposal_sha256": "db9744eb3a66b0ba2133b07cfd1ff669f4e27c7df0c785662c5f3c1d83238576"
+        }
+      ],
+      "exclusions": []
+    },
+    "09": {
+      "attempts": [
+        {
+          "id": "CN12_FIRST_CANCEL_BUYBACK",
+          "status": "registered",
+          "proposal_sha256": "7896ecd68d8754e48ba9ba471b78bfc0e6cd7bfeb9a1e0dcad4a92eb5901d70b"
+        }
+      ],
+      "exclusions": []
+    }
+  }
+}

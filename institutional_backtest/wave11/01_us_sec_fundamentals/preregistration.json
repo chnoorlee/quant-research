@@ -1,0 +1,6 @@
+{
+ "scope":"Offline synthetic-only infrastructure. 0 new candidates. No vendor data or access.",
+ "inputs":"Monthly CIZ or legacy, independent event reconciliation, CCM intervals with knowledge time, archived original USD annual filing and revisions, optional current Compustat diagnostic only",
+ "gate":"Every input row accounted for. Reject ambiguous security-month, link, missing or unverified exit, stock swap, late or restated financials, missing provenance, invalid schema. Any rejection blocks batch. Never infer investability or prospective evidence.",
+ "checks":"Synthetic positive and negative tests, local integrity replay, explicit re-review. No network, licensed inputs or credentials."
+}

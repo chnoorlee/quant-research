@@ -1,0 +1,1701 @@
+{
+  "id": "W16_OSAP_SOURCE_DIVERSIFICATION",
+  "director_graph": "2c3e5a73f85a14419eb967ac6b0b4fcab93be205a6bafd50200b17ce43dadcfe",
+  "engine_matched": true,
+  "reviewer_partition": {
+    "only_director": {
+      "AdExp": [
+        "Chan et al. 2001. Different documented endpoints within study, 1996 and 1995. Advertising horizon not reconciled"
+      ],
+      "AnalystValue": [
+        "Frankel and Lee. Issue predates documented acceptance, Wave15 publication quarantine"
+      ],
+      "BM": [
+        "journal_not_identified"
+      ],
+      "FEPS": [
+        "journal_not_identified"
+      ],
+      "LRreversal": [
+        "De Bondt and Thaler. Different study endpoints, 1982 and 1980. Horizon reconciliation outstanding"
+      ],
+      "MRreversal": [
+        "De Bondt and Thaler. Different study endpoints, 1982 and 1980. Horizon reconciliation outstanding"
+      ],
+      "OrderBacklogChg": [
+        "journal_not_identified"
+      ],
+      "PredictedFE": [
+        "Frankel and Lee. Issue predates documented acceptance, Wave15 publication quarantine"
+      ],
+      "RD": [
+        "Chan et al. 2001. Different documented endpoints within study, 1996 and 1995. Advertising horizon not reconciled"
+      ]
+    },
+    "review_N": 129,
+    "review_G": 77,
+    "common_pairs": 105,
+    "director_only_pairs": [
+      [
+        "AM",
+        "Leverage"
+      ],
+      [
+        "AbnormalAccruals",
+        "AccrualsBM"
+      ],
+      [
+        "Accruals",
+        "AccrualsBM"
+      ],
+      [
+        "AccrualsBM",
+        "DelCOA"
+      ],
+      [
+        "AccrualsBM",
+        "DelCOL"
+      ],
+      [
+        "AccrualsBM",
+        "DelEqu"
+      ],
+      [
+        "AccrualsBM",
+        "DelFINL"
+      ],
+      [
+        "AccrualsBM",
+        "DelLTI"
+      ],
+      [
+        "AccrualsBM",
+        "DelNetFin"
+      ],
+      [
+        "AccrualsBM",
+        "TotalAccruals"
+      ],
+      [
+        "BMdec",
+        "Leverage"
+      ],
+      [
+        "BookLeverage",
+        "Leverage"
+      ],
+      [
+        "ChInv",
+        "ChInvIA"
+      ],
+      [
+        "ChInv",
+        "GrSaleToGrInv"
+      ],
+      [
+        "ChInv",
+        "GrSaleToGrOverhead"
+      ],
+      [
+        "ChangeInRecommendation",
+        "ConsRecomm"
+      ],
+      [
+        "ChangeInRecommendation",
+        "DownRecomm"
+      ],
+      [
+        "ChangeInRecommendation",
+        "UpRecomm"
+      ],
+      [
+        "CompEquIss",
+        "DebtIssuance"
+      ],
+      [
+        "CompEquIss",
+        "NetDebtFinance"
+      ],
+      [
+        "CompEquIss",
+        "NetEquityFinance"
+      ],
+      [
+        "CompEquIss",
+        "XFIN"
+      ],
+      [
+        "DebtIssuance",
+        "IntanBM"
+      ],
+      [
+        "DebtIssuance",
+        "IntanCFP"
+      ],
+      [
+        "DebtIssuance",
+        "IntanEP"
+      ],
+      [
+        "DebtIssuance",
+        "IntanSP"
+      ],
+      [
+        "DebtIssuance",
+        "NetDebtFinance"
+      ],
+      [
+        "DebtIssuance",
+        "NetEquityFinance"
+      ],
+      [
+        "DebtIssuance",
+        "ShareIss5Y"
+      ],
+      [
+        "DebtIssuance",
+        "XFIN"
+      ],
+      [
+        "IO_ShortInterest",
+        "ShortInterest"
+      ],
+      [
+        "IntanBM",
+        "NetDebtFinance"
+      ],
+      [
+        "IntanBM",
+        "NetEquityFinance"
+      ],
+      [
+        "IntanBM",
+        "XFIN"
+      ],
+      [
+        "IntanCFP",
+        "NetDebtFinance"
+      ],
+      [
+        "IntanCFP",
+        "NetEquityFinance"
+      ],
+      [
+        "IntanCFP",
+        "XFIN"
+      ],
+      [
+        "IntanEP",
+        "NetDebtFinance"
+      ],
+      [
+        "IntanEP",
+        "NetEquityFinance"
+      ],
+      [
+        "IntanEP",
+        "XFIN"
+      ],
+      [
+        "IntanSP",
+        "NetDebtFinance"
+      ],
+      [
+        "IntanSP",
+        "NetEquityFinance"
+      ],
+      [
+        "IntanSP",
+        "XFIN"
+      ],
+      [
+        "Mom12m",
+        "Mom6mJunk"
+      ],
+      [
+        "Mom12m",
+        "MomVol"
+      ],
+      [
+        "Mom6m",
+        "Mom6mJunk"
+      ],
+      [
+        "Mom6m",
+        "MomVol"
+      ],
+      [
+        "Mom6mJunk",
+        "MomVol"
+      ],
+      [
+        "NetDebtFinance",
+        "ShareIss5Y"
+      ],
+      [
+        "NetEquityFinance",
+        "ShareIss5Y"
+      ],
+      [
+        "ShareIss5Y",
+        "XFIN"
+      ]
+    ],
+    "review_only_pairs": [
+      [
+        "CF",
+        "cfp"
+      ],
+      [
+        "CoskewACX",
+        "Coskewness"
+      ],
+      [
+        "MeanRankRevGrowth",
+        "cfp"
+      ],
+      [
+        "NOA",
+        "dNoa"
+      ]
+    ],
+    "scope": "Restricted co-membership after closure. No new graph or weights adopted.",
+    "excluded_detail": {
+      "AdExp": {
+        "authors": "Chan, Lakonishok and Sougiannis",
+        "publication_proxy": 2001,
+        "sample_year": 1996,
+        "journal": "JF",
+        "category": "R&D",
+        "definition_digest": "1bd4272851824b650320158f93f4601a338371bf4852f08596c9522fbe83d852",
+        "component": [
+          "AdExp",
+          "RD"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/152",
+        "review_weight": null
+      },
+      "AnalystValue": {
+        "authors": "Frankel and Lee",
+        "publication_proxy": 1998,
+        "sample_year": 1993,
+        "journal": "JAE",
+        "category": "valuation",
+        "definition_digest": "672c978947769c5ea9e65c2ae798194d30ead3c9bd74e56032e9d322f050d514",
+        "component": [
+          "AnalystValue",
+          "PredictedFE"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/152",
+        "review_weight": null
+      },
+      "BM": {
+        "authors": "Stattman",
+        "publication_proxy": 1980,
+        "sample_year": 1976,
+        "journal": "Other",
+        "category": "valuation",
+        "definition_digest": "b2c6cdc03b6c53ce61aa2aecfbdd7ce8f2b52556ac5531a9828997a3a93e814a",
+        "component": [
+          "AM",
+          "BM",
+          "BMdec",
+          "BookLeverage",
+          "Leverage"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/380",
+        "review_weight": null
+      },
+      "FEPS": {
+        "authors": "Cen, Wei, and Zhang",
+        "publication_proxy": 2006,
+        "sample_year": 2002,
+        "journal": "WP",
+        "category": "profitability",
+        "definition_digest": "6e945f954022ce713e6cb329163580a0542999fd4a6171e98cc39859967511fa",
+        "component": [
+          "FEPS"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/76",
+        "review_weight": null
+      },
+      "LRreversal": {
+        "authors": "De Bondt and Thaler",
+        "publication_proxy": 1985,
+        "sample_year": 1982,
+        "journal": "JF",
+        "category": "long term reversal",
+        "definition_digest": "a20c3b2ce6ece6c11004844a85a08bafbe1a39c363442284ff27953a451e947d",
+        "component": [
+          "LRreversal",
+          "MRreversal"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/152",
+        "review_weight": null
+      },
+      "MRreversal": {
+        "authors": "De Bondt and Thaler",
+        "publication_proxy": 1985,
+        "sample_year": 1980,
+        "journal": "JF",
+        "category": "long term reversal",
+        "definition_digest": "535b3f066afec39f8c90e194273cd2140a9c6e5361c53d9054fbc0b3939672c3",
+        "component": [
+          "LRreversal",
+          "MRreversal"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/152",
+        "review_weight": null
+      },
+      "OrderBacklogChg": {
+        "authors": "Baik and Ahn",
+        "publication_proxy": 2007,
+        "sample_year": 1999,
+        "journal": "Other",
+        "category": "accruals",
+        "definition_digest": "bfea304968b048e2256bd9138d16a890d094a2978cc4144e3332abfaa69b477e",
+        "component": [
+          "OrderBacklogChg"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/76",
+        "review_weight": null
+      },
+      "PredictedFE": {
+        "authors": "Frankel and Lee",
+        "publication_proxy": 1998,
+        "sample_year": 1993,
+        "journal": "JAE",
+        "category": "earnings forecast",
+        "definition_digest": "dd8cad406e5b2d10fde74e3ad6981ad44cc20da41bde184bccc8844da212f573",
+        "component": [
+          "AnalystValue",
+          "PredictedFE"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/152",
+        "review_weight": null
+      },
+      "RD": {
+        "authors": "Chan, Lakonishok and Sougiannis",
+        "publication_proxy": 2001,
+        "sample_year": 1995,
+        "journal": "JF",
+        "category": "R&D",
+        "definition_digest": "2b40a2f924fa6f5ec286690c6804fa74576dceea6a21ad0c9ed08ef36ff9b569",
+        "component": [
+          "AdExp",
+          "RD"
+        ],
+        "column_weight": "1/138",
+        "group_weight": "1/152",
+        "review_weight": null
+      }
+    },
+    "common_weight_crosswalk": {
+      "AM": {
+        "director": [
+          "1/138",
+          "1/380"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "AbnormalAccruals": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "Accruals": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "AccrualsBM": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "Activism1": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "Activism2": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "AgeIPO": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "AnalystRevision": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "AnnouncementReturn": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "BMdec": {
+        "director": [
+          "1/138",
+          "1/380"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "BPEBM": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "Beta": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "BetaLiquidityPS": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "BidAskSpread": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "BookLeverage": {
+        "director": [
+          "1/138",
+          "1/380"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "CF": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "ChForecastAccrual": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ChInv": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ChInvIA": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "ChangeInRecommendation": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "CompEquIss": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/462"
+        ]
+      },
+      "ConsRecomm": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "CoskewACX": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "Coskewness": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "CredRatDG": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "DebtIssuance": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "DelBreadth": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "DelCOA": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "DelCOL": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "DelEqu": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "DelFINL": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "DelLTI": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "DelNetFin": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "DivInit": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "DivOmit": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "DivYieldST": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "DolVol": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "DownRecomm": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "EBM": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "EP": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "EarnSupBig": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "EarningsSurprise": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "EquityDuration": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ExchSwitch": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ExclExp": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "FR": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "FirmAge": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "FirmAgeMom": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ForecastDispersion": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "Governance": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "GrLTNOA": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "GrSaleToGrInv": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "GrSaleToGrOverhead": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "Herf": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "HerfAsset": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "HerfBE": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "High52": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "IO_ShortInterest": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "IdioVol3F": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "IdioVolAHT": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "Illiquidity": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "IndIPO": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "IndMom": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "IndRetBig": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "IntanBM": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/462"
+        ]
+      },
+      "IntanCFP": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/462"
+        ]
+      },
+      "IntanEP": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/462"
+        ]
+      },
+      "IntanSP": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/462"
+        ]
+      },
+      "Investment": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "Leverage": {
+        "director": [
+          "1/138",
+          "1/380"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "MS": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "MeanRankRevGrowth": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "Mom12m": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "Mom6m": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "Mom6mJunk": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "MomRev": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "MomVol": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "NOA": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "NetDebtFinance": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "NetDebtPrice": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "NetEquityFinance": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "NetPayoutYield": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "OScore": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "OperProf": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "OrderBacklog": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "PS": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "PayoutYield": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "Price": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "PriceDelayRsq": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "PriceDelaySlope": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "PriceDelayTstat": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "ProbInformedTrading": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "RDIPO": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "REV6": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "RIO_Disp": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "RIO_MB": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "RIO_Turnover": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "RIO_Volatility": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "RealizedVol": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "RevenueSurprise": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "RoE": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "SP": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "STreversal": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ShareIss5Y": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/462"
+        ]
+      },
+      "ShareRepurchase": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ShareVol": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "ShortInterest": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "Size": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "Spinoff": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "SurpriseRD": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "Tax": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "TotalAccruals": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/693"
+        ]
+      },
+      "UpRecomm": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "VarCF": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "VolMkt": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "VolSD": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "VolumeTrend": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "XFIN": {
+        "director": [
+          "1/138",
+          "1/760"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "betaVIX": {
+        "director": [
+          "1/138",
+          "1/304"
+        ],
+        "review": [
+          "1/129",
+          "1/308"
+        ]
+      },
+      "cfp": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "dNoa": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "fgr5yrLag": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "grcapx": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "grcapx3y": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "sfe": {
+        "director": [
+          "1/138",
+          "1/76"
+        ],
+        "review": [
+          "1/129",
+          "1/77"
+        ]
+      },
+      "std_turn": {
+        "director": [
+          "1/138",
+          "1/152"
+        ],
+        "review": [
+          "1/129",
+          "1/154"
+        ]
+      },
+      "zerotrade12M": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "zerotrade1M": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      },
+      "zerotrade6M": {
+        "director": [
+          "1/138",
+          "1/228"
+        ],
+        "review": [
+          "1/129",
+          "1/231"
+        ]
+      }
+    }
+  },
+  "prior_machine_overlap_months": 204,
+  "audit_subperiod_overlap_months": 120,
+  "rights_independently_cleared": false,
+  "disposition": "STOP_PRIOR_FULL_MACHINE_QC",
+  "additional_veto": "IDENTITY_AND_HORIZON_DISAGREEMENT",
+  "permission": false,
+  "empirical_tests": 0
+}

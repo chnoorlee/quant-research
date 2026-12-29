@@ -1,0 +1,1 @@
+{"role":"06_public_data_viability","prior":58,"prior_floor":59,"new_trials":0,"nonbaseline_trials":0,"candidates":[],"diagnostics":["four_auction_reconciliations","published_aggregate_metadata"],"first_term_mismatches":3,"first_test_failures":["test_open_label_only","test_no_repeated_window"],"capital":0,"alpha_found":false,"status":"research_only","verified_days":0}

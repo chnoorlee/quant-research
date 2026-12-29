@@ -1,0 +1,10 @@
+{
+ "id":"CN12_SOURCE_GATE", "utc_host":"2026-12-29T05:16:52Z",
+ "scope":"One infrastructure diagnostic, zero alpha trials, no return reads. Official public metadata and rules only. No scraping, trading, paid data or credentials.",
+ "hypothesis":"Explicit permissible research and complete evidence together permit historical stock replay. Trading rules alone cannot identify allocation.",
+ "sample":"XSHG XSHE XBSE, target all then-listed A shares including exits, 2025-01-01..2025-12-31. One official quote/index or history route, use policy and rule/exit route per venue. Descriptive, no statistical inference.",
+ "decision":"For each venue require explicit permission and 100% verifiable security-session coverage: calendar, PIT identities including exits, raw open, dated rules/limits/status, rights & terminal cash flows, settlement inventory, effective costs, order-specific auction evidence and independent source. Missing denominator blocks, cannot infer zero return. Index and current lists excluded.",
+ "timing":"Member and signal inputs strictly before close. Date-only releases next session earliest. Next actual opening only, no implicit roll, no shorts, T+1. Late corrections never backfill.",
+ "cost":"Require date/venue-specific commission with minimum, transfer, seller stamp and impact. Stress additional 0/10/25/50bp. No estimated return when missing.",
+ "baseline":"Wave11 synthetic checks only. No new candidate, no optimization. Frozen BH/Bonferroni, dual engine and >=252 prospective gates unchanged."
+}

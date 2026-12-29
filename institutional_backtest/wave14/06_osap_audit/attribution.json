@@ -1,0 +1,29 @@
+{
+  "card": {
+    "source": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/main/README.md",
+    "host_utc": "2026-12-29T06:00:07.095728+00:00",
+    "status": 200,
+    "commit": "ad1dfba5a6d80c4ce53ce6b8127f5a949dda1e40",
+    "bytes": 25179,
+    "sha256": "a71b0f6fbe4259b4c0b1e77fe3a61a043ebd5ecb5d276c20d3f30cf92142a146",
+    "cc_by_4": true,
+    "exact_file": true,
+    "tag": true,
+    "author_credit": true,
+    "data_license_sentence": true,
+    "license_link": true,
+    "explicit_release": true,
+    "publication": true
+  },
+  "pointer": {
+    "source": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/main/Portfolios/Full%20Sets%20OP/PredictorLSretWide.parquet",
+    "host_utc": "2026-12-29T06:00:10.809408+00:00",
+    "status": 200,
+    "commit": "ad1dfba5a6d80c4ce53ce6b8127f5a949dda1e40",
+    "bytes": 132,
+    "sha256": "1fc84af88c99308008cadc21135aaf95812e88425e7bda7e2a8bb6df0fdcb6e6",
+    "oid": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+    "size": 1439671,
+    "matches": true
+  }
+}

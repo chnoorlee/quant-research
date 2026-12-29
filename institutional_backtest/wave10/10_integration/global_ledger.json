@@ -1,0 +1,249 @@
+{
+  "prior": 49,
+  "new": 1,
+  "total": 50,
+  "historical_survivors": 0,
+  "verified_prospective_days": 0,
+  "alpha_found": false,
+  "capital": 0,
+  "status": "research_only",
+  "entries": [
+    {
+      "role": "01_us_sec_fundamentals",
+      "kind": "replication",
+      "record": {
+        "prior_trials": 49,
+        "new_candidates": 0,
+        "historical_survivors": 0,
+        "prospective_days": 0,
+        "research_only": true,
+        "alpha_found": false,
+        "candidates": [],
+        "replications": [
+          {
+            "replication_of": "w9_sec_cash_conversion_annual_v1",
+            "original_status": "rejected",
+            "status": "data_blocked",
+            "returns": null,
+            "reason": "2014 coverage below 80%; all cohorts lack complete original chain, listing links and exit returns",
+            "evidence": [
+              "round_b.json",
+              "audit.json"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "role": "02_us_ownership",
+      "kind": "replication",
+      "record": {
+        "prior_trials": 49,
+        "nonbaseline_trials": 0,
+        "historical_survivors": 0,
+        "alpha_found": false,
+        "candidates": [],
+        "replications": [
+          {
+            "id": "W10_02_2025_coverage",
+            "parent": "W9_02_form4_retention_v1",
+            "status": "DATA_BLOCKED",
+            "reason": "15 of 30 required candidate issuers, unverified public dissemination, PIT and delisting coverage missing",
+            "performance": null,
+            "research_only": true,
+            "results": "results.json"
+          }
+        ]
+      }
+    },
+    {
+      "role": "03_us_disclosure_events",
+      "kind": "replication",
+      "record": {
+        "prior_trials": 49,
+        "new_candidates": 0,
+        "candidates": [],
+        "historical_survivors": 0,
+        "alpha_found": false,
+        "prospective_days": 0,
+        "status": "NO_LIVE_ALPHA_FOUND",
+        "replications": [
+          {
+            "id": "W10_03_replication",
+            "parent": "W9_03_SEC202_attention_v1",
+            "recent": "blocked JPM BAC short coverage",
+            "extended": "rejected",
+            "reason": "24 dates <30, primary negative, adjusted p=1",
+            "evidence": [
+              "round_b.json",
+              "round_c.json"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "role": "04_us_finra_flow",
+      "kind": "new",
+      "record": {
+        "prior_trials": 49,
+        "nonbaseline_trials": 1,
+        "historical_survivors": 0,
+        "alpha_found": false,
+        "status": "NO_LIVE_ALPHA_FOUND",
+        "candidates": [
+          {
+            "id": "w10_04_cnms_close_lag1",
+            "parent": "w9_04_cnms_intermediation_v1",
+            "status": "data_blocked",
+            "scope": "research_only",
+            "results": "evidence.json",
+            "eligible_months": 0,
+            "required_months": 4,
+            "performance": null,
+            "reason": "No contemporaneous monthly receipts or independent timestamp anchors. Controls excluded."
+          }
+        ]
+      }
+    },
+    {
+      "role": "05_us_eia_events",
+      "kind": "replication",
+      "record": {
+        "nonbaseline_count": 0,
+        "new_nonbaseline_count": 0,
+        "candidates": [],
+        "historical_survivors": 0,
+        "alpha_found": false,
+        "research_only": true,
+        "replications": [
+          {
+            "id": "w9_05_wpsr_draw_v1",
+            "scope": "2025 all four quarters",
+            "status": "DATA_BLOCKED",
+            "issues": 53,
+            "first_prints_verified": 0,
+            "effective_n": 37.159592393884914,
+            "performance": null,
+            "blockers": [
+              "no authenticated first prints or corrections chain",
+              "effective n below 40"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "role": "06_us_pit_quality",
+      "kind": "diagnostic",
+      "record": {
+        "prior_global_trials": 49,
+        "prior_survivors": 0,
+        "nonbaseline_trials": 0,
+        "candidates": [],
+        "audit_id": "W10_06_integrity",
+        "status": "research_only",
+        "admitted": 0,
+        "verified_prospective_days": 0,
+        "alpha_found": false,
+        "failures": [
+          "test_cost_rewrite",
+          "test_placeholder"
+        ],
+        "resolution": "retested and fixed, see REVIEW.md"
+      }
+    },
+    {
+      "role": "07_cn_market_adapter",
+      "kind": "diagnostic",
+      "record": {
+        "prior_attempts": 49,
+        "prior_survivors": 0,
+        "candidates": [],
+        "nonbaseline_count": 0,
+        "research_only": true,
+        "alpha_found": false,
+        "status": "NO_LIVE_ALPHA_FOUND",
+        "diagnostics": [
+          {
+            "id": "CN10_STATUS",
+            "retrospective": "6/6",
+            "execution": "blocked 0/6",
+            "performance": null,
+            "tests": [
+              "9/10 reused allocation failure",
+              "10/10 after repair"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "role": "08_cn_disclosure",
+      "kind": "replication",
+      "record": {
+        "worker": "08_cn_disclosure",
+        "nonbaseline_count": 0,
+        "candidates": [],
+        "historical_survivors": 0,
+        "alpha_found": false,
+        "replications": [
+          {
+            "candidate_id": "cn08_cash_backed_growth_v1",
+            "scope": "metadata_only",
+            "status": "BLOCKED_PIT",
+            "attempted": 12,
+            "identity_verified": 12,
+            "verified_release": 0,
+            "performance": null,
+            "rejections": "audit.json",
+            "failed_probes": "REVIEW.md"
+          }
+        ]
+      }
+    },
+    {
+      "role": "09_cn_market_mechanism",
+      "kind": "replication",
+      "record": {
+        "batch": "wave10_cn09",
+        "nonbaseline_attempts": 0,
+        "new_candidates": 0,
+        "candidates": [],
+        "replications": [
+          {
+            "candidate_id": "CN09_SSE_CAPPED_CLOSE_V1",
+            "status": "data_blocked",
+            "attempts": [
+              "qq_yahoo",
+              "sina_qq",
+              "sohu_qq_stability"
+            ],
+            "rejected_windows": 3,
+            "complete_paths": 0,
+            "returns": null,
+            "p_value": null
+          }
+        ],
+        "historical_survivors": 0,
+        "prospective_days": 0,
+        "alpha_found": false,
+        "release": "research_only"
+      }
+    }
+  ],
+  "disclosure_recheck": {
+    "events": 28,
+    "dates": 24,
+    "primary_bp": -65.82355199836661,
+    "p": 0.9332874113580625,
+    "bh_and_bonferroni": [
+      0.9332874113580625,
+      1
+    ],
+    "sensitivity_51": [
+      0.9332874113580625,
+      1
+    ]
+  }
+}

@@ -1,0 +1,3166 @@
+{
+ "G": 77,
+ "N": 129,
+ "baseline_effective_columns": 129,
+ "baseline_effective_groups": 47.95677233429395,
+ "edges": [
+  [
+   "AM",
+   "BMdec",
+   [
+    "author_year_journal",
+    "doi_family_lead"
+   ]
+  ],
+  [
+   "AM",
+   "BookLeverage",
+   [
+    "author_year_journal",
+    "doi_family_lead"
+   ]
+  ],
+  [
+   "AbnormalAccruals",
+   "Accruals",
+   [
+    "mechanism:accrual-persistence"
+   ]
+  ],
+  [
+   "AbnormalAccruals",
+   "TotalAccruals",
+   [
+    "mechanism:accrual-persistence"
+   ]
+  ],
+  [
+   "Accruals",
+   "TotalAccruals",
+   [
+    "mechanism:accrual-persistence"
+   ]
+  ],
+  [
+   "Activism1",
+   "Activism2",
+   [
+    "author_year_journal",
+    "doi_family_lead"
+   ]
+  ],
+  [
+   "AgeIPO",
+   "IndIPO",
+   [
+    "author_year_journal",
+    "doi_family_lead",
+    "mechanism:ipo-age-indicator"
+   ]
+  ],
+  [
+   "AnalystRevision",
+   "REV6",
+   [
+    "mechanism:analyst-eps-revisions"
+   ]
+  ],
+  [
+   "AnnouncementReturn",
+   "REV6",
+   [
+    "author_year_journal",
+    "doi_family_lead"
+   ]
+  ],
+  [
+   "BMdec",
+   "BookLeverage",
+   [
+    "author_year_journal",
+    "doi_family_lead"
+   ]
+  ],
+  [
+   "BPEBM",
+   "EBM",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "BPEBM",
+   "NetDebtPrice",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CF",
+   "MeanRankRevGrowth",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CF",
+   "cfp",
+   [
+    "mechanism:cash-flow-price"
+   ]
+  ],
+  [
+   "ChInvIA",
+   "GrSaleToGrInv",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "ChInvIA",
+   "GrSaleToGrOverhead",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CompEquIss",
+   "IntanBM",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CompEquIss",
+   "IntanCFP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CompEquIss",
+   "IntanEP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CompEquIss",
+   "IntanSP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CompEquIss",
+   "ShareIss5Y",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "ConsRecomm",
+   "DownRecomm",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "ConsRecomm",
+   "UpRecomm",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "CoskewACX",
+   "Coskewness",
+   [
+    "mechanism:coskewness"
+   ]
+  ],
+  [
+   "DelCOA",
+   "DelCOL",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOA",
+   "DelEqu",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOA",
+   "DelFINL",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOA",
+   "DelLTI",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOA",
+   "DelNetFin",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOA",
+   "TotalAccruals",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOL",
+   "DelEqu",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOL",
+   "DelFINL",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOL",
+   "DelLTI",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOL",
+   "DelNetFin",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelCOL",
+   "TotalAccruals",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelEqu",
+   "DelFINL",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelEqu",
+   "DelLTI",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelEqu",
+   "DelNetFin",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelEqu",
+   "TotalAccruals",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelFINL",
+   "DelLTI",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelFINL",
+   "DelNetFin",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelFINL",
+   "TotalAccruals",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelLTI",
+   "DelNetFin",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelLTI",
+   "TotalAccruals",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DelNetFin",
+   "TotalAccruals",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DivInit",
+   "DivOmit",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "DownRecomm",
+   "UpRecomm",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "EBM",
+   "NetDebtPrice",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "EarnSupBig",
+   "IndRetBig",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "GrSaleToGrInv",
+   "GrSaleToGrOverhead",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "Herf",
+   "HerfAsset",
+   [
+    "author_year_journal",
+    "mechanism:industry-concentration-denominators"
+   ]
+  ],
+  [
+   "Herf",
+   "HerfBE",
+   [
+    "author_year_journal",
+    "mechanism:industry-concentration-denominators"
+   ]
+  ],
+  [
+   "HerfAsset",
+   "HerfBE",
+   [
+    "author_year_journal",
+    "mechanism:industry-concentration-denominators"
+   ]
+  ],
+  [
+   "IdioVol3F",
+   "IdioVolAHT",
+   [
+    "mechanism:residual-volatility"
+   ]
+  ],
+  [
+   "IdioVol3F",
+   "RealizedVol",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IdioVol3F",
+   "betaVIX",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanBM",
+   "IntanCFP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanBM",
+   "IntanEP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanBM",
+   "IntanSP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanBM",
+   "ShareIss5Y",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanCFP",
+   "IntanEP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanCFP",
+   "IntanSP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanCFP",
+   "ShareIss5Y",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanEP",
+   "IntanSP",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanEP",
+   "ShareIss5Y",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "IntanSP",
+   "ShareIss5Y",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "Mom12m",
+   "Mom6m",
+   [
+    "author_year_journal",
+    "mechanism:momentum-horizons"
+   ]
+  ],
+  [
+   "NOA",
+   "dNoa",
+   [
+    "author_year_journal",
+    "mechanism:net-operating-assets-level-change"
+   ]
+  ],
+  [
+   "NetDebtFinance",
+   "NetEquityFinance",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "NetDebtFinance",
+   "XFIN",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "NetEquityFinance",
+   "XFIN",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "NetPayoutYield",
+   "PayoutYield",
+   [
+    "author_year_journal",
+    "mechanism:payout-yield-variants"
+   ]
+  ],
+  [
+   "PriceDelayRsq",
+   "PriceDelaySlope",
+   [
+    "author_year_journal",
+    "mechanism:price-delay-estimators"
+   ]
+  ],
+  [
+   "PriceDelayRsq",
+   "PriceDelayTstat",
+   [
+    "author_year_journal",
+    "mechanism:price-delay-estimators"
+   ]
+  ],
+  [
+   "PriceDelaySlope",
+   "PriceDelayTstat",
+   [
+    "author_year_journal",
+    "mechanism:price-delay-estimators"
+   ]
+  ],
+  [
+   "RIO_Disp",
+   "RIO_MB",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RIO_Disp",
+   "RIO_Turnover",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RIO_Disp",
+   "RIO_Volatility",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RIO_MB",
+   "RIO_Turnover",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RIO_MB",
+   "RIO_Volatility",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RIO_Turnover",
+   "RIO_Volatility",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RealizedVol",
+   "betaVIX",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RoE",
+   "VarCF",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RoE",
+   "VolMkt",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "RoE",
+   "VolumeTrend",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "VarCF",
+   "VolMkt",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "VarCF",
+   "VolumeTrend",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "VolMkt",
+   "VolumeTrend",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "VolSD",
+   "std_turn",
+   [
+    "author_year_journal"
+   ]
+  ],
+  [
+   "grcapx",
+   "grcapx3y",
+   [
+    "author_year_journal",
+    "mechanism:capital-expenditure-growth-horizons"
+   ]
+  ],
+  [
+   "zerotrade12M",
+   "zerotrade1M",
+   [
+    "author_year_journal",
+    "mechanism:zero-trade-horizons"
+   ]
+  ],
+  [
+   "zerotrade12M",
+   "zerotrade6M",
+   [
+    "author_year_journal",
+    "mechanism:zero-trade-horizons"
+   ]
+  ],
+  [
+   "zerotrade1M",
+   "zerotrade6M",
+   [
+    "author_year_journal",
+    "mechanism:zero-trade-horizons"
+   ]
+  ]
+ ],
+ "excluded": {
+  "AOP": [
+   "Frankel and Lee. Issue predates documented acceptance, Wave15 publication quarantine"
+  ],
+  "AdExp": [
+   "Chan et al. 2001. Different documented endpoints within study, 1996 and 1995. Advertising horizon not reconciled"
+  ],
+  "AnalystValue": [
+   "Frankel and Lee. Issue predates documented acceptance, Wave15 publication quarantine"
+  ],
+  "AssetGrowth": [
+   "year_after_2007"
+  ],
+  "BM": [
+   "journal_not_identified"
+  ],
+  "BetaFP": [
+   "year_after_2007"
+  ],
+  "BetaTailRisk": [
+   "year_after_2007"
+  ],
+  "BrandInvest": [
+   "year_after_2007"
+  ],
+  "CBOperProf": [
+   "year_after_2007"
+  ],
+  "CPVolSpread": [
+   "year_after_2007"
+  ],
+  "Cash": [
+   "year_after_2007"
+  ],
+  "CashProd": [
+   "year_after_2007",
+   "journal_not_identified"
+  ],
+  "ChAssetTurnover": [
+   "year_after_2007"
+  ],
+  "ChEQ": [
+   "year_after_2007"
+  ],
+  "ChNAnalyst": [
+   "year_after_2007"
+  ],
+  "ChNNCOA": [
+   "year_after_2007"
+  ],
+  "ChNWC": [
+   "year_after_2007"
+  ],
+  "ChTax": [
+   "year_after_2007"
+  ],
+  "CitationsRD": [
+   "year_after_2007"
+  ],
+  "CompositeDebtIssuance": [
+   "year_after_2007"
+  ],
+  "ConvDebt": [
+   "year_after_2007"
+  ],
+  "CustomerMomentum": [
+   "year_after_2007"
+  ],
+  "DelDRC": [
+   "year_after_2007"
+  ],
+  "DivSeason": [
+   "year_after_2007"
+  ],
+  "EarningsConsistency": [
+   "year_after_2007"
+  ],
+  "EarningsForecastDisparity": [
+   "year_after_2007"
+  ],
+  "EarningsStreak": [
+   "year_after_2007"
+  ],
+  "EntMult": [
+   "year_after_2007"
+  ],
+  "FEPS": [
+   "journal_not_identified"
+  ],
+  "Frontier": [
+   "year_after_2007"
+  ],
+  "GP": [
+   "year_after_2007"
+  ],
+  "GrAdExp": [
+   "year_after_2007"
+  ],
+  "IntMom": [
+   "year_after_2007"
+  ],
+  "InvGrowth": [
+   "year_after_2007"
+  ],
+  "InvestPPEInv": [
+   "year_after_2007"
+  ],
+  "LRreversal": [
+   "De Bondt and Thaler. Different study endpoints, 1982 and 1980. Horizon reconciliation outstanding"
+  ],
+  "MRreversal": [
+   "De Bondt and Thaler. Different study endpoints, 1982 and 1980. Horizon reconciliation outstanding"
+  ],
+  "MaxRet": [
+   "year_after_2007"
+  ],
+  "Mom12mOffSeason": [
+   "year_after_2007"
+  ],
+  "MomOffSeason": [
+   "year_after_2007"
+  ],
+  "MomOffSeason06YrPlus": [
+   "year_after_2007"
+  ],
+  "MomOffSeason11YrPlus": [
+   "year_after_2007"
+  ],
+  "MomOffSeason16YrPlus": [
+   "year_after_2007"
+  ],
+  "MomSeason": [
+   "year_after_2007"
+  ],
+  "MomSeason06YrPlus": [
+   "year_after_2007"
+  ],
+  "MomSeason11YrPlus": [
+   "year_after_2007"
+  ],
+  "MomSeason16YrPlus": [
+   "year_after_2007"
+  ],
+  "MomSeasonShort": [
+   "year_after_2007"
+  ],
+  "NumEarnIncrease": [
+   "year_after_2007"
+  ],
+  "OPLeverage": [
+   "year_after_2007"
+  ],
+  "OperProfRD": [
+   "year_after_2007"
+  ],
+  "OptionVolume1": [
+   "year_after_2007"
+  ],
+  "OptionVolume2": [
+   "year_after_2007"
+  ],
+  "OrderBacklogChg": [
+   "journal_not_identified"
+  ],
+  "OrgCap": [
+   "year_after_2007"
+  ],
+  "PatentsRD": [
+   "year_after_2007"
+  ],
+  "PctAcc": [
+   "year_after_2007"
+  ],
+  "PctTotAcc": [
+   "year_after_2007"
+  ],
+  "PredictedFE": [
+   "Frankel and Lee. Issue predates documented acceptance, Wave15 publication quarantine"
+  ],
+  "RD": [
+   "Chan et al. 2001. Different documented endpoints within study, 1996 and 1995. Advertising horizon not reconciled"
+  ],
+  "RDAbility": [
+   "year_after_2007"
+  ],
+  "RDS": [
+   "year_after_2007"
+  ],
+  "RDcap": [
+   "year_after_2007"
+  ],
+  "RIVolSpread": [
+   "year_after_2007"
+  ],
+  "Recomm_ShortInterest": [
+   "year_after_2007"
+  ],
+  "ResidualMomentum": [
+   "year_after_2007"
+  ],
+  "ReturnSkew": [
+   "year_after_2007",
+   "journal_not_identified"
+  ],
+  "ReturnSkew3F": [
+   "year_after_2007",
+   "journal_not_identified"
+  ],
+  "ShareIss1Y": [
+   "year_after_2007"
+  ],
+  "SmileSlope": [
+   "year_after_2007"
+  ],
+  "TrendFactor": [
+   "year_after_2007"
+  ],
+  "dCPVolSpread": [
+   "year_after_2007"
+  ],
+  "dVolCall": [
+   "year_after_2007"
+  ],
+  "dVolPut": [
+   "year_after_2007"
+  ],
+  "hire": [
+   "year_after_2007"
+  ],
+  "iomom_cust": [
+   "year_after_2007"
+  ],
+  "iomom_supp": [
+   "year_after_2007"
+  ],
+  "realestate": [
+   "year_after_2007"
+  ],
+  "retConglomerate": [
+   "year_after_2007"
+  ],
+  "roaq": [
+   "year_after_2007"
+  ],
+  "sinAlgo": [
+   "year_after_2007"
+  ],
+  "skew1": [
+   "year_after_2007"
+  ],
+  "tang": [
+   "year_after_2007"
+  ]
+ },
+ "grouped_effective_columns": 96.62471706654595,
+ "grouped_effective_groups": 77,
+ "groups": {
+  "AM": [
+   "AM",
+   "BMdec",
+   "BookLeverage"
+  ],
+  "AbnormalAccruals": [
+   "AbnormalAccruals",
+   "Accruals",
+   "DelCOA",
+   "DelCOL",
+   "DelEqu",
+   "DelFINL",
+   "DelLTI",
+   "DelNetFin",
+   "TotalAccruals"
+  ],
+  "AccrualsBM": [
+   "AccrualsBM"
+  ],
+  "Activism1": [
+   "Activism1",
+   "Activism2"
+  ],
+  "AgeIPO": [
+   "AgeIPO",
+   "IndIPO"
+  ],
+  "AnalystRevision": [
+   "AnalystRevision",
+   "AnnouncementReturn",
+   "REV6"
+  ],
+  "BPEBM": [
+   "BPEBM",
+   "EBM",
+   "NetDebtPrice"
+  ],
+  "Beta": [
+   "Beta"
+  ],
+  "BetaLiquidityPS": [
+   "BetaLiquidityPS"
+  ],
+  "BidAskSpread": [
+   "BidAskSpread"
+  ],
+  "CF": [
+   "CF",
+   "MeanRankRevGrowth",
+   "cfp"
+  ],
+  "ChForecastAccrual": [
+   "ChForecastAccrual"
+  ],
+  "ChInv": [
+   "ChInv"
+  ],
+  "ChInvIA": [
+   "ChInvIA",
+   "GrSaleToGrInv",
+   "GrSaleToGrOverhead"
+  ],
+  "ChangeInRecommendation": [
+   "ChangeInRecommendation"
+  ],
+  "CompEquIss": [
+   "CompEquIss",
+   "IntanBM",
+   "IntanCFP",
+   "IntanEP",
+   "IntanSP",
+   "ShareIss5Y"
+  ],
+  "ConsRecomm": [
+   "ConsRecomm",
+   "DownRecomm",
+   "UpRecomm"
+  ],
+  "CoskewACX": [
+   "CoskewACX",
+   "Coskewness"
+  ],
+  "CredRatDG": [
+   "CredRatDG"
+  ],
+  "DebtIssuance": [
+   "DebtIssuance"
+  ],
+  "DelBreadth": [
+   "DelBreadth"
+  ],
+  "DivInit": [
+   "DivInit",
+   "DivOmit"
+  ],
+  "DivYieldST": [
+   "DivYieldST"
+  ],
+  "DolVol": [
+   "DolVol"
+  ],
+  "EP": [
+   "EP"
+  ],
+  "EarnSupBig": [
+   "EarnSupBig",
+   "IndRetBig"
+  ],
+  "EarningsSurprise": [
+   "EarningsSurprise"
+  ],
+  "EquityDuration": [
+   "EquityDuration"
+  ],
+  "ExchSwitch": [
+   "ExchSwitch"
+  ],
+  "ExclExp": [
+   "ExclExp"
+  ],
+  "FR": [
+   "FR"
+  ],
+  "FirmAge": [
+   "FirmAge"
+  ],
+  "FirmAgeMom": [
+   "FirmAgeMom"
+  ],
+  "ForecastDispersion": [
+   "ForecastDispersion"
+  ],
+  "Governance": [
+   "Governance"
+  ],
+  "GrLTNOA": [
+   "GrLTNOA"
+  ],
+  "Herf": [
+   "Herf",
+   "HerfAsset",
+   "HerfBE"
+  ],
+  "High52": [
+   "High52"
+  ],
+  "IO_ShortInterest": [
+   "IO_ShortInterest"
+  ],
+  "IdioVol3F": [
+   "IdioVol3F",
+   "IdioVolAHT",
+   "RealizedVol",
+   "betaVIX"
+  ],
+  "Illiquidity": [
+   "Illiquidity"
+  ],
+  "IndMom": [
+   "IndMom"
+  ],
+  "Investment": [
+   "Investment"
+  ],
+  "Leverage": [
+   "Leverage"
+  ],
+  "MS": [
+   "MS"
+  ],
+  "Mom12m": [
+   "Mom12m",
+   "Mom6m"
+  ],
+  "Mom6mJunk": [
+   "Mom6mJunk"
+  ],
+  "MomRev": [
+   "MomRev"
+  ],
+  "MomVol": [
+   "MomVol"
+  ],
+  "NOA": [
+   "NOA",
+   "dNoa"
+  ],
+  "NetDebtFinance": [
+   "NetDebtFinance",
+   "NetEquityFinance",
+   "XFIN"
+  ],
+  "NetPayoutYield": [
+   "NetPayoutYield",
+   "PayoutYield"
+  ],
+  "OScore": [
+   "OScore"
+  ],
+  "OperProf": [
+   "OperProf"
+  ],
+  "OrderBacklog": [
+   "OrderBacklog"
+  ],
+  "PS": [
+   "PS"
+  ],
+  "Price": [
+   "Price"
+  ],
+  "PriceDelayRsq": [
+   "PriceDelayRsq",
+   "PriceDelaySlope",
+   "PriceDelayTstat"
+  ],
+  "ProbInformedTrading": [
+   "ProbInformedTrading"
+  ],
+  "RDIPO": [
+   "RDIPO"
+  ],
+  "RIO_Disp": [
+   "RIO_Disp",
+   "RIO_MB",
+   "RIO_Turnover",
+   "RIO_Volatility"
+  ],
+  "RevenueSurprise": [
+   "RevenueSurprise"
+  ],
+  "RoE": [
+   "RoE",
+   "VarCF",
+   "VolMkt",
+   "VolumeTrend"
+  ],
+  "SP": [
+   "SP"
+  ],
+  "STreversal": [
+   "STreversal"
+  ],
+  "ShareRepurchase": [
+   "ShareRepurchase"
+  ],
+  "ShareVol": [
+   "ShareVol"
+  ],
+  "ShortInterest": [
+   "ShortInterest"
+  ],
+  "Size": [
+   "Size"
+  ],
+  "Spinoff": [
+   "Spinoff"
+  ],
+  "SurpriseRD": [
+   "SurpriseRD"
+  ],
+  "Tax": [
+   "Tax"
+  ],
+  "VolSD": [
+   "VolSD",
+   "std_turn"
+  ],
+  "fgr5yrLag": [
+   "fgr5yrLag"
+  ],
+  "grcapx": [
+   "grcapx",
+   "grcapx3y"
+  ],
+  "sfe": [
+   "sfe"
+  ],
+  "zerotrade12M": [
+   "zerotrade12M",
+   "zerotrade1M",
+   "zerotrade6M"
+  ]
+ },
+ "included": {
+  "AM": {
+   "doi_lead": "10.1111/j.1540-6261.1992.tb04398.x",
+   "earliest_year": 1994,
+   "proxy": [
+    "fama french",
+    1992,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "AbnormalAccruals": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "xie",
+    2001,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Accruals": {
+   "doi_lead": null,
+   "earliest_year": 1998,
+   "proxy": [
+    "sloan",
+    1996,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "AccrualsBM": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "bartov kim",
+    2004,
+    "RFQA"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Activism1": {
+   "doi_lead": "10.1111/j.1540-6261.2005.00819.x",
+   "earliest_year": 2007,
+   "proxy": [
+    "cremers nair",
+    2005,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Activism2": {
+   "doi_lead": "10.1111/j.1540-6261.2005.00819.x",
+   "earliest_year": 2007,
+   "proxy": [
+    "cremers nair",
+    2005,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "AgeIPO": {
+   "doi_lead": "10.1111/j.1540-6261.1991.tb03743.x",
+   "earliest_year": 1993,
+   "proxy": [
+    "ritter",
+    1991,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "AnalystRevision": {
+   "doi_lead": null,
+   "earliest_year": 1986,
+   "proxy": [
+    "hawkins chamberlin daniel",
+    1984,
+    "FAJ"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "AnnouncementReturn": {
+   "doi_lead": "10.1111/j.1540-6261.1996.tb05222.x",
+   "earliest_year": 1998,
+   "proxy": [
+    "chan jegadeesh lakonishok",
+    1996,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "BMdec": {
+   "doi_lead": "10.1111/j.1540-6261.1992.tb04398.x",
+   "earliest_year": 1994,
+   "proxy": [
+    "fama french",
+    1992,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "BPEBM": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "penman richardson tuna",
+    2007,
+    "JAR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Beta": {
+   "doi_lead": null,
+   "earliest_year": 1975,
+   "proxy": [
+    "fama macbeth",
+    1973,
+    "JPE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "BetaLiquidityPS": {
+   "doi_lead": null,
+   "earliest_year": 2005,
+   "proxy": [
+    "pastor stambaugh",
+    2003,
+    "JPE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "BidAskSpread": {
+   "doi_lead": null,
+   "earliest_year": 1988,
+   "proxy": [
+    "amihud mendelson",
+    1986,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "BookLeverage": {
+   "doi_lead": "10.1111/j.1540-6261.1992.tb04398.x",
+   "earliest_year": 1994,
+   "proxy": [
+    "fama french",
+    1992,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "CF": {
+   "doi_lead": null,
+   "earliest_year": 1996,
+   "proxy": [
+    "lakonishok shleifer vishny",
+    1994,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ChForecastAccrual": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "barth hutton",
+    2004,
+    "RAS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ChInv": {
+   "doi_lead": null,
+   "earliest_year": 2004,
+   "proxy": [
+    "thomas zhang",
+    2002,
+    "RAS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ChInvIA": {
+   "doi_lead": null,
+   "earliest_year": 2000,
+   "proxy": [
+    "abarbanell bushee",
+    1998,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ChangeInRecommendation": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "jegadeesh et al",
+    2004,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "CompEquIss": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "daniel titman",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ConsRecomm": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "barber et al",
+    2001,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "CoskewACX": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "ang chen xing",
+    2006,
+    "RFS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Coskewness": {
+   "doi_lead": null,
+   "earliest_year": 2002,
+   "proxy": [
+    "harvey siddique",
+    2000,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "CredRatDG": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "dichev piotroski",
+    2001,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "DebtIssuance": {
+   "doi_lead": null,
+   "earliest_year": 2001,
+   "proxy": [
+    "spiess affleck graves",
+    1999,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "DelBreadth": {
+   "doi_lead": null,
+   "earliest_year": 2004,
+   "proxy": [
+    "chen hong stein",
+    2002,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "DelCOA": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "richardson et al",
+    2005,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "DelCOL": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "richardson et al",
+    2005,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "DelEqu": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "richardson et al",
+    2005,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "DelFINL": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "richardson et al",
+    2005,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "DelLTI": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "richardson et al",
+    2005,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "DelNetFin": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "richardson et al",
+    2005,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "DivInit": {
+   "doi_lead": null,
+   "earliest_year": 1997,
+   "proxy": [
+    "michaely thaler womack",
+    1995,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "DivOmit": {
+   "doi_lead": null,
+   "earliest_year": 1997,
+   "proxy": [
+    "michaely thaler womack",
+    1995,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "DivYieldST": {
+   "doi_lead": null,
+   "earliest_year": 1981,
+   "proxy": [
+    "litzenberger ramaswamy",
+    1979,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "DolVol": {
+   "doi_lead": null,
+   "earliest_year": 2000,
+   "proxy": [
+    "brennan chordia subra",
+    1998,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "DownRecomm": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "barber et al",
+    2001,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "EBM": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "penman richardson tuna",
+    2007,
+    "JAR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "EP": {
+   "doi_lead": null,
+   "earliest_year": 1979,
+   "proxy": [
+    "basu",
+    1977,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "EarnSupBig": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "hou",
+    2007,
+    "RFS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "EarningsSurprise": {
+   "doi_lead": null,
+   "earliest_year": 1986,
+   "proxy": [
+    "foster olsen shevlin",
+    1984,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "EquityDuration": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "dechow sloan soliman",
+    2004,
+    "RAS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ExchSwitch": {
+   "doi_lead": null,
+   "earliest_year": 1997,
+   "proxy": [
+    "dharan ikenberry",
+    1995,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ExclExp": {
+   "doi_lead": null,
+   "earliest_year": 2005,
+   "proxy": [
+    "doyle lundholm soliman",
+    2003,
+    "RAS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "FR": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "franzoni marin",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "FirmAge": {
+   "doi_lead": null,
+   "earliest_year": 1986,
+   "proxy": [
+    "barry brown",
+    1984,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "FirmAgeMom": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "zhang",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ForecastDispersion": {
+   "doi_lead": null,
+   "earliest_year": 2004,
+   "proxy": [
+    "diether malloy scherbina",
+    2002,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Governance": {
+   "doi_lead": null,
+   "earliest_year": 2005,
+   "proxy": [
+    "gompers ishii metrick",
+    2003,
+    "QJE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "GrLTNOA": {
+   "doi_lead": null,
+   "earliest_year": 2005,
+   "proxy": [
+    "fairfield whisenant yohn",
+    2003,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "GrSaleToGrInv": {
+   "doi_lead": null,
+   "earliest_year": 2000,
+   "proxy": [
+    "abarbanell bushee",
+    1998,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "GrSaleToGrOverhead": {
+   "doi_lead": null,
+   "earliest_year": 2000,
+   "proxy": [
+    "abarbanell bushee",
+    1998,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Herf": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "hou robinson",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "HerfAsset": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "hou robinson",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "HerfBE": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "hou robinson",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "High52": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "george hwang",
+    2004,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IO_ShortInterest": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "asquith pathak ritter",
+    2005,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IdioVol3F": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "ang et al",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "IdioVolAHT": {
+   "doi_lead": null,
+   "earliest_year": 2005,
+   "proxy": [
+    "ali hwang trombley",
+    2003,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Illiquidity": {
+   "doi_lead": null,
+   "earliest_year": 2004,
+   "proxy": [
+    "amihud",
+    2002,
+    "JFM"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IndIPO": {
+   "doi_lead": "10.1111/j.1540-6261.1991.tb03743.x",
+   "earliest_year": 1993,
+   "proxy": [
+    "ritter",
+    1991,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IndMom": {
+   "doi_lead": null,
+   "earliest_year": 2001,
+   "proxy": [
+    "grinblatt moskowitz",
+    1999,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IndRetBig": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "hou",
+    2007,
+    "RFS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IntanBM": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "daniel titman",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IntanCFP": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "daniel titman",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IntanEP": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "daniel titman",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "IntanSP": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "daniel titman",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Investment": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "titman wei xie",
+    2004,
+    "JFQA"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Leverage": {
+   "doi_lead": null,
+   "earliest_year": 1990,
+   "proxy": [
+    "bhandari",
+    1988,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "MS": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "mohanram",
+    2005,
+    "RAS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "MeanRankRevGrowth": {
+   "doi_lead": null,
+   "earliest_year": 1996,
+   "proxy": [
+    "lakonishok shleifer vishny",
+    1994,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Mom12m": {
+   "doi_lead": null,
+   "earliest_year": 1995,
+   "proxy": [
+    "jegadeesh titman",
+    1993,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Mom6m": {
+   "doi_lead": null,
+   "earliest_year": 1995,
+   "proxy": [
+    "jegadeesh titman",
+    1993,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Mom6mJunk": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "avramov et al",
+    2007,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "MomRev": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "chan ko",
+    2006,
+    "JOIM"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "MomVol": {
+   "doi_lead": null,
+   "earliest_year": 2002,
+   "proxy": [
+    "lee swaminathan",
+    2000,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "NOA": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "hirshleifer hou teoh zhang",
+    2004,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "NetDebtFinance": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "bradshaw richardson sloan",
+    2006,
+    "JAE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "NetDebtPrice": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "penman richardson tuna",
+    2007,
+    "JAR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "NetEquityFinance": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "bradshaw richardson sloan",
+    2006,
+    "JAE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "NetPayoutYield": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "boudoukh et al",
+    2007,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "OScore": {
+   "doi_lead": null,
+   "earliest_year": 2000,
+   "proxy": [
+    "dichev",
+    1998,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "OperProf": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "fama french",
+    2006,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "OrderBacklog": {
+   "doi_lead": null,
+   "earliest_year": 2005,
+   "proxy": [
+    "rajgopal shevlin venkatachalam",
+    2003,
+    "RAS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "PS": {
+   "doi_lead": null,
+   "earliest_year": 2002,
+   "proxy": [
+    "piotroski",
+    2000,
+    "JAR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "PayoutYield": {
+   "doi_lead": null,
+   "earliest_year": 2009,
+   "proxy": [
+    "boudoukh et al",
+    2007,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "Price": {
+   "doi_lead": null,
+   "earliest_year": 1975,
+   "proxy": [
+    "blume husic",
+    1973,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "PriceDelayRsq": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "hou moskowitz",
+    2005,
+    "RFS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "PriceDelaySlope": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "hou moskowitz",
+    2005,
+    "RFS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "PriceDelayTstat": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "hou moskowitz",
+    2005,
+    "RFS"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ProbInformedTrading": {
+   "doi_lead": null,
+   "earliest_year": 2004,
+   "proxy": [
+    "easley hvidkjaer o hara",
+    2002,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "RDIPO": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "gou lev shi",
+    2006,
+    "JBFA"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "REV6": {
+   "doi_lead": "10.1111/j.1540-6261.1996.tb05222.x",
+   "earliest_year": 1998,
+   "proxy": [
+    "chan jegadeesh lakonishok",
+    1996,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "RIO_Disp": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "nagel",
+    2005,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "RIO_MB": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "nagel",
+    2005,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "RIO_Turnover": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "nagel",
+    2005,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "RIO_Volatility": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "nagel",
+    2005,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "RealizedVol": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "ang et al",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "RevenueSurprise": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "jegadeesh livnat",
+    2006,
+    "JAE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "RoE": {
+   "doi_lead": null,
+   "earliest_year": 1998,
+   "proxy": [
+    "haugen baker",
+    1996,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "SP": {
+   "doi_lead": null,
+   "earliest_year": 1998,
+   "proxy": [
+    "barbee mukherji raines",
+    1996,
+    "FAJ"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "STreversal": {
+   "doi_lead": null,
+   "earliest_year": 1992,
+   "proxy": [
+    "jegadeesh",
+    1990,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ShareIss5Y": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "daniel titman",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ShareRepurchase": {
+   "doi_lead": null,
+   "earliest_year": 1997,
+   "proxy": [
+    "ikenberry lakonishok vermaelen",
+    1995,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ShareVol": {
+   "doi_lead": null,
+   "earliest_year": 2000,
+   "proxy": [
+    "datar naik radcliffe",
+    1998,
+    "JFM"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "ShortInterest": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "dechow et al",
+    2001,
+    "JFE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "Size": {
+   "doi_lead": null,
+   "earliest_year": 1983,
+   "proxy": [
+    "banz",
+    1981,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Spinoff": {
+   "doi_lead": null,
+   "earliest_year": 1995,
+   "proxy": [
+    "cusatis miles woolridge",
+    1993,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "SurpriseRD": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "eberhart maxwell siddique",
+    2004,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "Tax": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "lev nissim",
+    2004,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "TotalAccruals": {
+   "doi_lead": null,
+   "earliest_year": 2007,
+   "proxy": [
+    "richardson et al",
+    2005,
+    "JAE"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "UpRecomm": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "barber et al",
+    2001,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "VarCF": {
+   "doi_lead": null,
+   "earliest_year": 1998,
+   "proxy": [
+    "haugen baker",
+    1996,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "VolMkt": {
+   "doi_lead": null,
+   "earliest_year": 1998,
+   "proxy": [
+    "haugen baker",
+    1996,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "VolSD": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "chordia subra anshuman",
+    2001,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "VolumeTrend": {
+   "doi_lead": null,
+   "earliest_year": 1998,
+   "proxy": [
+    "haugen baker",
+    1996,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "XFIN": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "bradshaw richardson sloan",
+    2006,
+    "JAE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "betaVIX": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "ang et al",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "abbreviated_authors"
+  },
+  "cfp": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "desai rajgopal venkatachalam",
+    2004,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "dNoa": {
+   "doi_lead": null,
+   "earliest_year": 2006,
+   "proxy": [
+    "hirshleifer hou teoh zhang",
+    2004,
+    "JAE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "fgr5yrLag": {
+   "doi_lead": null,
+   "earliest_year": 1998,
+   "proxy": [
+    "la porta",
+    1996,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "grcapx": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "anderson garcia feijoo",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "grcapx3y": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "anderson garcia feijoo",
+    2006,
+    "JF"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "sfe": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "elgers lo pfeiffer",
+    2001,
+    "AR"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "std_turn": {
+   "doi_lead": null,
+   "earliest_year": 2003,
+   "proxy": [
+    "chordia subra anshuman",
+    2001,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "zerotrade12M": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "liu",
+    2006,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "zerotrade1M": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "liu",
+    2006,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  },
+  "zerotrade6M": {
+   "doi_lead": null,
+   "earliest_year": 2008,
+   "proxy": [
+    "liu",
+    2006,
+    "JFE"
+   ],
+   "uncertainty": "proxy_only"
+  }
+ },
+ "largest": 9,
+ "multi": 25,
+ "read_permitted": false,
+ "strict_admissions": 0,
+ "structural_pass": true,
+ "tv": 0.2722239001308769,
+ "tv_exact": "2704/9933",
+ "weights": {
+  "AM": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "AbnormalAccruals": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "Accruals": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "AccrualsBM": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "Activism1": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "Activism2": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "AgeIPO": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "AnalystRevision": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "AnnouncementReturn": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "BMdec": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "BPEBM": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "Beta": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "BetaLiquidityPS": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "BidAskSpread": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "BookLeverage": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "CF": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "ChForecastAccrual": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ChInv": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ChInvIA": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "ChangeInRecommendation": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "CompEquIss": [
+   "1/129",
+   "1/462",
+   "-37/6622"
+  ],
+  "ConsRecomm": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "CoskewACX": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "Coskewness": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "CredRatDG": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "DebtIssuance": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "DelBreadth": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "DelCOA": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "DelCOL": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "DelEqu": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "DelFINL": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "DelLTI": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "DelNetFin": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "DivInit": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "DivOmit": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "DivYieldST": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "DolVol": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "DownRecomm": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "EBM": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "EP": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "EarnSupBig": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "EarningsSurprise": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "EquityDuration": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ExchSwitch": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ExclExp": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "FR": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "FirmAge": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "FirmAgeMom": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ForecastDispersion": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "Governance": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "GrLTNOA": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "GrSaleToGrInv": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "GrSaleToGrOverhead": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "Herf": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "HerfAsset": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "HerfBE": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "High52": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "IO_ShortInterest": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "IdioVol3F": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "IdioVolAHT": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "Illiquidity": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "IndIPO": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "IndMom": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "IndRetBig": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "IntanBM": [
+   "1/129",
+   "1/462",
+   "-37/6622"
+  ],
+  "IntanCFP": [
+   "1/129",
+   "1/462",
+   "-37/6622"
+  ],
+  "IntanEP": [
+   "1/129",
+   "1/462",
+   "-37/6622"
+  ],
+  "IntanSP": [
+   "1/129",
+   "1/462",
+   "-37/6622"
+  ],
+  "Investment": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "Leverage": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "MS": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "MeanRankRevGrowth": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "Mom12m": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "Mom6m": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "Mom6mJunk": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "MomRev": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "MomVol": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "NOA": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "NetDebtFinance": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "NetDebtPrice": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "NetEquityFinance": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "NetPayoutYield": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "OScore": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "OperProf": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "OrderBacklog": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "PS": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "PayoutYield": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "Price": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "PriceDelayRsq": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "PriceDelaySlope": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "PriceDelayTstat": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "ProbInformedTrading": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "RDIPO": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "REV6": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "RIO_Disp": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "RIO_MB": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "RIO_Turnover": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "RIO_Volatility": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "RealizedVol": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "RevenueSurprise": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "RoE": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "SP": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "STreversal": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ShareIss5Y": [
+   "1/129",
+   "1/462",
+   "-37/6622"
+  ],
+  "ShareRepurchase": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ShareVol": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "ShortInterest": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "Size": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "Spinoff": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "SurpriseRD": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "Tax": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "TotalAccruals": [
+   "1/129",
+   "1/693",
+   "-188/29799"
+  ],
+  "UpRecomm": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "VarCF": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "VolMkt": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "VolSD": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "VolumeTrend": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "XFIN": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "betaVIX": [
+   "1/129",
+   "1/308",
+   "-179/39732"
+  ],
+  "cfp": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "dNoa": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "fgr5yrLag": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "grcapx": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "grcapx3y": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "sfe": [
+   "1/129",
+   "1/77",
+   "52/9933"
+  ],
+  "std_turn": [
+   "1/129",
+   "1/154",
+   "-25/19866"
+  ],
+  "zerotrade12M": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "zerotrade1M": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ],
+  "zerotrade6M": [
+   "1/129",
+   "1/231",
+   "-34/9933"
+  ]
+ }
+}

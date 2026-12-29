@@ -1,0 +1,9 @@
+{
+ "id":"CN13_PUBLIC_GATE", "registered_utc_host":"2026-12-29T05:37:31Z",
+ "budget":"One source audit. At most one conditional historical diagnostic, count as nonbaseline on admission before reading returns. No fallback definitions.",
+ "mechanism":"Test whether cash-flow valuation discounts persist outside shell-prone microcaps. Earnings-to-price proxies earnings yield, not realized cash flow.",
+ "estimand":"Author China A-share CH3 monthly VMG (high minus low E/P, size balanced), arithmetic mean less 25bp/month hurdle, zero benchmark. No timing or stock trading.",
+ "admit":"Two independently produced series of exactly that exposure, explicit official academic download plus permission for this environment, identifiable vintage, no prohibited or unresolved upstream inputs. No reading return files before both qualify.",
+ "sample":"2020-01..2025-12 historical exploratory, 72 paired months, no gaps. No imputation or window changes. Require both means above hurdle and one-sided HAC(3) normal p<0.05/global trial count in both, BH within batch; descriptive only. Hurdle is not execution costs.",
+ "stop":"Any missing gate blocks, no performance. Preserve all rejections. Index, different factor, duplicate author mirror, latest revised history and synthetic data cannot certify independent confirmation. Frozen acceptance and 252 future sessions unchanged."
+}

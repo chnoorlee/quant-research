@@ -1,0 +1,31 @@
+{
+  "base": "d4b6aeb5d52809adc37a8d2c8dc95c4ef64df12c",
+  "base_tree": "7ec308a0cf90a7ac46ddd40ccbdc14c60b895f2d",
+  "scope_commit": "a3883cce53f82287102ae6e11d4cafb636f539c9",
+  "graph_commit": "887063720b163f30296a025fdb1df11149a90d6c",
+  "source": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/resolve/Data-Release-2026.10/SignalDoc.parquet",
+  "accessed_utc": "2026-12-29",
+  "ranges": "pins.json",
+  "license": "OSAP public metadata CC BY 4.0 attributed in README, no market permissions inferred",
+  "runtime": "python 3.12 pyarrow 25.0.1",
+  "checks": "9 passed, graph and fragility byte-identical, source range replay matched",
+  "sha256": {
+    "../../wave14/02_osap_metadata_review_a/project_a.py": "d8f35929b03cab8ba98271540db4c22536b6fae620079b6504ded4b47fc773ff",
+    "../../wave14/02_osap_metadata_review_a/catalogue.json": "1b0c431568b22c25ca851920616a6d36cbac9134f950a9461cdc2691b62677d5",
+    "../../wave14/02_osap_metadata_review_a/ranges.json": "3314c242c51b5aa76433912f6d43c817b28793afdc14625f2d4e688eac1e62e5",
+    "../../wave15/02_metadata_completion_a/evidence.json": "d647e2c901ef03c315f4f644f25e54502eae2d3e2db3c962ce9712454a2f8ff0",
+    "../../wave15/10_integration/NEXT_REVIEW.md": "dc95b56bed16313ba7962caf28d7a41e3ca3252588c919dde959854ecb9dff64",
+    "README.md": "40acf47900a3d7f2ef0b6afbd3450b45e7245fb0f85d38430122b8881841a0d6",
+    "preregistration.json": "49834ff9cba0c8350e42cbd7eafe550ae5d2113afbcfbd87af62003a7fdf5937",
+    "candidate_ledger.json": "60cd3c76fe4f884ebc20f0fbadfbce0c8c89f50cd9e81943402df1fd9f2970c4",
+    "graph.json": "6bb040417a4c0837091261a7175e92688ef707e6f7fe84a662d99702327fabe1",
+    "fragility.json": "458b04ed0766f37ccedcffbd6fbe329fd7fab15fd270621e3a04a67df128fc7b",
+    "metadata.json": "1e5f109655950ff766eed28a980a6be5d6b18880c5375eb38a94d53262c4ae5e",
+    "policy.json": "c90edbb76e2ea617ea57e2e3cecdd31f5e170ea58f72dd365f6152ff8b007bf7",
+    "pins.json": "a1c661482eb4870d7cb51f01e5dbe93316c5b1748c29501dbfb448d5037a529c",
+    "grouping16.py": "a1d52b4e6ce0a749af80212558357b630b9dc104986182d45c3740a26b97b9f9",
+    "project16.py": "981c54060ed58068f2ed3eece79cc5484dc5a1565ab0f54c3483b3570ed176c9",
+    "challenge16.py": "7710dbdf0b9e2a32909441c7193edd8545d611361ff93267aba5451c2087c3b0",
+    "test_group16.py": "59378f99adc67179bda76c84d9c5a8878c50055ce6c3abb1fef1bd1a44308c56"
+  }
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240102_1.pdf",
+    "observed_host_utc": "2026-12-29T05:38:50.633790+00:00",
+    "sha256": "6d84832418d9acb3e5a26c169c9ffb53cae2fbff78555545fe853dc80bfc72a4",
+    "size": 57113,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:31:05 GMT",
+    "facts": {
+      "auction": "2024-01-02",
+      "issue": "2024-01-04",
+      "maturity": "2024-04-04",
+      "security": "912797GZ4",
+      "discount_pct": "5.245",
+      "price": "98.674181"
+    }
+  },
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240108_1.pdf",
+    "observed_host_utc": "2026-12-29T05:38:54.380439+00:00",
+    "sha256": "7eaca7832024dd8c90eae76f6bfc9055152687a608f070c5c9836a93f36ce257",
+    "size": 57127,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:31:34 GMT",
+    "error": "missing or duplicated field: Term and Type of Security +91-Day Bill"
+  },
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240116_1.pdf",
+    "observed_host_utc": "2026-12-29T05:38:57.858731+00:00",
+    "sha256": "dcefd039e314b9a9e1e0f946beccde51c936742c8070812d09b49de0aecb07b5",
+    "size": 57120,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:30:32 GMT",
+    "error": "missing or duplicated field: Term and Type of Security +91-Day Bill"
+  },
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240122_1.pdf",
+    "observed_host_utc": "2026-12-29T05:39:01.723659+00:00",
+    "sha256": "d60e707ebff1d77024f59330068989fc71cf2141fc55d7bdf96e0a7d00517319",
+    "size": 57111,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:32:18 GMT",
+    "error": "missing or duplicated field: Term and Type of Security +91-Day Bill"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "prior": 50,
+  "nonbaseline_count": 1,
+  "new_candidates": 1,
+  "historical_survivors": 0,
+  "verified_prospective_days": 0,
+  "alpha_found": false,
+  "status": "NO_LIVE_ALPHA_FOUND",
+  "research_only": true,
+  "candidates": [
+    {
+      "id": "W12_03_utility_obligations_203_v1",
+      "status": "BLOCKED",
+      "decision": "INSUFFICIENT_SAMPLE",
+      "performance": null,
+      "raw_p": null,
+      "adjusted_p": null,
+      "bh_m": 1,
+      "bonferroni_min": 51,
+      "alpha_found": false,
+      "matched_proxy_days": 1,
+      "observed_performance_days": null,
+      "missing": [
+        "point_in_time_universe_and_delistings",
+        "original_publication_receipt_pair",
+        "verified_original_bytes",
+        "authorized_independent_prices",
+        "corporate_actions_halts_auction_fills",
+        "issuer_coverage",
+        "calendar_feasibility",
+        "sample_minima"
+      ],
+      "evidence": [
+        "before.json",
+        "after.json"
+      ],
+      "preregistration": "preregistration.json"
+    }
+  ]
+}

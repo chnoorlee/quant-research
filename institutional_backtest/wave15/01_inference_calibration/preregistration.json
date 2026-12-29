@@ -1,0 +1,16 @@
+{
+ "id":"W15_SYNTHETIC_IUT_CALIBRATION_01",
+ "utc":"2026-12-29 06:19:01 UTC",
+ "scope":"Synthetic only. No economic trial, no access to real observations, no reopening Wave14, no method substitution after inspection.",
+ "lengths":[[80,56,56],[320,224,224]],
+ "alpha":"strictly < 1/1380 for each rejection p. Calibration target upper confidence limit strictly below 1/1380.",
+ "methods":["Wave14 constant mean Bartlett HAC(6) Gaussian no df correction","one-sided Student t sample sd n-1","one-sided exact binomial count of strictly positive sums of consecutive nonoverlapping 4-observation blocks","Cantelli bound p=3/(3+n*positive_part(mean)^2), require p < alpha/2 as pre-fixed safety margin"],
+ "assumptions":"t exact only iid normal. Block signs require independent block signs with positive probability <=1/2 under nonpositive mean (e.g. independent continuous symmetric location blocks); not generally a mean test. Cantelli requires expected segment average <=0 under its null and known variance of average <=3/n. HAC diagnostic only.",
+ "dgp":["iid normal","iid Student df3 divided by sqrt(3)","Gaussian GARCH(1,1) variance recursion .05+.10*x_prev^2+.85*h_prev, h0=1, 256 burn-in, continuous across segments","Gaussian AR(1) rho=.5 stationary variance one continuous through boundaries","cross-segment aligned common Gaussian shocks, rho=.7 between corresponding positions, iid within segments","iid 1-Exp(1), skewed mean zero"],
+ "rng":"NumPy PCG64 SeedSequence([seed, length index, DGP index]), zero based. Batch 1024, 65536 independent paths per cell per stream. Common paths within a cell across methods, shifts and endpoints.",
+ "seeds":[150169,150269],
+ "endpoints":["zero marginal 1","zero marginal 2","zero marginal 3","all zero IUT","zero 1 others +20","zero 2 others +20","zero 3 others +20","power all +0.25","power all +0.50"],
+ "decision":"IUT all three reject. Marginals are bounds for other shifts going to infinity. All 7 null upper limits must be below target in both streams across all DGPs per length. Usability also requires all +0.50 power lower limits >=0.80. +0.25 descriptive. Preserve violations including model misspecification. No selection or retuning.",
+ "family":"2 lengths x 6 DGP x 4 methods x 9 endpoints x 2 streams = 864 proportions. Clopper Pearson each tail .025/864, simultaneous >=95% by union bound. Lower >= target signals null breach; straddling means unresolved, also blocks. Never pool streams.",
+ "controls":"IID Gaussian analytic marginal size for all methods including Craig integral for HAC. Analytical power for t, sign and Cantelli under independent Gaussian segments. Verify exact sign resolution, minimum independent blocks, and zero-hit sample requirement. No intermediate choice."
+}

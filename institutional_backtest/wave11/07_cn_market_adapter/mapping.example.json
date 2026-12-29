@@ -1,0 +1,43 @@
+{
+  "calendar": {
+    "day": "example_day",
+    "open_day": "example_open_day"
+  },
+  "universe": {
+    "sid": "example_sid",
+    "listed": "example_listed",
+    "delisted": "example_delisted"
+  },
+  "panel": {
+    "sid": "example_sid",
+    "day": "example_day",
+    "board": "example_board",
+    "member": "example_member",
+    "state": "example_state",
+    "known": "example_known",
+    "published": "example_published",
+    "vintage": "example_vintage",
+    "raw_open": "example_raw_open",
+    "raw_close": "example_raw_close",
+    "lower": "example_lower",
+    "upper": "example_upper",
+    "rule": "example_rule",
+    "action": "example_action",
+    "cash_ps": "example_cash_ps",
+    "ratio": "example_ratio",
+    "terminal": "example_terminal",
+    "signal": "example_signal",
+    "qty": "example_qty",
+    "lot": "example_lot",
+    "commission": "example_commission",
+    "minimum": "example_minimum",
+    "transfer": "example_transfer",
+    "stamp": "example_stamp",
+    "auction": "example_auction",
+    "award": "example_award",
+    "receipt": "example_receipt",
+    "member_known": "example_member_known"
+  },
+  "start": "2024-01-02",
+  "end": "2024-01-04"
+}

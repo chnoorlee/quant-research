@@ -1,0 +1,74 @@
+{
+  "base": "1a26ee70f6a7866e1bdbb2c001c1b49b4829854d",
+  "tree": "24a045eb68552d09661285623218f1151d17f24c",
+  "utc_host": "2026-12-29T06:07:59.095622+00:00",
+  "runtime": "Python 3.12.16 numpy 2.3.5",
+  "attachments": {
+    "02_osap_metadata_review_a/catalogue.json": "1b0c431568b22c25ca851920616a6d36cbac9134f950a9461cdc2691b62677d5",
+    "02_osap_metadata_review_a/decisions.json": "384df68a8c17764aadda91f55b68b7b2bb99f6ad23005c4a3f3ae1caae7f0636",
+    "03_osap_metadata_review_b/metadata.json": "162b83b8c6c192322473505fab2f5321ed53176901b54c3970c1fd204e04e184",
+    "03_osap_metadata_review_b/decisions.json": "f4cffcb1b6917c6b82fac3f2cbddf664bb65d5f0e519f213355c2df4c1ec67c2",
+    "02_osap_metadata_review_a/ranges.json": "3314c242c51b5aa76433912f6d43c817b28793afdc14625f2d4e688eac1e62e5",
+    "10_integration/preregistration.json": "280e2b4ac0a402f5eee2ba483742541c2d0ba1a3ec16a19968379bc54d80d17e"
+  },
+  "design": "502dafae99837a8e1945ff8cc4a6660f600bbc6a81e0d7639908c2467e1c9d1d",
+  "policy": "280e2b4ac0a402f5eee2ba483742541c2d0ba1a3ec16a19968379bc54d80d17e",
+  "license": "Chen & Zimmermann 2022. OSAP metadata summaries under CC BY 4.0, attribution and modifications in README. No returns accessed.",
+  "sources": [
+    "https://www.openassetpricing.com/data/",
+    "https://www.openassetpricing.com/code/",
+    "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+    "https://huggingface.co/datasets/OpenSourceAP/CrossSection/tree/Data-Release-2026.10"
+  ],
+  "receipts": [
+    "publisher_failure.json",
+    "attribution_timeout.json",
+    "provenance.json",
+    "attribution.json"
+  ],
+  "generated": [
+    "census.json",
+    "cross_check.json",
+    "null_results.json",
+    "evidence.json"
+  ],
+  "commands": [
+    "python -B -m unittest -v test_pool14",
+    "python -B null14.py",
+    "python -B census14.py",
+    "python -B audit14.py",
+    "python -B audit14.py --separate",
+    "python -B audit14.py --require-access"
+  ],
+  "exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "tests": "15 passed after two initial failures. Separate worker comparison passed. Integrated verification pending assembly.",
+  "sha256": {
+    "README.md": "caebc97976a0be61d8c81b1fac13423a520fc160a51a45c3ca2630aaa15dc1b1",
+    "REVIEW.md": "b0c2ad266b399981560bcb411cbf8e7bb7050f660d8a5ba66325dc593fb93078",
+    "attribution.json": "0c36cf4273f557bb8ecf9ef0be41a0e55603db31ef3d8e55eb28656ef0ccff75",
+    "attribution14.py": "c5d8334434ba25ebcda137d3ac59c13145fd8b3de18220c084e013687bbf6c9a",
+    "attribution_timeout.json": "e900d03cbb579aa0563c97321d8ef03dfcbbc6c56cb48f5d944ef816bc9068b8",
+    "audit14.py": "21663d83e5310b412da4394f5c57aa08110a3cf168691328fddaeef10a157e5a",
+    "candidate_ledger.json": "4e274efec2e669889b457199d2df89dc4673a5ddb46f43cc2f1c932a3bc6da3d",
+    "census.json": "f69cb57e3a29db92777c5153c6c311070c62d49fec1dd270892e8dd39a4ac729",
+    "census14.py": "8bc8af151ac9f54a7a6570545e013b5f6a8d4aecada62f48798c1fa0b9da5835",
+    "cross_check.json": "1e38144e609947e61c0897c7f4142e0355962fed6531a84a7a64f36086925931",
+    "evidence.json": "a8fe4b124abef51fb18abbf7129b2bdd6cdfeb43f24d34a8e812bf6ae8330c4d",
+    "metadata14.py": "e03597d6703871a32eafb9786cf8dbd4680f901d7e831ac64d28985b0528d2e7",
+    "null14.py": "2f3855ee455491e5ed7d1544c6ca7f1a0e32f23cc2d0047169bb789184f14d18",
+    "null_preregistration.json": "6949282e3c74e20e1064ce1a29127020ac34eb3dce82fd7cc40c6dacf8fe9c9c",
+    "null_results.json": "7a4fbbb7f1432d75ebb62ffaa245ab774b3fe187fe9f36f23f6d01c5e115d096",
+    "pool14.py": "0d7a1e12bf8159268f83724e6d4b777401ea162276f10e537d7e7bdfb44b5e13",
+    "preregistration.json": "e4d9596bcea3697c1e4370b72167fb19f306fef033d8d511ac27981188a4def1",
+    "provenance.json": "cd059461dc48cb938d4834ebf59a5af751b3e3b4919ec9fc5debdd09b2f18b48",
+    "publisher_failure.json": "567e93f1aadfd6610d70bb0b32ab9f949453cf90e07d17438d6f5d1d57a302ce",
+    "test_pool14.py": "107b6b4f6b5ea23534233663f9932fdec3c3f1472978a6a5b5eab6b6e419e400"
+  }
+}

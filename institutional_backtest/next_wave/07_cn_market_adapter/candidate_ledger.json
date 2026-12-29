@@ -1,0 +1,7 @@
+{
+  "status":"NO_LIVE_ALPHA_FOUND","research_only":true,"alpha_found":false,
+  "nonbaseline_count":0,"candidates":[],
+  "diagnostics":[{"id":"CN07_EXEC_V1","status":"blocked_missing_execution_evidence",
+  "sample_sessions":3,"completed_round_trips":0,"result":"evidence.json",
+  "selection":false,"performance":null}]
+}

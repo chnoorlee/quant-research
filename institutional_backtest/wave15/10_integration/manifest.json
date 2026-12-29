@@ -1,0 +1,31 @@
+{
+  "tests": {
+    "01": 9,
+    "02": 5,
+    "03": 7,
+    "06": 10,
+    "10": 7
+  },
+  "role": "10_integration",
+  "sha256": {
+    "GUIDE.md": "4dc1c805408dcfbcd909c5229e11d9436a0e4e3c93380d99f643f8b94862dd70",
+    "NEXT_REVIEW.md": "dc95b56bed16313ba7962caf28d7a41e3ca3252588c919dde959854ecb9dff64",
+    "POWER.md": "9f9553d68b309b5540ef84b187fbbfe3be3b9d601e272b353fb4d4b24bef7163",
+    "README.md": "5aa025455377c309858d0f98b4a32047693a1c1842e711882f73df9288d8f729",
+    "REPORT.md": "f8d4a40e5863bd4e8f35d5da1fa88a56c754f4c7241b4baadc5a9f3e5bc37ac7",
+    "REVIEW_LOCK.md": "fa6215bbad3b4250f9685cd1a287d828477e4577c32e7f3ce80e197ea7e11451",
+    "WORKER_DONE.md": "5d815e7c213524a0bb89a839930738847c25255a56d2e6252b4970bc93c9bb6d",
+    "family15.py": "a691b6456ce158350bc6cd11d45b1a14414aa1f2cbf389e7631a495d30e713a7",
+    "freeze.json": "043b3ea8ce3754ec1c66f9c2fcc565359d37ce59914db8540185f514b8ea9b08",
+    "global_ledger.json": "d8ca76748d79d3aae9884f4e1c8e071a4f783b58e103bcaa623b46e10b3415a4",
+    "oracle.json": "12de08247eefad25f43efdf3f7cf48d0c7a6e6c1718dd3680ed2a540268471f1",
+    "oracle15.py": "cf5b6ef7824f88e78246266a48f4a8126f079af086ae31537d5f848555dd2a9c",
+    "peer_locks.json": "84505bd6857fad7624add034724db8d8d5ce60913a881c5ba9f82689ef61c273",
+    "peers.json": "fd9da4ae52f1e148a0294e5b4dae78388be9ef6b97a3748fb78d8b048a57b645",
+    "reconcile15.py": "bdc04c47c044d1ee3b093855a63cd76e056c71fb2850ae931f43021c3f4d9c28",
+    "recount15.py": "15d7b73c82f12198e21ecc03bcfc220bd2109a690592b03d33f17a37cf2279c1",
+    "run_checks.py": "4df8799e0b47c039aac696448ea50e1ee2e2f7bdfc55856491b73b484655a74e",
+    "test_oracle15.py": "190b4986581670df920e6145427abb43170657083a185088e4be17a245adad12",
+    "verify15.py": "950271a545cef653653de7123b478a5a6a05a1347a3acf88182a599870fdf767"
+  }
+}

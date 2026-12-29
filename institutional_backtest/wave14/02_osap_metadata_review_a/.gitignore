@@ -1,0 +1,4 @@
+.local_projection
+__pycache__/
+names.json
+names_a.py

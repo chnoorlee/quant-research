@@ -1,0 +1,38 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "tree": "56e99603b25e1aa498c68df900b46d62f8b560c5",
+  "freeze": "b911cb25ad9d5b20de4535a066f6018d368e803c",
+  "first_parser": "0f60cb0bb82cb2144b2cf12f45ce36186e0a9fef",
+  "sources": [
+    {
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol{}.txt",
+      "hashes_and_utc_times": "evidence.json receipts",
+      "license": "FINRA public noncommercial research, raw excluded"
+    },
+    {
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "usage": "manual scheduled session reference only"
+    }
+  ],
+  "commands": [
+    "python3 -B cnms10.py initial",
+    "python3 -B cnms10.py 20261228",
+    "python3 -B replay10.py --local > evidence.json",
+    "python3 -B replay10.py",
+    "python3 -B -m unittest -v test_cnms10",
+    "python3 -B replay10.py --local | cmp - evidence.json"
+  ],
+  "tests": "8 passed, private replay byte-identical",
+  "sha256": {
+    "cnms10.py": "212a6b22b861d0c3a5a53799beed5a4276b4c5846bb29c8fa88538c0129bfff0",
+    "replay10.py": "a3abb4a6e5614d2e9d5bd6eda76ef0e3342b84fbc9621ae718ef1795628121e0",
+    "test_cnms10.py": "df368c1a166a04719f2ca12d096721d10e1181b90dc0a59a324c0ce5b73aca56",
+    "preregistration.json": "dfb7d70e2e344675390bb71afeb1d6dabd48ece839ca43152c85167d020a4608",
+    "evidence.json": "1df2f0da59baba5b12e128c3f36b055342f33e9cf1d75ee7e1987a838ce8ac88",
+    "candidate_ledger.json": "abfe70fc8bcd62e857f2bae78b8614e2396fd9877e4dea6a8ee1f5870e36c145",
+    "README.md": "e3cb493b66344be90493b7ba0a496d41f16a8c3fb391352adc5a40bd340ebcfb",
+    "REVIEW.md": "f85053bdd178b47a05e0954dc72a9fc932a37c4db9e9ab0055a34f381ee7fc53",
+    "../../next_wave/04_us_finra_flow/audit.json": "f3efa1b97ff5c54bcd3dcc65c7c3f5db8967141a6027e25353ad591b53be0fc3",
+    "../../alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75"
+  }
+}

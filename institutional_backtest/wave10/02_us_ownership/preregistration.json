@@ -1,0 +1,11 @@
+{
+ "replication":"W9_02_form4_retention_v1",
+ "id":"W10_02_2025_coverage",
+ "nonbaseline_trials":0,
+ "scope":"2025 calendar filing dates, SEC 2025 Q1-Q4 plus 2026 Q1 spillover. No overlap with W9 events but market cache previously studied. Historical exploratory only. If incomplete report partial coverage only. No return search.",
+ "universe":"Original config 30 exact ticker/CIK pairs (Wave9 plus GOOGL 1652044, BRK-B 1067983). Parallel availability census all US SEC filing CIKs with valid identifiers and direct S rows regardless of listing, not an investable second strategy.",
+ "source":"SEC public Form345 quarterly downloads, data.sec.gov recent submissions timestamp audit first three filing issuers by numeric CIK in panel, no redistribution. Existing yfinance research cache only.",
+ "hypothesis":"Small direct sales may reflect liquidity and retained incentives. Inherit Wave9 preregistration verbatim for formula, 5% threshold, long only, 20 sessions, paired EW30 and all-sale baselines, 0/5/10/25/50 bp per side and rejection.",
+ "timing":"Filing date proxy for coverage, first strictly later session close then next open. Require verified public dissemination by that close for performance. No amendment backfills. Global accession deduplication then maximum issuer-close and suppress overlapping issuer intervals across quarters.",
+ "gate":"Require 30 distinct candidate panel CIKs, full archives, exact dissemination, verified PIT universe and delisting, corporate actions, full paired opens and positive volumes before returns. Otherwise blocked, no returns. Report issuer concentration and effective clusters via inverse Herfindahl, no inference."
+}

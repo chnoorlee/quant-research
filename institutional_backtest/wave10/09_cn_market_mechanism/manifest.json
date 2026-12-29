@@ -1,0 +1,32 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "registration": "cb9261327c5cc6509b4b6a3ea1f38c610f79bc1b",
+  "utc": "2026-12-29T02:32:52.663146+00:00",
+  "python": "3.12.16",
+  "sources": "evidence.json, comparison.json, stability.json include query URLs, UTC, HTTP, successful body hashes and failures. Only public reading assumed, no redistribution rights inferred. SSE rule web index separately consulted 2026-12-29 UTC, no byte hash.",
+  "commands": [
+    "python3 fetch09.py > evidence.json",
+    "python3 cross09.py > comparison.json",
+    "python3 stability09.py > stability.json",
+    "python3 bounds09.py > rejected.json",
+    "python3 bounds09.py | cmp - rejected.json",
+    "python3 -m unittest -q test_wave10_cn09",
+    "../../../../../../workers/09_cn_market_mechanism/institutional_backtest/next_wave/09_cn_market_mechanism/.venv/bin/python -B -m pytest -p no:cacheprovider -o addopts=\"\" -q test_wave10_cn09.py"
+  ],
+  "tests": "9 passed unittest and pytest, offline report identical",
+  "sha256": {
+    "README.md": "8473f2abd814246b7da844558b52ca17c047ce16e22070a30f256bfc4596e41a",
+    "REVIEW.md": "c273f6f2a83b75fe0295d03adffdd1313a8fa7682eb3b68e4b7013fe6db84fd2",
+    "bounds09.py": "e38b293ae722e395950748785747d536c82867056256e97e8f815b29a8edf1fa",
+    "candidate_ledger.json": "227f31caf85e42d9e46db094ee6c90c59dabe30c36a6d5f6baaf6b7a0ac79d45",
+    "comparison.json": "05bfeb817d393ba11ac04b0d87a3a91b9ab03e78aeee889edc59fe7917e2aef9",
+    "cross09.py": "9fea6de853bea85328c2f2924154cd9c6d197a47cdcf45dcd9c99958de5ab092",
+    "evidence.json": "04dfd9298c51f3828dae8569b2b052cbc20c58c19a5e5b5614563e5e1fd87464",
+    "fetch09.py": "ead873ca39d9bb4cf06670e56f39a1eb949840bfded4e939eaad2a8ddbbdc515",
+    "preregistration.json": "8ccae86bc400121095100d1bb54dcf345e948cefafad931d1b170d6c9215f878",
+    "rejected.json": "9c9f6e69cb3489be54d9d6377cf92d009dcea361dd0c1f91fedee724da94305e",
+    "stability.json": "31a01c132b0b7e94f7377f45c183f8228be47959a9ba4937437af01a50f8045a",
+    "stability09.py": "ba82c6a67cbae9e74944796926cf2c55f456a734e793464cf305a79cb02ec519",
+    "test_wave10_cn09.py": "fe116efaaa08e6610cf88174ef32ed8cc3e170ab380633e977da400d9e6f5370"
+  }
+}

@@ -1,0 +1,76 @@
+{
+ "AM":{
+  "paper":"Fama & French, The Cross-Section of Expected Stock Returns",
+  "doi":"10.1111/j.1540-6261.1992.tb04398.x",
+  "issue":"1992-06","public_marker":"1992-06","pages":"427–465",
+  "locator":"Journal Table III, PDF pp. 13–14 and market leverage discussion PDF p. 19",
+  "primary":"https://www.efalken.com/pdfs/famafrench1992.pdf#page=14",
+  "additional":"https://afajof.org/issue/volume-47-issue-2/",
+  "sample_end":"1990-12","sample_scope":"Published July 1963–December 1990 cross-section, not a reconstructed vendor series.",
+  "side":"Higher market leverage A/ME is the positive side in the paper's joint leverage interpretation. Exact OSAP definition and exposure controls unverified.",
+  "mechanism":"Market valuation scaled by assets. Same source as BMdec and BookLeverage. Investigate prior value exposure before any independent count.",
+  "release_limit":"Publisher month is an upper bound only. Earliest circulation unresolved."
+ },
+ "AOP":{
+  "paper":"Frankel & Lee, Accounting valuation, market expectation, and cross-sectional stock returns",
+  "doi":"10.1016/S0165-4101(98)00026-3",
+  "issue":"1998-06","public_marker":null,"pages":"283–319",
+  "locator":"Article p. 283, receipt and acceptance line. Exact AOP table unverified.",
+  "primary":"https://www.sciencedirect.com/science/article/pii/S0165410198000263/pdf#page=1",
+  "additional":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=105768",
+  "sample_end":null,"sample_scope":"Dictionary end year 1993 only. Analyst forecast dates do not establish the terminal evaluation month.",
+  "side":"Dictionary minus means lower optimism. Original sign and construction unresolved.",
+  "mechanism":"Analyst optimism. Check AnalystValue and PredictedFE from the same paper, avoid treating related revisions as independent.",
+  "release_limit":"Publisher issue June 1998 precedes printed acceptance on 7 August 1998. A related Book-to-Market Effect manuscript has a different title. Neither provides a safe exact original release. Withhold even a publication upper bound pending resolution."
+ },
+ "Activism1":{
+  "paper":"Cremers & Nair, Governance Mechanisms and Equity Prices",
+  "doi":"10.1111/j.1540-6261.2005.00819.x",
+  "issue":"2005-12","public_marker":"2005-11-10","pages":"2859–2894",
+  "locator":"Publisher sample description and NYU manuscript PDF p. 10 for dates, pp. 2, 13–14 for conditional contrasts",
+  "primary":"https://pages.stern.nyu.edu/~rengle/Nair.pdf#page=10",
+  "additional":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=938528",
+  "sample_end":"2001-12","sample_scope":"September 1990–December 2001 in both the article sample description and the NYU manuscript.",
+  "side":"Higher takeover vulnerability conditional on stronger internal monitoring. Not a verified unconditional raw score. Index coding matters.",
+  "mechanism":"Interaction between outside control and blockholder monitoring. Activism2 reverses the conditioning axis in the same paper. Check Governance overlap.",
+  "release_limit":"Publisher explicitly dates first publication. Multiple SSRN versions prevent certifying earliest public release from that record alone."
+ },
+ "AdExp":{
+  "paper":"Chan, Lakonishok & Sougiannis, The Stock Market Valuation of Research and Development Expenditures",
+  "doi":"10.1111/0022-1082.00411",
+  "issue":"2001-12","public_marker":"2002-12-17","pages":"2431–2456",
+  "locator":"Publisher issue record and abstract, NBER 7223 cover. Advertising table and final month not pinned.",
+  "primary":"https://onlinelibrary.wiley.com/doi/abs/10.1111/0022-1082.00411",
+  "additional":"https://www.nber.org/papers/w7223",
+  "working_paper_issue":"1999-07",
+  "sample_end":null,"sample_scope":"Dictionary gives 1996 for AdExp and 1995 for RD. Do not transfer the latter to advertising.",
+  "side":"Dictionary plus indicates higher advertising intensity. Whether the early version uses the same scaling and side remains unresolved.",
+  "mechanism":"Expensed intangible investment. Common DOI with RD. Closely related to brand capital and research spending.",
+  "release_limit":"Publisher web marker is later than issue. NBER issuance establishes a paper-level record only. Advertising leg equivalence across versions unverified."
+ },
+ "AgeIPO":{
+  "paper":"Ritter, The Long-Run Performance of Initial Public Offerings",
+  "doi":"10.1111/j.1540-6261.1991.tb03743.x",
+  "issue":"1991-03","public_marker":"1991-03","pages":"3–27",
+  "locator":"Published p. 3, Table IV and Table IX age discussion. Verify exact portfolio mapping separately.",
+  "primary":"https://site.warrington.ufl.edu/ritter/files/The-Long-Run-Performance-of-Initial-Public-Offerings-1991-03.pdf#page=1",
+  "additional":"https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1991.tb03743.x/full",
+  "sample_end":null,"sample_scope":"1975–1984 issue cohort plus multiyear follow-up. Dictionary 1987 end year does not identify the final observed month.",
+  "side":"Dictionary plus corresponds to older issuers. Do not infer exact original trade direction from a regression age variable.",
+  "mechanism":"Firm maturity at flotation. Same source as IndIPO. Check firm age and listing-age controls.",
+  "release_limit":"Earlier presentation dates in acknowledgements do not establish a public manuscript posting."
+ },
+ "AnnouncementReturn":{
+  "paper":"Chan, Jegadeesh & Lakonishok, Momentum Strategies",
+  "doi":"10.1111/j.1540-6261.1996.tb05222.x",
+  "issue":"1996-12","public_marker":"1996-12","pages":"1681–1713",
+  "locator":"NBER 5375 PDF pp. 7, 23–24. Journal volume 51 issue 5. Terminal month assigned to working paper only.",
+  "primary":"https://www.nber.org/system/files/working_papers/w5375/w5375.pdf#page=7",
+  "additional":"https://www.nber.org/papers/w5375",
+  "working_paper_issue":"1995-12","working_paper_end":"1992-12",
+  "sample_end":null,"sample_scope":"December 1992 in working-paper sample. Exact endpoint in the published signal-specific definition unresolved.",
+  "side":"Dictionary plus means a stronger announcement response. Working paper discusses announcement-based sorting. Exact event timing and replicator sign unresolved.",
+  "mechanism":"Delayed reaction to earnings information. Check shared paper with REV6, prior earnings and momentum definitions, and distinguish unsigned 8-K events.",
+  "release_limit":"NBER links the December 1995 issue to the December 1996 article. Neither proves the first ever public timestamp of the exact variable."
+ }
+}

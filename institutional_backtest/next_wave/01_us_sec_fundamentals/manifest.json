@@ -1,0 +1,31 @@
+{
+  "base": "c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "preregistration": "dcc1e708b5850921e833b1c7abd9d1dcd3b89a43",
+  "commands": [
+    "python filings.py",
+    ".venv/bin/python study.py",
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -q test_sec_cash.py"
+  ],
+  "environment": "Python 3.12.16 pandas 2.2.3 pyarrow 25.0.1 pytest 9.2.0",
+  "sources": {
+    "SEC": "sources.json (UTC, URL, status, SHA256), public EDGAR fair access, no raw redistribution or license grant assumed",
+    "yfinance": "pinned repository research cache, no redistribution, 2026-08-08T06:55:03.766222+00:00",
+    "cache_sha256": {
+      "../../data_cache/manifest.json": "7cbc25c84a61dbdd066344ef1ff9241c50e0a92d57bf5a68b25d16be6b53578c",
+      "../../data_cache/benchmark.parquet": "3ce2ca00ba98909d1fd52446c058fa35d14bfea9a18a50e7ebf93abf19804274",
+      "../../data_cache/open.parquet": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+      "../../data_cache/volume.parquet": "ab5c48548c4cf5f49c8b942fcd49b5f7f45e9a735fa665456fc2401d77ab50d3"
+    }
+  },
+  "generated_sha256": {
+    "sources.json": "9e6f99076a32b9313bc4e863758fe64fec4ced5952941ff0d80cef4004d960ea",
+    ".scores.json": "25ec391135a629c182034d995718f3611e39d98f42e45c75378cd6c57d735118",
+    "results.json": "f64a0fdb890fb07a89d1b2101efcf2fa6c1ec9c78cb4e226b34c3b4ad7c32ca5",
+    "candidate_ledger.json": "258aab156958f5e4ca2b758a4fb63062470e0a4fba02d99a94c760a97f52392c"
+  },
+  "local_only": [
+    ".scores.json"
+  ],
+  "tests": "10 passed, including real panel regression",
+  "research_only": true
+}

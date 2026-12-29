@@ -1,0 +1,147 @@
+{
+  "records": [
+    {
+      "key": "rules",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/repeal/rules/c/c_20250612_10824490.shtml",
+      "utc": "2026-12-29T02:28:40.922066+00:00",
+      "http": 200,
+      "final": "https://www.sse.com.cn/lawandrules/sselawsrules2025/repeal/rules/c/c_20250612_10824490.shtml",
+      "sha256": "3f69d1b3bdeac2f395e63cc84976fac5efccabd1fcbf5d96511d9d1455e1d58b",
+      "mentions": []
+    },
+    {
+      "key": "calendar",
+      "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20231226_5733939.shtml",
+      "utc": "2026-12-29T02:28:46.468379+00:00",
+      "http": 200,
+      "final": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20231226_5733939.shtml",
+      "sha256": "168656590f8d3ada12dfbf117cd318b05effacfc951520128f55cdd65e8c6f41",
+      "mentions": [
+        "2024年部分节假日"
+      ]
+    },
+    {
+      "key": "auction",
+      "url": "https://tushare.pro/document/2?doc_id=353",
+      "utc": "2026-12-29T02:28:49.617750+00:00",
+      "http": 200,
+      "final": "https://tushare.pro/document/2",
+      "sha256": "652905e31eb12426b78c86342688987df7aaf07fa2f916071c7cb9c477b57ce2",
+      "mentions": [
+        "开盘集合竞价",
+        "stk_auction_o",
+        "单独开通权限"
+      ]
+    },
+    {
+      "key": "bands",
+      "url": "https://tushare.pro/document/2?doc_id=183",
+      "utc": "2026-12-29T02:28:54.703678+00:00",
+      "http": 200,
+      "final": "https://tushare.pro/document/2",
+      "sha256": "14837ce03c961f0dbbd9c85d48ee660341dfa9acaf00fe05b4709e8719942980",
+      "mentions": [
+        "开盘集合竞价",
+        "stk_limit",
+        "2000积分"
+      ]
+    },
+    {
+      "key": "qq600327",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600327,day,2024-11-29,2024-12-03,10,",
+      "utc": "2026-12-29T02:28:57.253490+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "2e512fefe9bb12a7a22490a5dfb96ec91fec073478e2a31bf79609f555068a2a",
+      "dates": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ]
+    },
+    {
+      "key": "yahoo600327",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/600327.SS?period1=1732838400&period2=1733270400&interval=1d",
+      "utc": "2026-12-29T02:29:01.194261+00:00",
+      "error": "HTTPError",
+      "http": 429
+    },
+    {
+      "key": "qq600628",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600628,day,2024-11-27,2024-11-29,10,",
+      "utc": "2026-12-29T02:29:03.881613+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "9b53fa74e739456a501fd316a3bd824353aa664b81e80961d985b627a5e63e41",
+      "dates": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ]
+    },
+    {
+      "key": "yahoo600628",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/600628.SS?period1=1732665600&period2=1732924800&interval=1d",
+      "error": "stopped_after_denial"
+    },
+    {
+      "key": "qq603777",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603777,day,2024-12-24,2024-12-26,10,",
+      "utc": "2026-12-29T02:29:07.122820+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "839e7939996f2f79a19f84e7815956dbed483ed9a91f35d56cbb9723eb8dca66",
+      "dates": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ]
+    },
+    {
+      "key": "yahoo603777",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/603777.SS?period1=1734998400&period2=1735257600&interval=1d",
+      "error": "stopped_after_denial"
+    }
+  ],
+  "checks": {
+    "600327": {
+      "expected": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ],
+      "daily_union": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ],
+      "matching": []
+    },
+    "600628": {
+      "expected": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ],
+      "daily_union": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ],
+      "matching": []
+    },
+    "603777": {
+      "expected": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ],
+      "daily_union": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ],
+      "matching": []
+    }
+  }
+}

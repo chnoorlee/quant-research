@@ -1,0 +1,30 @@
+{
+  "scope": "synthetic independent Gaussian null only",
+  "rows": 131072,
+  "columns": [
+    "development",
+    "validation",
+    "historical_veto",
+    "all_three"
+  ],
+  "nominal": 0.0007246376811594203,
+  "known_variance_counts": [
+    108,
+    88,
+    109,
+    0
+  ],
+  "hac_counts": [
+    475,
+    690,
+    729,
+    0
+  ],
+  "jensen_bound": [
+    0.0011583819,
+    0.0014056897,
+    0.0014056897
+  ],
+  "actual_returns_opened": false,
+  "threshold_changed": false
+}

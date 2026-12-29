@@ -1,0 +1,28 @@
+{
+  "screened": {
+    "discovery": {
+      "STAR": 3,
+      "bond": 1,
+      "later_purpose_change": 1,
+      "outside_year_bond": 1
+    },
+    "diagnostic": {
+      "STAR": 2,
+      "later_result_2025_009": 1,
+      "bond": 1,
+      "outside_year": 2
+    }
+  },
+  "same_pdf_pairs": 2,
+  "first_id_matches_before": 2,
+  "first_id_matches_after": 1,
+  "linked_first_filing": 1,
+  "conflicting_disclosure_dates": true,
+  "verified_publication_times": 0,
+  "executable_paths": 0,
+  "prospective_days": 0,
+  "net_excess": null,
+  "p_value": null,
+  "alpha_found": false,
+  "status": "data_blocked"
+}

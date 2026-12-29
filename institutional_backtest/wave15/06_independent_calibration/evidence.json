@@ -1,0 +1,139 @@
+{
+  "alpha_found": false,
+  "analytical": {
+    "56": {
+      "ar65_effective_n": 12.376289,
+      "ar65_expected_hac_over_target": 0.583885,
+      "common_intercept_effective_n": 3.79661,
+      "expected_iid_hac": 0.880102041,
+      "iid_hac_size": 0.0052556854,
+      "iid_sign_size": 0.0003427821,
+      "iid_t_size": 0.0007246376811594203,
+      "independent_full_blocks_7": 8,
+      "integration_error_estimate": 8.811e-12,
+      "max_uniformly_valid_power_against_positive_component": 0.0022462633685884467,
+      "min_block_flip_p": 0.00390625,
+      "minimum_sign_count": 41,
+      "n": 56,
+      "rare_no_jump_lower": 0.32259693644685267
+    },
+    "80": {
+      "ar65_effective_n": 17.461024,
+      "ar65_expected_hac_over_target": 0.616247,
+      "common_intercept_effective_n": 3.855422,
+      "expected_iid_hac": 0.915,
+      "iid_hac_size": 0.0034600926,
+      "iid_sign_size": 0.0005263674,
+      "iid_t_size": 0.0007246376811594203,
+      "independent_full_blocks_7": 11,
+      "integration_error_estimate": 5.36e-12,
+      "max_uniformly_valid_power_against_positive_component": 0.0036478322470034426,
+      "min_block_flip_p": 0.00048828125,
+      "minimum_sign_count": 55,
+      "n": 80,
+      "rare_no_jump_lower": 0.19864885008204064
+    },
+    "112": {
+      "ar65_effective_n": 24.244872,
+      "ar65_expected_hac_over_target": 0.638185,
+      "common_intercept_effective_n": 3.895652,
+      "expected_iid_hac": 0.93877551,
+      "iid_hac_size": 0.002462145,
+      "iid_sign_size": 0.0004302842,
+      "iid_t_size": 0.0007246376811594203,
+      "independent_full_blocks_7": 16,
+      "integration_error_estimate": 2.91e-13,
+      "max_uniformly_valid_power_against_positive_component": 0.006963064787065995,
+      "min_block_flip_p": 1.52587890625e-05,
+      "minimum_sign_count": 74,
+      "n": 112,
+      "rare_no_jump_lower": 0.1040687834048947
+    },
+    "160": {
+      "ar65_effective_n": 34.42371,
+      "ar65_expected_hac_over_target": 0.654818,
+      "common_intercept_effective_n": 3.92638,
+      "expected_iid_hac": 0.956875,
+      "iid_hac_size": 0.0018251083,
+      "iid_sign_size": 0.0005614526,
+      "iid_t_size": 0.0007246376811594203,
+      "independent_full_blocks_7": 22,
+      "integration_error_estimate": 6.481e-12,
+      "max_uniformly_valid_power_against_positive_component": 0.01836321854114389,
+      "min_block_flip_p": 2.384185791015625e-07,
+      "minimum_sign_count": 101,
+      "n": 160,
+      "rare_no_jump_lower": 0.03946136563891706
+    }
+  },
+  "capital": 0,
+  "denominator": 69,
+  "error_budget_per_tail": "1/40960",
+  "methods_meeting_every_bound": [],
+  "min_independent_signs": 11,
+  "min_plus_one_draws": 1380,
+  "new_trials": 0,
+  "positive_component_min_n_for_80pct": 347,
+  "prior_trials": 61,
+  "rare_short_all_zero_lower": 0.020673144152819286,
+  "stages": [
+    {
+      "covered": 18,
+      "iid_reference_checks": 18,
+      "null_counts": {
+        "hac6": {
+          "below": 23,
+          "counterexample": 87,
+          "unresolved": 2
+        },
+        "sign": {
+          "below": 24,
+          "counterexample": 40,
+          "unresolved": 48
+        },
+        "sym_e": {
+          "below": 90,
+          "counterexample": 21,
+          "unresolved": 1
+        },
+        "t_iid": {
+          "below": 22,
+          "counterexample": 39,
+          "unresolved": 51
+        }
+      },
+      "stage": 0
+    },
+    {
+      "covered": 18,
+      "iid_reference_checks": 18,
+      "null_counts": {
+        "hac6": {
+          "below": 23,
+          "counterexample": 87,
+          "unresolved": 2
+        },
+        "sign": {
+          "below": 34,
+          "counterexample": 40,
+          "unresolved": 38
+        },
+        "sym_e": {
+          "below": 90,
+          "counterexample": 21,
+          "unresolved": 1
+        },
+        "t_iid": {
+          "below": 22,
+          "counterexample": 39,
+          "unresolved": 51
+        }
+      },
+      "stage": 1
+    }
+  ],
+  "synthetic_only": true,
+  "threshold": "strict 1/1380",
+  "verified_days": 0,
+  "zero_hits_min_paths": 14651
+}

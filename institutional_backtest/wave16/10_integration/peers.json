@@ -1,0 +1,60 @@
+{
+  "01_group_weight_engine": {
+    "commit": "29923c94e507a73a183e40733f1d4cea12a1d53c",
+    "tree": "db94b4882acba5a24d8ad1cba87a78c280bda0e5",
+    "sha256": {
+      "METHOD_LOCK.md": "6d2b9ef491145db967984eaa4db11b11e9785580ab77ea5360bae53bd9a8fb28",
+      "README.md": "3b6ab789de8c923b8a26c12bed458a7f45e9dc67bc4a86fd69fb873300fb7abb",
+      "REVIEW.md": "bfcf92d270a1658a1840855acbd2871c29b6ff6d87dd756ef0ca3231d0ed692a",
+      "WORKER_DONE.md": "94715212dea039dc6fc79aa2dabc18b74982cf55f8ee5d64b5f86ff8ae0b8fbf",
+      "candidate_ledger.json": "43d58dcc4e4137b7d617d17eef0170f7e41621d6d0e88255e88f1d4ca328e163",
+      "graph.json": "773e512642bfb11a48d8eb127f929edc842e70b4489fc9dbe6fc50425b67995b",
+      "group16.py": "9ae3d9cc102ff7858c17a31af911d10a38b366fb0d0b61168cbf74884c63fdde",
+      "manifest.json": "1a3bf4551a1498b8f2eae62c4cfa64c1d8af2e4c0443a95da2b44a43255b7e18",
+      "metadata16.py": "e18eddc4769fe896dfbca93411c669735c68916efdaf304226fdf86ce97c6dae",
+      "preregistration.json": "54b636b9aa8cd6c36b75ba873b07566553868dd3ac55bb19b7fce5f42fbf1723",
+      "synthetic16.py": "4e1eed953c832685c679de61c1dfc96fb8635786e64ee65ce673e255b254c9d7",
+      "synthetic_audit.json": "be4d918863cfe96fef950c17939a11d9e6750ca9a08357d7416d0e600d3063d0",
+      "test_w16_source_weight_kernel.py": "da14d95bb623d927d20eca7d68e2aa29425c55d8b8db2b3b54b920a304b59aa2"
+    }
+  },
+  "02_group_metadata": {
+    "commit": "0c964907ae4848084cb604560bdbdec66736f6e3",
+    "tree": "75d963b19e72e30a04033d5bd8cdeafef8cc1e4f",
+    "sha256": {
+      ".gitignore": "d725b23da25b9d2cd4b6aa303a5f4fcf59e37f9750e5fcbca995a74d3921056a",
+      "README.md": "40acf47900a3d7f2ef0b6afbd3450b45e7245fb0f85d38430122b8881841a0d6",
+      "WORKER_DONE.md": "e1f87b61dee4e251ee7fbc99191f9441e7fe089261045351a94d11ef582c6ce5",
+      "candidate_ledger.json": "60cd3c76fe4f884ebc20f0fbadfbce0c8c89f50cd9e81943402df1fd9f2970c4",
+      "challenge16.py": "7710dbdf0b9e2a32909441c7193edd8545d611361ff93267aba5451c2087c3b0",
+      "fragility.json": "458b04ed0766f37ccedcffbd6fbe329fd7fab15fd270621e3a04a67df128fc7b",
+      "graph.json": "6bb040417a4c0837091261a7175e92688ef707e6f7fe84a662d99702327fabe1",
+      "grouping16.py": "a1d52b4e6ce0a749af80212558357b630b9dc104986182d45c3740a26b97b9f9",
+      "manifest.json": "9cc8356b96f4edfb5d2c2f4cac33c7b26e77ebd2e55badf3899d8754915406b6",
+      "metadata.json": "1e5f109655950ff766eed28a980a6be5d6b18880c5375eb38a94d53262c4ae5e",
+      "pins.json": "a1c661482eb4870d7cb51f01e5dbe93316c5b1748c29501dbfb448d5037a529c",
+      "policy.json": "c90edbb76e2ea617ea57e2e3cecdd31f5e170ea58f72dd365f6152ff8b007bf7",
+      "preregistration.json": "49834ff9cba0c8350e42cbd7eafe550ae5d2113afbcfbd87af62003a7fdf5937",
+      "project16.py": "981c54060ed58068f2ed3eece79cc5484dc5a1565ab0f54c3483b3570ed176c9",
+      "test_group16.py": "59378f99adc67179bda76c84d9c5a8878c50055ce6c3abb1fef1bd1a44308c56"
+    }
+  },
+  "06_group_audit": {
+    "commit": "4091eee0806519b2848847f726b472511fea29e3",
+    "tree": "3650d10c7e3565f96ccd483abde314ec4412f8a8",
+    "sha256": {
+      "README.md": "eba74ddb0a87d84fc749246f10a03d2811061fe582f828d333fda2405003dddb",
+      "SHA256SUMS": "bbdc29f33421c598fef44e8b35c68faf0fa36f8df0ca768ed05c9cb75a7624f1",
+      "WORKER_DONE.md": "3e8b000352a82380b014692b8d8deb6a631315345018154182146d0f05f2f02e",
+      "audit16.py": "c3f4329bdb529368853800dc2f091ee1fba362600d77501fc336e4bb97d9ce88",
+      "candidate_ledger.json": "49eb8a7e2050cc21e255656332d68b2c2bc5de4ebeff90f721a86e619fb46115",
+      "evidence.json": "7e45e74f4369559c784dd1ab7667e1d2bccda749f2c79a1f1d863c7994748474",
+      "lock.json": "f1f6410a693449589b6c3bebf7650b7cf44a32d689f47fd5779b655be136ff73",
+      "manifest.json": "d632131e626864a9cf9b70eda0c1a540cd13672818313e818bad8efdfbb71e2b",
+      "pointer16.py": "688e54a5b5a5002c354e78425799ad7ae6d34765ca9e291384f905171ba1cba7",
+      "proxy_scope.md": "640e80f30e04be07e83e9ff16e98b3bff484058395e2a8a0d7f7ee87a01c892b",
+      "receipts.json": "adc76ce385c3b95ff1fe33fe329bf602992cb25abb56d8500b3dfae010a18e84",
+      "test_group16.py": "0e641eadb1c72228ed53455b4a0c21811ab4270f455f9a16b9ce26faf7dc6aba"
+    }
+  }
+}

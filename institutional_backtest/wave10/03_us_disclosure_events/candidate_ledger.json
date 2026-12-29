@@ -1,0 +1,22 @@
+{
+  "prior_trials": 49,
+  "new_candidates": 0,
+  "candidates": [],
+  "historical_survivors": 0,
+  "alpha_found": false,
+  "prospective_days": 0,
+  "status": "NO_LIVE_ALPHA_FOUND",
+  "replications": [
+    {
+      "id": "W10_03_replication",
+      "parent": "W9_03_SEC202_attention_v1",
+      "recent": "blocked JPM BAC short coverage",
+      "extended": "rejected",
+      "reason": "24 dates <30, primary negative, adjusted p=1",
+      "evidence": [
+        "round_b.json",
+        "round_c.json"
+      ]
+    }
+  ]
+}

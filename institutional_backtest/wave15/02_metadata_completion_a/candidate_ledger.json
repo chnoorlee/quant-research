@@ -1,0 +1,10 @@
+{
+  "prior_registered": 61,
+  "prior_denominator": 69,
+  "new": 0,
+  "candidates": [],
+  "historical_survivors": 0,
+  "prospective_days": 0,
+  "alpha_found": false,
+  "decision": "STOP_NO_REOPEN"
+}

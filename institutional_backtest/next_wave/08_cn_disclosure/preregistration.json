@@ -1,0 +1,13 @@
+{
+ "registered_utc":"2026-12-29T02:02:45Z",
+ "candidate_id":"cn08_cash_backed_growth_v1",
+ "nonbaseline_count":1,
+ "mechanism":"Underreaction to annual earnings growth supported by operating cash receipts. Slower recognition of cash conversion may lead to drift.",
+ "sample":"Research only. Purposive surviving liquor peers SSE 600519 and SZSE 000858 FY2023 and FY2024 initial annual report summaries. Four issuer-years, no selection or untouched split.",
+ "formula":"Attributable net profit current > prior > 0 and operating cash flow current >= current attributable net profit, in CNY as printed in original annual summary. Binary equal event weight.",
+ "time":"Require verified public release timestamp Asia/Shanghai linked to original version. Ignore report period as availability. First exchange close on a strictly later local date, enter following session open, exit five exchange sessions after entry at open.",
+ "missing":"Audit date-only documents separately. No imputation. Block performance on unverified vintage, timestamp, missing official sessions, status, limits, delisting or corporate-action path. Skip blocked entries, unresolved exits invalidate sample.",
+ "execution":"Long-only 100 shares T+1, no halt or limit-open fills, audited event window free of actions. Commission 5 bp each side min 5 RMB, transfer allowance 0.1 bp each side, sell tax 5 bp, slippage 5 bp each side, stress total commission+slippage 0/5/10/25/50 bp per side before floor.",
+ "baseline":"Zero cash and unconditional equal-event long with same execution and costs.",
+ "decision":"Reject direction if mean net at base cost <= cash or <= unconditional. If no eligible observations or incomplete evidence mark blocked. Always research_only, no inferential or live claim."
+}

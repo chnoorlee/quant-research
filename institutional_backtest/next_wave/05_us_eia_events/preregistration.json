@@ -1,0 +1,13 @@
+{
+  "id":"w9_05_wpsr_draw_v1",
+  "registered_utc_host":"2026-12-29T02:02:19Z",
+  "nonbaseline_count":1,
+  "mechanism":"US commercial crude draws may indicate a tighter physical market and delayed repricing of producer cash flows. Directional change, no consensus expectation.",
+  "sample":"Research-only pilot. All WPSR publications 2024 Q1 (13 expected). No selection, split, confirmation or OOS.",
+  "signal":"Use signed weekly change in US commercial crude excluding SPR from that issue's EIA summary. Draw (<0) = long XLE, else zero cash yield. No shorts.",
+  "timing":"Require dated EIA archive issues. If clock time unconfirmed, assume unavailable through 23:59 America/New_York publication day. Decide next NYSE session close, enter following open and exit next open, no overlap.",
+  "baselines":"Continuous XLE holding first entry to last exit, unconditional same-window XLE, same draw windows SPY market risk proxy. Compare event return of XLE minus SPY on draws vs non-draws.",
+  "costs":"0/10/25/50 bps per traded side including entry and exit, base 5 commission + 5 slippage. Adjust opens for distributions/splits.",
+  "gates":"If incomplete calendar, ambiguous issue vintage, missing values, incomplete adjusted opens, halts or invalid fills, stop performance evaluation. Audit available issue coverage and draw counts regardless. Unverified original release or price vintage at most exploratory. No revisions substituted.",
+  "reject":"Nonpositive draw minus other excess or failure to beat event baselines net at 10 bps rejects direction/economic case respectively. Small sample descriptive only. No promotion, frozen contract unchanged; global Bonferroni includes this attempt and all peers."
+}

@@ -1,0 +1,122 @@
+{
+  "archives": {
+    "Q2": {
+      "aff_0": 2807,
+      "aff_1": 2850,
+      "aff_false": 881,
+      "aff_true": 825,
+      "ambiguous_owner_3": 166,
+      "ambiguous_owner_4": 1022,
+      "director_control": 1412,
+      "director_flagged": 253,
+      "director_unknown": 709,
+      "excluded_3/A": 212,
+      "excluded_4/A": 713,
+      "original_3": 5284,
+      "original_4": 49832
+    },
+    "Q3": {
+      "aff_0": 2547,
+      "aff_1": 2846,
+      "aff_false": 812,
+      "aff_true": 718,
+      "ambiguous_owner_3": 129,
+      "ambiguous_owner_4": 826,
+      "director_control": 979,
+      "director_flagged": 167,
+      "director_unknown": 327,
+      "excluded_3/A": 100,
+      "excluded_4/A": 627,
+      "original_3": 3869,
+      "original_4": 33521
+    }
+  },
+  "coverage": {
+    "W12_02_director_alignment": {
+      "Q2": {
+        "all_classifiable_days": {
+          "control": 801,
+          "flagged": 118
+        },
+        "control": {
+          "disjoint_filing_dates": 63,
+          "disjoint_issuers": 668,
+          "first_issuers": 668
+        },
+        "flagged": {
+          "disjoint_filing_dates": 52,
+          "disjoint_issuers": 102,
+          "first_issuers": 102
+        },
+        "unclassified": {
+          "mixed": 24,
+          "unknown": 478
+        }
+      },
+      "Q3": {
+        "all_classifiable_days": {
+          "control": 594,
+          "flagged": 77
+        },
+        "control": {
+          "disjoint_filing_dates": 64,
+          "disjoint_issuers": 452,
+          "first_issuers": 536
+        },
+        "flagged": {
+          "disjoint_filing_dates": 40,
+          "disjoint_issuers": 65,
+          "first_issuers": 72
+        },
+        "unclassified": {
+          "mixed": 16,
+          "unknown": 212
+        }
+      }
+    },
+    "W12_02_plan_flag": {
+      "Q2": {
+        "all_classifiable_days": {
+          "control": 1992,
+          "flagged": 2106
+        },
+        "control": {
+          "disjoint_filing_dates": 63,
+          "disjoint_issuers": 795,
+          "first_issuers": 795
+        },
+        "flagged": {
+          "disjoint_filing_dates": 60,
+          "disjoint_issuers": 479,
+          "first_issuers": 479
+        },
+        "unclassified": {
+          "mixed": 102,
+          "unknown": 1193
+        }
+      },
+      "Q3": {
+        "all_classifiable_days": {
+          "control": 1832,
+          "flagged": 2150
+        },
+        "control": {
+          "disjoint_filing_dates": 62,
+          "disjoint_issuers": 351,
+          "first_issuers": 763
+        },
+        "flagged": {
+          "disjoint_filing_dates": 39,
+          "disjoint_issuers": 63,
+          "first_issuers": 511
+        },
+        "unclassified": {
+          "mixed": 108,
+          "unknown": 1156
+        }
+      }
+    }
+  },
+  "decision": "DATA_BLOCKED",
+  "performance": null
+}

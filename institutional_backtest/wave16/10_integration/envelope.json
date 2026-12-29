@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic_covariance_only",
+  "graph": "2c3e5a73f85a14419eb967ac6b0b4fcab93be205a6bafd50200b17ce43dadcfe",
+  "lower": "33327/63536",
+  "upper": "41101/28880",
+  "common_market_cap": "1763/21865",
+  "decimal": [
+    0.5245372702090154,
+    1.4231648199445983,
+    0.08063114566659044
+  ],
+  "real_returns_read": false
+}

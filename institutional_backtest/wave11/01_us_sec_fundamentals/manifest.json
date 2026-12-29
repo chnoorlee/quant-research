@@ -1,0 +1,27 @@
+{
+  "base": "ad9069ebe5a3a88b49045358521934b78972e187",
+  "preregistration": "0644083",
+  "before_fix": "4e03780",
+  "python": "3.12.16",
+  "vendor_access": false,
+  "license": "public metadata only, synthetic inputs, no licensed data or external time anchor",
+  "sources": "README.md public references",
+  "commands": [
+    "python3 -B -m unittest -q",
+    "python3 -I -B ../10_integration/local_run.py --synthetic"
+  ],
+  "tests": "18 synthetic tests after integration, Python 3.12.16",
+  "sha256": {
+    ".gitignore": "15c9f1b3ba65697e134c1d32d7145363dee19cd3808a6e2675d9ab40acc1f657",
+    "README.md": "ceb45d3c474a970f56397efe3e0dab15f0efcd9e2192ea4c0b04cf228dbacf5a",
+    "REVIEW.md": "f76bffd171e1dec3755e97ca699d24c6ed04fdd3c52481363d82c08d177079b5",
+    "WORKER_DONE.md": "58581c89baa266122a88ecc601de397e000b5def617cbf221306cbf3df21c189",
+    "candidate_ledger.json": "743354b4f1070ca6619aa100e78e4379b2f83a51d547e8dafbe5e3cbdce879c5",
+    "extract.sql": "ce2cfde7fae7ad1d6a6448521b43df649903fc93aeeb97b91d3605191f893aaa",
+    "offline_select.py": "0937c1e453b398f19ee7a24eb9fb39c775168b61e013ac6799f6bb4113a0ac99",
+    "preregistration.json": "d5cdf50baa503faf9f252d60d29b3fef8cc8be0e10ec0a291f088a7464e4031b",
+    "private_panel.py": "5cc094a383fa91259c14c53bef620490e348f0a8856689524816d9b354b63ec2",
+    "synthetic.py": "0f7ff26423ef5e1d76fde7e037a625604c3692e82a4269bdd21acaa3b08bac60",
+    "test_private_us.py": "19a276be37c75dadd1a3f0383edf2c64fb19513059198f0b318a002936280b3c"
+  }
+}

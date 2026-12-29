@@ -1,0 +1,8 @@
+{
+ "nonbaseline_count":1, "new_nonbaseline_count":1, "historical_survivors":0,
+ "alpha_found":false, "research_only":true, "prospective_days":0,
+ "candidates":[{"id":"w12_05_cpi_energy_pass_v1","status":"DATA_BLOCKED","result":"audit.json",
+ "independent_receipts":0,"expected":72,"effective_n":46.11225097666736,"minimum":48,
+ "reason":"Missing authenticated first-version receipts and insufficient effective sample",
+ "performance":null,"adjusted_p":null,"global_trials_floor":51}]
+}

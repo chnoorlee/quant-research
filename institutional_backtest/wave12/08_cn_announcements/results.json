@@ -1,0 +1,27 @@
+{
+  "scope": "synthetic titles only",
+  "legacy": [
+    "review",
+    "review",
+    "review",
+    "ignore",
+    "ignore",
+    "ignore",
+    "ignore",
+    "ignore"
+  ],
+  "repaired": [
+    "review",
+    "review",
+    "review",
+    "shadow",
+    "shadow",
+    "shadow",
+    "shadow",
+    "other"
+  ],
+  "frozen_hits": 3,
+  "real_import": "BLOCKED",
+  "performance": null,
+  "prospective_days": 0
+}

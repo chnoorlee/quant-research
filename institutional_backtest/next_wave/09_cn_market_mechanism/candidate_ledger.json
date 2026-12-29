@@ -1,0 +1,19 @@
+{
+ "batch":"09_cn_market_mechanism",
+ "nonbaseline_attempts":1,
+ "historical_survivors":0,
+ "alpha_found":false,
+ "release":"research_only",
+ "candidates":[{
+   "candidate_id":"CN09_SSE_CAPPED_CLOSE_V1",
+   "status":"data_blocked",
+   "sample":"historical_exploratory_2024",
+   "issuer_notices_checked":3,
+   "explicit_capped_close_mentions":2,
+   "complete_event_records":0,
+   "returns":null,
+   "p_value":null,
+   "reason":"No verified PIT panel, official bands, linked opening auction, benchmark and terminal replay. No performance inference.",
+   "synthetic_checks":"diagnostic.json"
+ }]
+}

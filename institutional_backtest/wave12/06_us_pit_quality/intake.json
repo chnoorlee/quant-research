@@ -1,0 +1,80 @@
+{
+  "host_utc": "2026-12-29T05:18:27.237600+00:00",
+  "roles": {
+    "01_us_sec_fundamentals": {
+      "registered": "2026-12-29T00:17:17-05:00",
+      "commit": "31ae429ff308169d14268b0de3db0d47de0b2672",
+      "sha256": "3a0b15146ab9d88a887806238522cc38f1566bf98abd7906c2021080beca1ac3",
+      "ids": [
+        "w12_sec_10k_filing_delay_change_v1"
+      ]
+    },
+    "02_us_sec_ownership": {
+      "registered": "2026-12-29T00:17:12-05:00",
+      "commit": "53bdab28af6abe1da94871842d501fd48b7c0b50",
+      "sha256": "7cbeb6cdc94e02ae1a59d525c53c0e652fcad73409b61e69697679a45e39d919",
+      "ids": [
+        "W12_02_plan_flag",
+        "W12_02_director_alignment"
+      ]
+    },
+    "03_us_8k_events": {
+      "registered": "2026-12-29T00:17:10-05:00",
+      "commit": "9c2a27dd9b7345d36c817d9f5598bbda1bb71a74",
+      "sha256": "894df071cbe92495c8537369812755cf7cf115d17eb04f455c83219ca1d8da1c",
+      "ids": [
+        "W12_03_utility_obligations_203_v1"
+      ]
+    },
+    "04_us_finra_structure": {
+      "registered": "2026-12-29T00:17:21-05:00",
+      "commit": "ba02bd6e17d686d20cd6e5942ccdf7231ab5b9a9",
+      "sha256": "a9727438f19d1e4f43de94096dc1969bf538a2bd61a9501fec6068d27e27cb4a",
+      "ids": [
+        "w12_04_cot_cr4_unwind_v1"
+      ]
+    },
+    "05_us_macro_energy": {
+      "registered": "2026-12-29T00:16:58-05:00",
+      "commit": "43888546075280f6053033d5596b741fc6e31e19",
+      "sha256": "951434f3572efdd3e702418901dc1bae28f989c64603e3e2b8409b641c93c4f3",
+      "ids": [
+        "w12_05_cpi_energy_pass_v1"
+      ]
+    },
+    "06_us_pit_quality": {
+      "registered": "2026-12-29T00:16:43-05:00",
+      "commit": "dc852b91152ff0b122ec8c899567466e06c3c649",
+      "sha256": "bcfe4d4264453300b4c799ffaa7d1fa12e841685c22d1dd98121dcb4eed7d1b2",
+      "ids": []
+    },
+    "07_cn_market_adapter": {
+      "registered": "2026-12-29T00:16:52-05:00",
+      "commit": "5cd08c5692bcf934213f64098f484d2fce5f40f4",
+      "sha256": "ad6696b64e7ccb6af49204962093ca9a76b63c6b6dd7d0c599baffc1d3ac20a0",
+      "ids": []
+    },
+    "08_cn_announcements": {
+      "registered": "2026-12-29T00:17:12-05:00",
+      "commit": "9b07a129f20d60380b542b1514672e03ae08e411",
+      "sha256": "db9744eb3a66b0ba2133b07cfd1ff669f4e27c7df0c785662c5f3c1d83238576",
+      "ids": [
+        "cn12_cancel_only_completion_v1"
+      ]
+    },
+    "09_cn_market_events": {
+      "registered": "2026-12-29T00:16:56-05:00",
+      "commit": "32ee0da02c4c87769c28233b2bf879be411d8903",
+      "sha256": "7896ecd68d8754e48ba9ba471b78bfc0e6cd7bfeb9a1e0dcad4a92eb5901d70b",
+      "ids": [
+        "CN12_FIRST_CANCEL_BUYBACK"
+      ]
+    },
+    "10_integration": {
+      "registered": "2026-12-29T00:16:58-05:00",
+      "commit": "dbdc07bd25bfae58b8e295656eacff8cc5b66cca",
+      "sha256": "0dd4221ffdcd4967ae1e962d01f203c627d34f75766664972bb28b36fed95321",
+      "ids": []
+    }
+  }
+}

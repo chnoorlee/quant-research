@@ -1,0 +1,43 @@
+{
+  "candidate_id": "W14_OSAP_REVERSAL_3_SKIP_1",
+  "utc": "2026-12-29 05:58:27 UTC",
+  "attempts": 1,
+  "count_when_blocked": true,
+  "source_plan": "../../wave13/10_integration/NEXT_STUDY.md",
+  "plan_sha256": "502dafae99837a8e1945ff8cc4a6660f600bbc6a81e0d7639908c2467e1c9d1d",
+  "release": "OpenSourceAP/CrossSection Data-Release-2026.10",
+  "file": "Portfolios/Full Sets OP/PredictorLSretWide.parquet",
+  "required_sha256": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+  "license": "CC BY 4.0 per prior draft. Independent upstream rights, attribution, version, exact file, direction, units, prior exposure and director permission must be verified before access.",
+  "hypothesis": "Temporary common funding withdrawals may reverse across independent published anomalies. Lower three-month relative performance predicts a rebound. No continuation alternative.",
+  "pool": "Only after 02 and 03 independent agreement and 06 cross-audit. Latest of original sample end, first public release and publication <= 2007-12 with >=12 full months quarantine. Exclude uncertain, post-sample oriented, replication-only, four-style or prior-trial overlaps. Deduplicate by DOI and mechanism, retain ASCII first original ID. Seal all inclusion/exclusion decisions. At least 20 independent mechanisms. No pool fixed yet.",
+  "direction": "Author-signed monthly LS arithmetic sum at t-4,t-3,t-2 only. Skip t-1. Lowest floor(N/5), ascending ASCII ID ties, equal positive weights. Benchmark all equal. No missing observations or membership changes.",
+  "segments": [
+    [
+      2009,
+      2015,
+      80
+    ],
+    [
+      2016,
+      2020,
+      56
+    ],
+    [
+      2021,
+      2025,
+      56
+    ]
+  ],
+  "coverage": "Every month 200901 to 202512 incl warmups, each split resets four months, no lookback across boundaries. Missing, duplicated, ambiguous units, nonfinite, degenerate or insolvent computations block. Strict chronological history only.",
+  "cost": "One-way L1 changes in target spread notional, full entry and full liquidation each segment. 0/10/25/50 bp and 100bp annual fixed drag divided by 12 both portfolios. Each monthly observation charges corresponding change and final month additionally pays liquidation.",
+  "primary": "10bp monthly net difference versus equal, constant-only mean HAC Bartlett 6 without df correction, one-sided normal upper tail. Intersection-union max of three p values, BH within batch and global Bonferroni both strictly below .05. Prior family 68 + max(root reserved, actual), floor 69, stricter root thresholds prevail. No valid final adjusted finding until root freeze.",
+  "economic": "Each split candidate Sharpe sqrt(12)*mean/sample sd >=0.50 at 10bp, >=0 at 25bp. Both tiers require positive mean excess over equal and candidate maximum compounded monthly drawdown <=25% including initial wealth. Any failure binding, later veto only.",
+  "phase": "SYNTHETIC_ONLY. Root must separately freeze reviewed pool, exact metadata and code hashes, permission and denominator before any real observation. Insufficient eligibility stops without returns. No new forward evidence, no issuer or execution claims.",
+  "prior": 60,
+  "reserved": 1,
+  "bonferroni": 69,
+  "bh_batch": 1,
+  "overflow": "halt",
+  "director_rule": "Same DOI or economic mechanism collapses transitively before ASCII-first selection. Exactly one candidate across all workers. No permission granted."
+}

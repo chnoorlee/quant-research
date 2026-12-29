@@ -1,0 +1,12 @@
+{
+ "id":"w9_04_cnms_intermediation_v1","nonbaseline_trials":1,
+ "mechanism":"Dealers facilitating persistent customer buying may sell short temporarily. Higher off-exchange short share predicts positive relative performance. Direction fixed, attribution unobserved.",
+ "universe":["XLB","XLE","XLF","XLI","XLK","XLP","XLU","XLV","XLY"],
+ "sample":"2019-01 through 2025-12 signals; descriptive development 2019-22, historical veto 2023-25, no untouched confirmation. No parameter selection.",
+ "formula":"First US session of each month t, rank descending CNMS ShortVolume/TotalVolume, ties alphabetical. Long equal top three, no shorts. Exact symbols, one per ETF, require all nine and valid counts. Invalid or missing file, missing or late Last-Modified after 18 ET t: cash for month.",
+ "clock":"Regular hours observations available by 18 ET t (not close), enter next session open, exit at next month's corresponding next open. Sessions from SPY sector cache. Require positive open and daily volume for all at boundaries or block. No rolls to later opens.",
+ "benchmark":"Equal nine monthly, same costs; cash zero. Each split starts and ends flat.",
+ "costs":"0/10/25/50 bp per dollar absolute drift-adjusted trade incl liquidation; base 5 commission +5 slippage",
+ "reject":"Coverage below 90% in either segment blocks inference. Reject if either split base net Sharpe below 0.50 or base compounded return <= equal weight or 25 bp Sharpe below zero or drawdown >25%. Remaining contract gates still required. Monthly Spearman IC and NW lag 3 descriptive, BH m=1, global Bonferroni >=43. Never promote here.",
+ "status":"research_only"
+}

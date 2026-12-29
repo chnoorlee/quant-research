@@ -1,0 +1,42 @@
+{
+  "sse": {
+    "url": "https://www.sse.com.cn/home/legal/",
+    "utc": "2026-12-29T05:18:03.546957+00:00",
+    "status": 200,
+    "bytes_read": 30084,
+    "sha256": "8a6f72400a45e0bd267d185cc84aa985a083883464888c252037362e78ac8f6a",
+    "noncommercial_download_phrase": true,
+    "result_notice_phrase": false,
+    "disclaimer_phrase": false
+  },
+  "szse": {
+    "url": "https://www.szse.cn/application/laws/index.html",
+    "utc": "2026-12-29T05:18:08.188561+00:00",
+    "status": 200,
+    "bytes_read": 10063,
+    "sha256": "5398c463263421a98cbf90918dcaa16d6d70ef80f2052a9d0c19c1606ab27936",
+    "noncommercial_download_phrase": true,
+    "result_notice_phrase": false,
+    "disclaimer_phrase": false
+  },
+  "cninfo": {
+    "url": "https://www.cninfo.com.cn/new/commonUrl?url=data%2Fperson-stock-data-tables",
+    "utc": "2026-12-29T05:18:13.605018+00:00",
+    "status": 200,
+    "bytes_read": 50712,
+    "sha256": "05040d28e7a79940261ce8b6fcb0e109c6670b32002aa718b86f4ee09867eb41",
+    "noncommercial_download_phrase": false,
+    "result_notice_phrase": false,
+    "disclaimer_phrase": true
+  },
+  "sz_rule": {
+    "url": "https://docs.static.szse.cn/www/lawrules/rule/allrules/bussiness/W020250327585488391328.pdf",
+    "utc": "2026-12-29T05:18:19.272960+00:00",
+    "status": 200,
+    "bytes_read": 212536,
+    "sha256": "583a2ad0308a9897c276104db11a773b29215852aaf6be0ff7b6b36db8e82c10",
+    "noncommercial_download_phrase": false,
+    "result_notice_phrase": true,
+    "disclaimer_phrase": false
+  }
+}

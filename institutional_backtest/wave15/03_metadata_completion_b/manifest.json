@@ -1,0 +1,40 @@
+{
+  "role": "03_metadata_completion_b",
+  "local_base": "49ad0a22f9adf89aa8913d605c975f181d44204e",
+  "public_base": "0aeeb5e052ea8056f310078124a14fa7c8a38180",
+  "base_tree": "ed38e0edd279a8c515899cde93acf59276fac081",
+  "lock": "09f3bf56a99735ceb654a540daf0668eaa99dc8d",
+  "status": "STOP_BEFORE_RETURNS",
+  "new_trials": 0,
+  "prior_trials": 61,
+  "denominator": 69,
+  "real_returns_read": false,
+  "other_review_accessed": false,
+  "commands": [
+    "python -B -m unittest -v test_b15_literature",
+    "python -B audit_b15.py | cmp - evidence.json"
+  ],
+  "tests_passed": 7,
+  "sources": [
+    "priority.json",
+    "publisher_leads.json",
+    "additional.json",
+    "README.md"
+  ],
+  "sha256": {
+    "README.md": "4fb7b95c12ac4a7e5719a0f2558897128250b9db2e1f03417920b3c5af41ae61",
+    "additional.json": "3bb3ded4d59838739754b74ec14bf4fdc3d636e6f810cfc8aab0d2fae40618cc",
+    "audit_b15.py": "efda8bab73bfa9c39a862ec14825ec206d63705a6a7eccdac3d92481ccc90896",
+    "evidence.json": "3023203b5b21a18112de63df4564205a3ff4c91cd5b60b6f2028314ffd04d6b4",
+    "order.json": "98befd5da794f3b9de61b33f2fc0b887e37d52457836700b47215d783a24113f",
+    "priority.json": "ada1339198524331f6100eea1b79282fccf8232fc742b7fb45e90d63ac6e81bf",
+    "publisher_leads.json": "9425470576421985dca9dd25860bab3c0d60a252c84f3d65104da3289f759e40",
+    "test_b15_literature.py": "4b74606bbafc1d4de6c67072751002487d8e389a857b95b665fb855837f49604"
+  },
+  "baseline_sha256": {
+    "../../wave14/03_osap_metadata_review_b/bibliography.json": "149ef00c8d84d7b4795d60d413eedaeb83a22713de983084b376ee98a6af4546",
+    "../../wave14/03_osap_metadata_review_b/metadata.json": "162b83b8c6c192322473505fab2f5321ed53176901b54c3970c1fd204e04e184",
+    "../../wave14/10_integration/NEXT_REVIEW.md": "088943e4da9cbbb938b1d505fa1cd36041727a622cbf4db4a9a7ad5c06caabf6",
+    "../../wave14/10_integration/STATISTICS.md": "86dde141c4467d2862f083d503a122bca47003f39b291284aafa56f0a11bf99f"
+  }
+}

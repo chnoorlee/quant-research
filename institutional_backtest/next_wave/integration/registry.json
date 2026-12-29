@@ -1,0 +1,65 @@
+{
+  "01_us_sec_fundamentals": {
+    "commit": "dcc1e708b5850921e833b1c7abd9d1dcd3b89a43",
+    "registered": "2026-12-28T21:02:39-05:00",
+    "sha256": "3436f64807ab442065f95b7fdd7c0d2a5369436954ceb430cbc74b6ccabbea3a",
+    "id": "w9_sec_cash_conversion_annual_v1",
+    "trial": true
+  },
+  "02_us_ownership": {
+    "commit": "344f6062d922214b9dcb8d268bd2a1313b73228a",
+    "registered": "2026-12-28T21:02:52-05:00",
+    "sha256": "5211218944377c257bcfd2f0047c5e43fce57e102c379cca9c54d9a845d8abd6",
+    "id": "W9_02_form4_retention_v1",
+    "trial": true
+  },
+  "03_us_disclosure_events": {
+    "commit": "e5d8825f26ccdb73a3d600b7c0830ca6509b20b2",
+    "registered": "2026-12-28T21:02:49-05:00",
+    "sha256": "d1c9c6ed4513eabf3ea9ee92ac74e7d5958cee5f5902d9b97973f18d8b89de15",
+    "id": "W9_03_SEC202_attention_v1",
+    "trial": true
+  },
+  "04_us_finra_flow": {
+    "commit": "544fdbac51667580446a726ca741907f7faecc3f",
+    "registered": "2026-12-28T21:03:09-05:00",
+    "sha256": "3d0211777f64860ac5b9a3e4fabd7873287b0c27161f3cdf86323b95420750a2",
+    "id": "w9_04_cnms_intermediation_v1",
+    "trial": true
+  },
+  "05_us_eia_events": {
+    "commit": "b8da49daaf9f0d2a49ad2bb44d7dcbce67077dac",
+    "registered": "2026-12-28T21:02:39-05:00",
+    "sha256": "1b20ed2f56eba35e7bbe067edefdfe55b530b9da3461ddd769f551fefc46e98f",
+    "id": "w9_05_wpsr_draw_v1",
+    "trial": true
+  },
+  "06_us_pit_quality": {
+    "commit": "1541863a4db7d52ef96d44976a7a0fd20ae515b8",
+    "registered": "2026-12-28T21:02:40-05:00",
+    "sha256": "90763462078c9824e4990179a3880c1025e7ca2dca45c93fcad7e0a676ca0c5e",
+    "id": "06_us_pit_quality_v1",
+    "trial": false
+  },
+  "07_cn_market_adapter": {
+    "commit": "12c5812a1595fa0335a4abb5551a5f8aaf626e3f",
+    "registered": "2026-12-28T21:02:39-05:00",
+    "sha256": "2971707a7d0858a1a917f1278870d3544233950f8f3909ebd7b948a7318cc245",
+    "id": "CN07_EXEC_V1",
+    "trial": false
+  },
+  "08_cn_disclosure": {
+    "commit": "b853a66619c1251fa8550bfe0f0ca91f05c7f427",
+    "registered": "2026-12-28T21:02:45-05:00",
+    "sha256": "f60237af17950d1ce2e055fb2c6dceea8fb8a613b8a53537ba324c3992df39c4",
+    "id": "cn08_cash_backed_growth_v1",
+    "trial": true
+  },
+  "09_cn_market_mechanism": {
+    "commit": "125aa99a2ca1383e3080a6d680382c25406d5e0b",
+    "registered": "2026-12-28T21:02:49-05:00",
+    "sha256": "c0ee1d625ebe0c3ca0e3b57fc83ad35a71d265489b1af9cbe3c368044c2c8971",
+    "id": "CN09_SSE_CAPPED_CLOSE_V1",
+    "trial": true
+  }
+}

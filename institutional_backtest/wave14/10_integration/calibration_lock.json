@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-29T06:01:01Z",
+  "scope": "synthetic null size diagnostic only. No market inputs, no secondary strategy or change to the registered test.",
+  "generator": "NumPy PCG64 seed 140069, independent standard normal monthly net differences grouped as 512 batches of 256 consecutive independent rows, length 192 each; split columns 80,56,56",
+  "test": "Compare known-variance z and frozen mean-only Bartlett HAC(6) z at strict one-sided .05/69. Report per-window and joint all-three crossing rates, no cherry picking. Joint empirical zero is not proof of zero risk.",
+  "direction": "Small sample long-run variance uncertainty may distort individual tails. Never substitute estimated critical values. This cannot release a pool or reject a trading claim."
+}

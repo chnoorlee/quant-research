@@ -1,0 +1,15 @@
+{
+  "role": "06_group_audit",
+  "sha256": {
+    "README.md": "eba74ddb0a87d84fc749246f10a03d2811061fe582f828d333fda2405003dddb",
+    "WORKER_DONE.md": "3e8b000352a82380b014692b8d8deb6a631315345018154182146d0f05f2f02e",
+    "audit16.py": "c3f4329bdb529368853800dc2f091ee1fba362600d77501fc336e4bb97d9ce88",
+    "candidate_ledger.json": "49eb8a7e2050cc21e255656332d68b2c2bc5de4ebeff90f721a86e619fb46115",
+    "evidence.json": "7e45e74f4369559c784dd1ab7667e1d2bccda749f2c79a1f1d863c7994748474",
+    "lock.json": "f1f6410a693449589b6c3bebf7650b7cf44a32d689f47fd5779b655be136ff73",
+    "pointer16.py": "688e54a5b5a5002c354e78425799ad7ae6d34765ca9e291384f905171ba1cba7",
+    "proxy_scope.md": "640e80f30e04be07e83e9ff16e98b3bff484058395e2a8a0d7f7ee87a01c892b",
+    "receipts.json": "adc76ce385c3b95ff1fe33fe329bf602992cb25abb56d8500b3dfae010a18e84",
+    "test_group16.py": "0e641eadb1c72228ed53455b4a0c21811ab4270f455f9a16b9ce26faf7dc6aba"
+  }
+}

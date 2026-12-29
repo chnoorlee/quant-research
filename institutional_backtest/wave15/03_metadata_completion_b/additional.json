@@ -1,0 +1,12 @@
+{
+ "CF": {
+   "source":"https://onlinelibrary.wiley.com/doi/full/10.1111/j.1540-6261.1994.tb04772.x",
+   "sample_month_in_article":"1990-04",
+   "scope":"Paper-wide date range and Table VI endpoint. Verify final definition of cash-flow sort and any follow-up separately. Do not transfer to MeanRankRevGrowth."
+ },
+ "IdioVol3F": {
+   "source":"https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2006.00836.x/full",
+   "sample_month_in_article":"2000-12",
+   "scope":"January 1986 through December 2000 for a volatility sample. Multiple volatility definitions in the article. Do not assign to the specific idiosyncratic-volatility series without table verification."
+ }
+}

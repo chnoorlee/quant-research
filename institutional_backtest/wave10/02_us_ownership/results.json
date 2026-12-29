@@ -1,0 +1,148 @@
+{
+  "archives": {
+    "2025q1": {
+      "amendments": 996,
+      "duplicate_rows": 11,
+      "excluded_type": 7208,
+      "invalid_rows": 32,
+      "originals": 57797,
+      "sale_filings": 7727,
+      "sale_rows": 21447
+    },
+    "2025q2": {
+      "amendments": 702,
+      "duplicate_rows": 6,
+      "excluded_type": 5945,
+      "invalid_rows": 21,
+      "originals": 46845,
+      "sale_filings": 6408,
+      "sale_rows": 16984
+    },
+    "2025q3": {
+      "amendments": 455,
+      "duplicate_rows": 6,
+      "excluded_type": 8863,
+      "invalid_rows": 37,
+      "originals": 31672,
+      "sale_filings": 6783,
+      "sale_rows": 22000
+    },
+    "2025q4": {
+      "amendments": 402,
+      "duplicate_rows": 8,
+      "excluded_type": 8502,
+      "invalid_rows": 15,
+      "originals": 33223,
+      "sale_filings": 6694,
+      "sale_rows": 22352
+    },
+    "2026q1": {
+      "originals": 0,
+      "sale_filings": 0
+    }
+  },
+  "census": {
+    "baseline": {
+      "entry_days": 246,
+      "events": 9098,
+      "inverse_hhi": 1651.443,
+      "issuers": 2608,
+      "max_cluster": 13
+    },
+    "candidate": {
+      "entry_days": 246,
+      "events": 3238,
+      "inverse_hhi": 702.159,
+      "issuers": 1208,
+      "max_cluster": 12
+    },
+    "candidate_entry_months": {
+      "2025-01": 262,
+      "2025-02": 285,
+      "2025-03": 257,
+      "2025-04": 215,
+      "2025-05": 308,
+      "2025-06": 264,
+      "2025-07": 222,
+      "2025-08": 327,
+      "2025-09": 270,
+      "2025-10": 233,
+      "2025-11": 300,
+      "2025-12": 287,
+      "2026-01": 8
+    },
+    "removals": {
+      "overlap_removed": 10427,
+      "same_close_collapsed": 8087
+    },
+    "sales": 27612
+  },
+  "decision": "DATA_BLOCKED",
+  "extended_19617": {
+    "at_or_after_16_ET": 116,
+    "different_local_day": 0,
+    "matched": 116,
+    "originals": 116
+  },
+  "issuer_gate": false,
+  "panel": {
+    "baseline": {
+      "entry_days": 114,
+      "events": 176,
+      "inverse_hhi": 21.814,
+      "issuers": 27,
+      "max_cluster": 12
+    },
+    "candidate": {
+      "entry_days": 49,
+      "events": 64,
+      "inverse_hhi": 8.498,
+      "issuers": 15,
+      "max_cluster": 12
+    },
+    "candidate_entry_months": {
+      "2025-01": 2,
+      "2025-02": 6,
+      "2025-03": 2,
+      "2025-04": 5,
+      "2025-05": 6,
+      "2025-06": 6,
+      "2025-07": 5,
+      "2025-08": 6,
+      "2025-09": 7,
+      "2025-10": 7,
+      "2025-11": 7,
+      "2025-12": 5
+    },
+    "matched_ids": 29,
+    "originals": 2845,
+    "removals": {
+      "overlap_removed": 452,
+      "same_close_collapsed": 222
+    },
+    "sales": 850,
+    "unmatched_symbols": [
+      "BRK-B"
+    ]
+  },
+  "performance": null,
+  "public_dissemination_verified": false,
+  "timestamp_check": {
+    "19617": {
+      "absent": 116,
+      "originals": 116
+    },
+    "21344": {
+      "at_or_after_16_ET": 2,
+      "different_local_day": 0,
+      "matched": 55,
+      "originals": 55
+    },
+    "2488": {
+      "at_or_after_16_ET": 61,
+      "different_local_day": 0,
+      "matched": 61,
+      "originals": 61
+    }
+  }
+}

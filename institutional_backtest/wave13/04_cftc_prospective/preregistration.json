@@ -1,0 +1,9 @@
+{
+ "parent":"w12_04_cot_cr4_unwind_v1",
+ "parent_sha256":"a9727438f19d1e4f43de94096dc1969bf538a2bd61a9501fec6068d27e27cb4a",
+ "new_trials":0,
+ "scope":"Public CFTC government release provenance only. No signal, prices, returns, alternative dates or parameter selection. Inherit all frozen 52-slot statistical and economic gates.",
+ "initial":"One official public schedule and historical index observation. No second 2026 market file or future sample. Check the 2027 listed Wednesday set, release clock, source listing, calendar risks, content bytes and digests. Fail closed for unverified or conflicting versions.",
+ "future":"Human-reviewed one-shot only, no polling. Verify current scheduled date and exact official index link before any year file read. One attempt per planned 2027 Wednesday from ET 15:35 inclusive to 16:00 exclusive. Require receipt by close. Pin original raw SHA256 and per-date full row digest using Wave 12 schema. Quarantine archive revisions, missing target, later vintage, parse errors and late deliveries. Never infer independent witness or actual publication from HTTP fields.",
+ "audit":"Keep append-only local attempt directories, UTC start/end and SHA256 including failures, no raw redistribution. Offline rerun and comparison. No automatic gate pass or capital action."
+}

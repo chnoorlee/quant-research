@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "policy_sha256": "eba6cabb2f732c645b9b791e34287c9b3ac1724536c1665cbcd242a165fc5988",
+  "records_sha256": "1b9405ae224a88e6a0badd9d5059f7dd98c832aa244c6e68a68c66e26832a003",
+  "head": "ec4adc687c8399199db7c11698fcc7b187c8eb24f63e3307d3ff4da8a38af727",
+  "trusted_time": false,
+  "verified_days": 0,
+  "export": false
+}

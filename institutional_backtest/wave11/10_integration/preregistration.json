@@ -1,0 +1,10 @@
+{
+ "id":"W11_LOCAL_PREFLIGHT",
+ "utc_host":"2026-12-29T02:44:06Z",
+ "base":"ad9069ebe5a3a88b49045358521934b78972e187",
+ "scope":"Engineering only. No alpha, no returns, no production import here. US and CN synthetic readiness contracts.",
+ "inputs":"Generated nonfinancial metadata only. In a permitted private installation, local human signoff and independent digest pins, never credentials, vendor records, personal IDs or raw outputs.",
+ "gates":"No access by default. Verify scope, current individual authorisation, permitted site and modules, expiry, integrity, publication and receipt by close, subsequent open, mandatory market-specific evidence. Deny incomplete, duplicate or future inputs.",
+ "test":"Use deterministic fixtures, mutate consent and receipt, verify unknown or malformed inputs fail closed without disclosure. No external timestamp, no trading, no public outputs from private mode.",
+ "nonbaseline_trials":0
+}

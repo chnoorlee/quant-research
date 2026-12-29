@@ -1,0 +1,30 @@
+{
+  "base": "d4b6aeb5d52809adc37a8d2c8dc95c4ef64df12c",
+  "base_tree": "7ec308a0cf90a7ac46ddd40ccbdc14c60b895f2d",
+  "method_lock": "fa8c248653bd617f65adb1b8ee997bffe4afa59c",
+  "registration": "d6a035d",
+  "initial_graph": "d59c9ec",
+  "director_stop_sha256": "17738fde0e67a7d143f6fd7a3934a59c243faf8baa0df751fea142cecfceacb3",
+  "inputs": "preregistration.json pins, Wave14/15 bibliographic metadata only and generated cosine fixtures",
+  "runtime": "Python 3.12.16 NumPy 2.3.5",
+  "commands": [
+    "python -B -m unittest -v test_w16_source_weight_kernel",
+    "python -B metadata16.py | cmp - graph.json",
+    "python -B synthetic16.py | cmp - synthetic_audit.json"
+  ],
+  "tests": "12 passed and two identical replays",
+  "returns_read": false,
+  "sha256": {
+    "METHOD_LOCK.md": "6d2b9ef491145db967984eaa4db11b11e9785580ab77ea5360bae53bd9a8fb28",
+    "README.md": "3b6ab789de8c923b8a26c12bed458a7f45e9dc67bc4a86fd69fb873300fb7abb",
+    "REVIEW.md": "bfcf92d270a1658a1840855acbd2871c29b6ff6d87dd756ef0ca3231d0ed692a",
+    "candidate_ledger.json": "43d58dcc4e4137b7d617d17eef0170f7e41621d6d0e88255e88f1d4ca328e163",
+    "graph.json": "773e512642bfb11a48d8eb127f929edc842e70b4489fc9dbe6fc50425b67995b",
+    "group16.py": "9ae3d9cc102ff7858c17a31af911d10a38b366fb0d0b61168cbf74884c63fdde",
+    "metadata16.py": "e18eddc4769fe896dfbca93411c669735c68916efdaf304226fdf86ce97c6dae",
+    "preregistration.json": "54b636b9aa8cd6c36b75ba873b07566553868dd3ac55bb19b7fce5f42fbf1723",
+    "synthetic16.py": "4e1eed953c832685c679de61c1dfc96fb8635786e64ee65ce673e255b254c9d7",
+    "synthetic_audit.json": "be4d918863cfe96fef950c17939a11d9e6750ca9a08357d7416d0e600d3063d0",
+    "test_w16_source_weight_kernel.py": "da14d95bb623d927d20eca7d68e2aa29425c55d8b8db2b3b54b920a304b59aa2"
+  }
+}

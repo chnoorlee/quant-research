@@ -1,0 +1,100 @@
+{
+  "prior": 58,
+  "new": 2,
+  "total": 60,
+  "economic_tests": 1,
+  "single_stock_tests": 0,
+  "budget": {
+    "total_counted": 60,
+    "supervisor_floor": 64,
+    "batch": 9,
+    "denominator": 68,
+    "overflow": false,
+    "tests": [
+      {
+        "raw": 0.30429117805015327,
+        "bh": 1.0,
+        "bonferroni": 1.0
+      },
+      {
+        "raw": null,
+        "bh": 1.0,
+        "bonferroni": 1.0
+      }
+    ]
+  },
+  "markets": {
+    "US": [
+      {
+        "id": "w13_us_style_risk_balance_v1",
+        "scope": "aggregate_history",
+        "decision": "rejected",
+        "splits": {
+          "development": {
+            "n": 323,
+            "delta_sharpe": 0.05517343292094401,
+            "volatility_ratio": 0.831097862236561,
+            "delta_mean_bp": -32.44746013056521,
+            "p": 0.015595481832170766,
+            "vetoes": [
+              "improvement",
+              "mean",
+              "alpha"
+            ]
+          },
+          "validation": {
+            "n": 143,
+            "delta_sharpe": 0.019863138057239937,
+            "volatility_ratio": 1.047944119500859,
+            "delta_mean_bp": 31.890157145083446,
+            "p": 0.30429117805015327,
+            "vetoes": [
+              "improvement",
+              "risk",
+              "drawdown",
+              "alpha"
+            ]
+          },
+          "historical_veto": {
+            "n": 155,
+            "delta_sharpe": 0.05668237876568384,
+            "volatility_ratio": 0.912744501231262,
+            "delta_mean_bp": 37.0704958876277,
+            "p": 0.10078792294170263,
+            "vetoes": [
+              "sharpe",
+              "improvement",
+              "stress",
+              "alpha"
+            ]
+          }
+        },
+        "p": 0.30429117805015327,
+        "version_stability": true,
+        "independent_stock_replay": false,
+        "alpha_found": false,
+        "capital": 0,
+        "verified_days": 0
+      }
+    ],
+    "CN": [
+      {
+        "id": "CN13_PUBLIC_GATE",
+        "scope": "feasibility",
+        "decision": "data_blocked",
+        "economic_test": false,
+        "raw_p": null
+      }
+    ]
+  },
+  "existing_only": [
+    "w12_04_cot_cr4_unwind_v1",
+    "w12_05_cpi_energy_pass_v1"
+  ],
+  "historical_survivors": 0,
+  "verified_prospective_days": 0,
+  "independent_witnesses": 0,
+  "alpha_found": false,
+  "capital": 0,
+  "status": "research_only"
+}

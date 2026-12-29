@@ -1,0 +1,65 @@
+{
+ "SEC-FSD": {
+  "roles":["01"],"tier":"public_documentation",
+  "rights":"Free EDGAR access subject to fair access. No raw redistribution here.",
+  "version":"December 2024 reprocessing of statement datasets. Bind original accession and pre-decision revisions.",
+  "clock":"Quarter posting cannot establish public receipt at historical signal. Capture dissemination separately.",
+  "links":["https://www.sec.gov/dera/data/financial-statement-data-sets.html","https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data","https://www.sec.gov/privacy.htm"]
+ },
+ "SEC-345": {
+  "roles":["02"],"tier":"public_documentation",
+  "rights":"Public SEC quarterly extracts. Exclude personal fields from artifacts.",
+  "version":"Reconcile original transaction-level records, amendments and conflicts against accession.",
+  "clock":"After 17:30 Eastern on last business day can enter following quarterly posting. Require next archive or flag censoring.",
+  "links":["https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets"]
+ },
+ "SEC-8K": {
+  "roles":["03"],"tier":"public_documentation",
+  "rights":"Public EDGAR, respect access policy. No issuer documents republished.",
+  "version":"Post-acceptance corrections and deletions can differ between daily and rebuilt quarterly indexes.",
+  "clock":"Require observed original dissemination and separate capture. Acceptance alone insufficient.",
+  "links":["https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data"]
+ },
+ "CFTC-COT": {
+  "roles":["04"],"tier":"schedule_checked",
+  "rights":"Public schedule only. Report-specific reuse and CME pricing rights unverified.",
+  "version":"Tentative 2027 schedule extracted as calendar facts only. Verify 13874A mapping and initial long-form file independently.",
+  "clock":"Wednesday 15:30 Eastern target for Monday data. Use actual signed receipt before decision, including holiday exceptions.",
+  "links":["https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm","https://www.cftc.gov/PressRoom/PressReleases/9316-26"]
+ },
+ "BLS-CPI": {
+  "roles":["05"],"tier":"public_documentation",
+  "rights":"Agency statistics public domain, exclude protected third-party materials.",
+  "version":"Archived releases can differ from later revisions. Seasonally adjusted history can be revised for five years.",
+  "clock":"Release timestamp and embargo separate from actual receipt of Table A. Require original copies and correction log.",
+  "links":["https://www.bls.gov/bls/news-release/cpi.htm","https://www.bls.gov/cpi/technical-notes/","https://www.bls.gov/opub/copyright-information.htm"]
+ },
+ "FINRA-legacy": {
+  "roles":[],"tier":"rights_pending",
+  "rights":"Public documentation, no file or redistribution entitlement inferred.",
+  "version":"Updated files possible. Reported trades do not establish outstanding positions.",
+  "clock":"Daily publication deadline 18:00 Eastern is after normal close. Never assume same-close availability.",
+  "links":["https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files"]
+ },
+ "EIA-legacy": {
+  "roles":[],"tier":"schedule_checked",
+  "rights":"Agency data reusable with attribution, exclude third-party materials.",
+  "version":"Archive links do not certify first vintage. Calendar facts only.",
+  "clock":"Six 2026 exceptions checked against Wednesday 10:30 Eastern baseline.",
+  "links":["https://www.eia.gov/petroleum/supply/weekly/schedule.php","https://www.eia.gov/petroleum/supply/weekly/archive/","https://www.eia.gov/about/copyrights_reuse.php"]
+ },
+ "XSHG-XSHE": {
+  "roles":["07","08","09"],"tier":"rights_pending",
+  "rights":"Noncommercial browsing and downloading subject to venue conditions. No general automation, resale or redistribution permission assumed.",
+  "version":"Require signed original plan, first execution, completion, changes and permanent security and plan mappings.",
+  "clock":"Date-only event cannot certify first visibility. Need publication, receipt, required review and point-in-time correction trail.",
+  "links":["https://www.sse.com.cn/home/legal/","https://www.szse.cn/application/laws/index.html"]
+ },
+ "XBSE": {
+  "roles":["07"],"tier":"rights_pending",
+  "rights":"Check separate Beijing exchange market data authorization before use. None assumed.",
+  "version":"No authorized historical quote chain verified.",
+  "clock":"No auction or regulatory receipt stream verified.",
+  "links":["https://www.bse.cn/application/guide.html"]
+ }
+}

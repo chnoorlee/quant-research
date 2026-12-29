@@ -1,0 +1,61 @@
+{
+  "cohorts": [
+    {
+      "year": 2014,
+      "close": "2014-06-30",
+      "all_ciks": 4646,
+      "excluded": 21,
+      "new_ciks": 4625,
+      "after_quarantine": 3070,
+      "coverage": 0.6637837837837838,
+      "numerical_gate": false,
+      "return_gate": false,
+      "before_quarantine": 3122,
+      "unscorable": 1476,
+      "missing_or_conflicting_NetCashProvidedByUsedInOperatingActivities": 1130,
+      "missing_or_conflicting_NetIncomeLoss": 651,
+      "quarantined": 74,
+      "missing_or_conflicting_Assets": 107,
+      "no_visible_recent_original": 5
+    },
+    {
+      "year": 2019,
+      "close": "2019-06-28",
+      "all_ciks": 3880,
+      "excluded": 22,
+      "new_ciks": 3858,
+      "after_quarantine": 3177,
+      "coverage": 0.8234836702954899,
+      "numerical_gate": true,
+      "return_gate": false,
+      "before_quarantine": 3215,
+      "unscorable": 622,
+      "missing_or_conflicting_NetCashProvidedByUsedInOperatingActivities": 295,
+      "missing_or_conflicting_NetIncomeLoss": 361,
+      "missing_or_conflicting_Assets": 56,
+      "quarantined": 50,
+      "no_visible_recent_original": 9
+    },
+    {
+      "year": 2024,
+      "close": "2024-06-28",
+      "all_ciks": 3970,
+      "excluded": 22,
+      "new_ciks": 3948,
+      "after_quarantine": 3479,
+      "coverage": 0.8812056737588653,
+      "numerical_gate": true,
+      "return_gate": false,
+      "before_quarantine": 3531,
+      "unscorable": 406,
+      "missing_or_conflicting_NetCashProvidedByUsedInOperatingActivities": 115,
+      "missing_or_conflicting_NetIncomeLoss": 321,
+      "missing_or_conflicting_Assets": 28,
+      "quarantined": 61,
+      "no_visible_recent_original": 2
+    }
+  ],
+  "distinct_scored": 6016,
+  "recurring_all_three": 1112,
+  "returns": null
+}

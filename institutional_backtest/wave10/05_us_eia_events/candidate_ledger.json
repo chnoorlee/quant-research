@@ -1,0 +1,5 @@
+{
+ "nonbaseline_count":0, "new_nonbaseline_count":0, "candidates":[],
+ "historical_survivors":0, "alpha_found":false, "research_only":true,
+ "replications":[{"id":"w9_05_wpsr_draw_v1","scope":"2025 all four quarters","status":"DATA_BLOCKED","issues":53,"first_prints_verified":0,"effective_n":37.159592393884914,"performance":null,"blockers":["no authenticated first prints or corrections chain","effective n below 40"]}]
+}

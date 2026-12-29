@@ -1,0 +1,29 @@
+{
+  "base": "f6a72cc1b28d6fe287c8e4b3783fdb2cc44ef420",
+  "base_tree": "69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+  "preregistration": "bc3d1fee4f5a02de5cfad7e2119fe7038d97116d",
+  "reviewed_utc": "2026-12-29T05:41:53.698500+00:00",
+  "runtime": "Python 3.12.16 stdlib",
+  "sources": "registry.json, observations.json. Search-index metadata where noted. Public references only; no return files.",
+  "commands": [
+    "python3 -B notice13.py > observations.json",
+    "python3 -B gate13.py > result.json",
+    "python3 -I -B sensitivity13.py > design.json",
+    "python3 -I -B test_cn13.py -v"
+  ],
+  "tests": "7/8 then 11/11 then 12/12",
+  "sha256": {
+    "registry.json": "ee7ba5388d1d050a1e53676275b4215cec9b5631f687aad741ae015642e7c1e0",
+    "README.md": "0c98657b94cfae195892b3576020dabd4a6296004c1341ef9cfc4bdd2706a89d",
+    "sensitivity13.py": "13874b0122f77945b664eeb625ac646e6016c34e32f256cdab2e92a8ed035268",
+    "REVIEW.md": "9b353684ae5e3918b461dd11a2235cff1e015dfa1e03471bd37e3907d909dea7",
+    "result.json": "11948710b1cc4faf98393351a9c1cab8d67d154a2004dd0d3e73db8e71f66905",
+    "gate13.py": "bf0f8da7368c9fa4a41d7fc2313febaf5ad91359766f43136c313962cc6d6ba3",
+    "candidate_ledger.json": "dfc33b27e3bb7b80e6f50485fdc0538497005f2e2c88774a3c390f83e2e3170d",
+    "preregistration.json": "30b81e0d939792420c86222c0a89221d0de2f18052b10019dcc04bfcf86f5157",
+    "design.json": "e03d0de904f275d52da88379aced4e969eefd973e5e4ce86e0674b848eef9ae3",
+    "observations.json": "7e4d7e3b4ef517405e8f36e0c6f37a249cecb47322fbcfa8dc955b5290031d26",
+    "test_cn13.py": "9f9d39ddf3c1a3052b3b28d3ebb132f9044974f69ddff4926828b5bbe4bbbae2",
+    "notice13.py": "9d274d70bd16ab32164e4ee54782d3e8f0fe9195256f334f107e8e51e5fece10"
+  }
+}

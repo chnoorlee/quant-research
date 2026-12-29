@@ -1,0 +1,11 @@
+{
+ "id":"W10_03_replication","parent":"W9_03_SEC202_attention_v1","new_candidates":0,
+ "base":"70118e2bcc120ca8e57282983d8b7072d43774f4",
+ "groups":{"XLF":{"JPM":19617,"BAC":70858,"V":1403161,"MA":1141391},"XLP":{"KO":21344,"PEP":77476,"COST":909832,"WMT":104169,"PG":80424},"XLV":{"JNJ":200406,"MRK":310158,"ABBV":1551152,"UNH":731766}},
+ "sample":"2026-01-01 to 2026-06-30 signal inclusive, Dec 2025 warmup, July exit buffer. New SEC issuers and dates, previously studied historical price universe, exploratory only. No holdout selection.",
+ "source":"SEC public submissions recent once per CIK plus seven prior issuers metadata only. Pinned yfinance caches for internal study only. No raw redistribution.",
+ "mechanism":"Same delayed attention after unsigned 8-K 2.02. Exact comma token, once per accession, signal first NY close >= acceptance +60min and on/after filingDate. Open t+1 to open t+6. First wins when gap <5 sessions.",
+ "control":"Within group equal peers free of any 8-K or amendment signals t-5 through t. Later disclosures retained. Drop unmatched events, average matched contrasts by signal date then across dates. SPY and group ETF descriptive only.",
+ "gates":"All 13 CIK identities and tickers, recent spans Dec 1 2025 through Jul 15 2026, at least one 2.02 signal each quarter each issuer, no conflicting accession or malformed clock, calendar and finite positive open/volume at both ends required. Block on failure. At least 1 matched date to describe.",
+ "decision":"Gross event less gross peer less 2x one-way 0/5/10(primary)/25/50 bp, long only. H0 mean <=0. Reject if fewer than 30 dates or nonpositive primary or one-sided normal Bartlett session HAC(10) p * 49 >= .05. BH one test, 49 lower bound. No resurrection even on positive result."
+}

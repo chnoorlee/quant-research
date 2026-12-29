@@ -1,0 +1,10 @@
+# A · Before acquisition
+Wave 9 had only six candidate issuers. The original symbol check recognized 28 issuers, structurally below the 30-company gate. More quarters cannot repair that ceiling by themselves. Retain the 30-symbol prior cohort, verify two more identities without fuzzy aliases and measure availability outside the survivor panel separately. Single archive truncation, amended filings, issuer re-entry, repeated owners, unknown dissemination and overlapping windows undermine independence. Keep no-return coverage separate from evidence of alpha. No tuning.
+
+# B · Quarterly census and direct timestamp audit
+All five SEC files available. The initial Jan 31 calendar cutoff raised incomplete calendar on late December 2025 filings. Extended the checked calendar through Feb 14 2026 without changing the sample or horizon. SEC recent lists alone matched 116 of 232 originals in three preselected issuer clusters. CIK 19617 had zero matches among 116 originals because the recent list only reached 23 December 2025. No missing records imputed.
+
+# C · Independent check against frozen gates
+On the same 232 originals, joined eleven additional 2025-overlapping SEC index files by accession, exact form and date. Match rose to 232/232, 179 recorded at or after 16:00 ET (clock diagnostic only, not a session classification). Local calendar date agreed in all matches. Before/after output differed only by extended_19617. Timestamps are SEC acceptance, not proof of public dissemination. Rolling indexes are mutable. No further expansion of this diagnostic can close the dissemination or issuer gates.
+
+Recovered coverage of one additional exact ticker versus the prior quarter. Only 15/30 candidate issuers, effective concentration equivalent to 8.498 equally weighted companies. The prior 6/30 was a different window, so this is not an estimate of causal improvement. Performance remains unobserved. A retrospective 1,208-CIK availability count cannot replace the panel or the required delisting history. Neither prospective evidence nor independent market replay is available. No holdout, factor or cost tuning.

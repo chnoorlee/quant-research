@@ -1,0 +1,12 @@
+{
+  "registered_utc_host":"2026-12-29T02:02:39Z",
+  "id":"06_us_pit_quality_v1",
+  "base":"c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "candidate_ids":[], "nonbaseline_trials":0, "audit_runs_planned":1,
+  "mechanism":"Ex-post membership and filled prices can hide unavailable observations. Audit integrity only.",
+  "sample":"Every institutional_backtest OHLCV cache and SPY benchmark, entire historical exploratory span. No selection or untouched splits.",
+  "checks":"Audit timestamps, missing and invalid OHLCV, coverage, SPY overlap, adjustment lineage and all historical trial counts and hashes.",
+  "time":"At close require effective <= close and published + nonnegative lag <= close and received <= close. Missing or ambiguous evidence fails closed. Execution no earlier than verified next session open.",
+  "risk_baseline":"Zero capital, no positions, no orders, no shorts, costs inapplicable. SPY close-to-close descriptive annualized sample sd * sqrt(252) and min(P/running_max-1) only on complete positive reference series.",
+  "reject":"Block capital unconditionally. Flag any inconsistencies or missing provenance. No imputation, optimization, or alpha tests."
+}

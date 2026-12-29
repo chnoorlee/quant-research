@@ -1,0 +1,65 @@
+{
+  "prior": 60,
+  "new": 1,
+  "total": 61,
+  "prior_denominator": 68,
+  "reserved": 1,
+  "denominator": 69,
+  "candidates": [
+    {
+      "id": "W14_OSAP_REVERSAL_3_SKIP_1",
+      "status": "STOP_INSUFFICIENT_CERTIFICATION",
+      "market": "US",
+      "scope": "aggregate_history",
+      "raw_p": null,
+      "adjusted_p": null,
+      "performance": null,
+      "economic_test": false,
+      "real_returns_read": false
+    }
+  ],
+  "review_a": {
+    "ids": 212,
+    "publication_late": 73,
+    "original_sample_late": 33,
+    "cutoff_veto": 73,
+    "unresolved": 139,
+    "leads": 12,
+    "distinct_doi_leads": 9,
+    "missing_doi": 1,
+    "repetitions": 2,
+    "certified": 0
+  },
+  "review_b": {
+    "ids": 212,
+    "ordered_ids_sha256": "844246c5627125ef11a803f6e24ab7efa5cac05656aaccb69183acbcef6598a4",
+    "year_veto": 73,
+    "unresolved": 139,
+    "doi_leads": 20,
+    "shared_doi_leads_only": [
+      "AM",
+      "AOP",
+      "Activism1",
+      "AdExp",
+      "AgeIPO",
+      "AnnouncementReturn"
+    ],
+    "certified": 0
+  },
+  "license": {
+    "panel_rehashed_this_wave": false,
+    "pointer_agreement": true,
+    "publisher_license": "CC BY 4.0",
+    "real_data_permission": false,
+    "tag_card_status": 404,
+    "upstream_independent_clearance": false
+  },
+  "certified_intersection": 0,
+  "pool_frozen": false,
+  "return_access": false,
+  "alpha_found": false,
+  "verified_prospective_days": 0,
+  "historical_survivors": 0,
+  "capital": 0,
+  "status": "research_only"
+}

@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-29T05:17:10Z",
+  "query": "site:sse.com.cn 首次回购 注销 减少注册资本 2025",
+  "first_six": [
+    {
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-11-05/688080_20251105_8222.pdf",
+      "screen": "STAR"
+    },
+    {
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2025-07-22/240639_20250722_L0SG.pdf",
+      "screen": "bond"
+    },
+    {
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-11-11/688095_20251111_2ZE6.pdf",
+      "screen": "STAR"
+    },
+    {
+      "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-03-12/603556_20250312_1Z6U.pdf",
+      "screen": "later_purpose_change"
+    },
+    {
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-07-09/245238_20260709_NNOD.pdf",
+      "screen": "outside_year_bond"
+    },
+    {
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-08-12/688028_20250812_R3D2.pdf",
+      "screen": "STAR"
+    }
+  ]
+}

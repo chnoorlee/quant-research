@@ -1,0 +1,13 @@
+{
+ "id":"W9_02_form4_retention_v1",
+ "registered_utc":"2026-12-29T02:02:15Z",
+ "clock":"worker shell session start, git timestamp governs",
+ "nonbaseline_trials":1,
+ "mechanism":"Direct sellers retaining most of their position may sell for liquidity and retain incentives. Large disposals may carry worse information. Long only.",
+ "sample":"SEC 2024q1_form345.zip only, original Form 4 filed Jan-Mar 2024. Exploratory only. No optimization, selection, OOS or untouched claims. Universe frozen 30 symbols in config.yaml, exact ticker, check issuer CIK.",
+ "rules":"Direct common stock S/D nonderivative rows only, positive shares and price, nonnegative post shares. Exclude amendments, dedup identical economic rows within accession. For each accession use sum sold / (sum sold + final reported post shares in transaction ID order). Take maximum across issuer and signal date. Keep first eligible event per issuer then suppress until exit for both arms. Candidate <= 0.05. All eligible events baseline.",
+ "time":"Filing date proxy, wait until first session close strictly after filing day, enter following session open and exit 20 sessions after entry. Missing or nonpositive open/volume invalidates paired comparison, report attrition. No imputation.",
+ "control":"Equal weight 30 over each matching interval, plus unfiltered sales. Equal weight events. Relative outcome = mean paired simple net return minus EW net, compare against unfiltered mean paired net excess.",
+ "costs":"0/5/10/25/50 bps per side on traded value, base 5 commission + 5 slippage. No shorts.",
+ "veto":"Reject research direction if base mean excess <=0 or <= unfiltered, or 25bps mean excess <=0. Under 30 candidate issuers or incomplete prices inconclusive at best. No inference, acceptance contract unchanged. Access failure recorded separately."
+}

@@ -1,0 +1,22 @@
+{
+  "id":"W10_DIRECTOR_CONTROL_V1",
+  "registered_utc_host":"2026-12-29T02:28:07Z",
+  "base":"70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "scope":"Governance diagnostic only. Recheck all nine Wave 9 packages on the already seen local snapshot. No market retrieval, factor, trading, portfolio fit or new returns.",
+  "source":"Existing repository metadata and derived results for offline verification only. No raw redistribution.",
+  "nonbaseline_trials":0,
+  "candidates":[],
+  "control":"Compare Wave 9 inventory completeness against mandatory evidence gates. Reject missing, altered, stale, post-close and synthetic claims.",
+  "rule":"No weighted averaging. First unmet gate stops progression. Prior rejections terminal, new versions require separate registration. Missing is unknown. No automatic release.",
+  "ordered_gates":{
+    "DATA":["rights","raw_hashes","pit_or_frozen_list","delistings_or_not_applicable","corporate_actions","coverage_threshold","known_at_close","independent_vendor"],
+    "DESIGN":["preregistered","independent_sample","development_only","holdout_veto","purge_embargo","cluster_dependence","all_trials_counted"],
+    "INFERENCE":["positive_factor_alpha","bh_within","bonferroni_global","all_splits"],
+    "EXECUTION":["next_open","calendar","fees_slippage_impact","borrow_or_long_only","turnover_liquidity","stress_0_10_25_50"],
+    "RISK":["portfolio_limits","exposures","capacity_above_plan","drawdown_controls"],
+    "FORWARD":["new_sessions","frozen_parameters_universe","immutable_daily_log","unchanged_contract"]
+  },
+  "CN":["t_plus_one","dynamic_limits","halts","auction","dated_fees"],
+  "thresholds":"Frozen alpha_acceptance_contract.yaml plus adjusted p < 0.05 for both methods. All eligible gates still require manual review. No broker access.",
+  "tests":"Negative controls, boundary cases, baseline replay, missing handoffs, no capital even with synthetic all-pass."
+}

@@ -1,0 +1,8 @@
+{
+ "host_utc":"2026-12-29T05:41:45Z","id":"W13_06_OSAP_availability",
+ "scope":"Supplemental availability only, after viewing OpenSourceAP public documentation and catalog metadata. No selection, no alpha trial. Prior metadata exposure acknowledged.",
+ "rights":"Chen and Zimmermann 2022, Open Source Cross-Sectional Asset Pricing, public dataset card labels data CC BY 4.0, October 2026 release. Only publicly attributed monthly portfolio aggregates. No private stock records or vendor files.",
+ "target":"Hugging Face OpenSourceAP/CrossSection Data-Release-2026.10, Portfolios/Full Sets OP/PredictorLSretWide.parquet. Public static GET, no account or quota. Stop on denial; no substitute.",
+ "diagnostic":"Check magic, size <=5MB and digest, date uniqueness and monthly continuity, at least 120 monthly rows and 2 numeric portfolio columns. Report coverage and missing counts only, no portfolio identities, values, factor ranks or performance. Reject malformed or nonfinite evidence. No claim of publication time.",
+ "new_trials":0
+}

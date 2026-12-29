@@ -1,0 +1,42 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "freeze": "ba02bd6e17d686d20cd6e5942ccdf7231ab5b9a9",
+  "first_review": "bc7905adf9cca3aa80f220fc9afc46c6ca241fdf",
+  "sources": "sources.json",
+  "archive": "archive_audit.json",
+  "license": "US CFTC public government data only. No third party content or automated feed assumed.",
+  "environment": "Python 3.12 standard library, IANA tzdata, curl for single static download",
+  "commands": [
+    "python3 -B capture12.py",
+    "python3 -B schema12.py > archive_audit.json",
+    "python3 -B probe12.py > before.json (first review only)",
+    "python3 -B probe12.py > after.json",
+    "python3 -B cadence12.py > cadence_audit.json",
+    "python3 -B registry12.py > prospective_plan.json",
+    "python3 -B -m unittest -v test_structure12",
+    "python3 -B verify12.py"
+  ],
+  "tests": "15 passed; local public archive summary byte-identical",
+  "sha256": {
+    ".gitignore": "0090a854cd9b906751909c1f21e1454e3de0f601a7f300f05246ef49dca5a770",
+    "README.md": "89dc683849874620e8ee2ae502e1f2f448d080d3f8a31dcc9bc6778fff70b6a7",
+    "REVIEW.md": "47e19d66774d5a0bec0fe1f1ff8363aee32149ed0746ab0af37714fddac93607",
+    "after.json": "f98b402f35bf44fe6542ae74c1cab09b157687fc8ec41444d381446baebeacbb",
+    "archive_audit.json": "0265d279f2850b5fdf14c874f14032b85a050cd6585fb12a474264a8d00a9b65",
+    "before.json": "2dce8ee06ea9592b4c0aced9dd5047381ad7bf967a8c31d390afe9fdc816a63c",
+    "cadence12.py": "61c1a52b3b303fc6cc2aa5b381d13724c106ea76d5a040b6d2fecb91a9154473",
+    "cadence_audit.json": "baddeb4d153980fb37bdd6caf2ad19552392b118f51baf4715ade8a7ce9b1396",
+    "calendar12.py": "b34f969438e268904581c70b83df32e144d116690c59dfcace7f0a09a8e204a3",
+    "candidate_ledger.json": "a8a8059b908c716715c58c66b8f439470ee9c99b6731c26eb5e05e7365d39b8d",
+    "capture12.py": "21c471fa152a6f677d6ea218faabe7170086bd7aa40ed7903c249d4937e6d033",
+    "preregistration.json": "a9727438f19d1e4f43de94096dc1969bf538a2bd61a9501fec6068d27e27cb4a",
+    "probe12.py": "5487004133a55c2ed43c62b9f67ceea3910d576b0b014bb19896ab51506fd0c2",
+    "prospective_plan.json": "0a5ae82e8c447f0f27e97bfb8968d719960d26e4b5a9a77b5240b263c91a14ad",
+    "registry12.py": "7bf239344d8deaa88e520c42868457f0debd4ce7d463440eba82785b18818983",
+    "schema12.py": "d4c11e3a6937d4f4686166e27024602e33d21c3005c00c556a611a862e627e47",
+    "sources.json": "d526eec0bbf9a27be5bfb32b898365428ce4dc1f63b0e4555c39a708db3e510d",
+    "test_structure12.py": "124f9b34219795a9bb3b89e04ebad7ab8c692ecd1556a544f0e3a795cce0b185",
+    "verify12.py": "070ba8ce38e34e0b1478b994a23970bc62326de2fb09ba47faa5e39f59737837"
+  }
+}

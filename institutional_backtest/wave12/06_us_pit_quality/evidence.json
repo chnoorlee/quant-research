@@ -1,0 +1,152 @@
+{
+  "alpha_found": false,
+  "batch": {
+    "bonferroni": "1/1180",
+    "denominator": 59,
+    "duplicate": [],
+    "ids": [
+      "w12_sec_10k_filing_delay_change_v1",
+      "W12_02_plan_flag",
+      "W12_02_director_alignment",
+      "W12_03_utility_obligations_203_v1",
+      "w12_04_cot_cr4_unwind_v1",
+      "w12_05_cpi_energy_pass_v1",
+      "cn12_cancel_only_completion_v1",
+      "CN12_FIRST_CANCEL_BUYBACK"
+    ],
+    "overflow": [
+      "02_us_sec_ownership"
+    ],
+    "prior": 50,
+    "promotion": false,
+    "registered": 58,
+    "status": "HALT"
+  },
+  "calendars": {
+    "cftc_missing": [],
+    "cftc_tentative_wednesday_slots": 52,
+    "eia_2026_exception_minutes": [
+      1530,
+      1530,
+      1530,
+      1530,
+      1530,
+      1530
+    ]
+  },
+  "capital": 0,
+  "feasibility": {
+    "role01": {
+      "cohort_years": 2,
+      "required": 20
+    },
+    "role02": {
+      "max_disjoint_per_quarter": [
+        4,
+        4
+      ],
+      "required_each": 24,
+      "weekday_upper": [
+        65,
+        66
+      ]
+    },
+    "role03": {
+      "max_disjoint_10_session_components": 12,
+      "required": 20,
+      "weekday_upper_including_runoff": 120
+    },
+    "role09": {
+      "bootstrap_min_p": "1/100000",
+      "supplemental_only_three_split_cap_at_59": "1/212400",
+      "three_split_cutoff_at_59": "1/3540"
+    }
+  },
+  "historical_survivors": 0,
+  "no_inference": {
+    "CN12_FIRST_CANCEL_BUYBACK": null,
+    "W12_02_director_alignment": null,
+    "W12_02_plan_flag": null,
+    "W12_03_utility_obligations_203_v1": null,
+    "cn12_cancel_only_completion_v1": null,
+    "w12_04_cot_cr4_unwind_v1": null,
+    "w12_05_cpi_energy_pass_v1": null,
+    "w12_sec_10k_filing_delay_change_v1": null
+  },
+  "prior_ids": [
+    "monthly_maxir",
+    "monthly_positive_icir",
+    "momentum_monthly",
+    "momentum_buffered_weekly",
+    "momentum_lowvol_monthly",
+    "residual_momentum",
+    "idiosyncratic_lowvol",
+    "high_52week",
+    "trend_efficiency",
+    "overnight_reversal",
+    "intraday_reversal",
+    "volume_shock_reversal",
+    "dual_momentum_12_1_top4",
+    "dual_momentum_6_1_top4",
+    "time_series_momentum_12_1",
+    "ensemble_trend_3_6_12",
+    "sma_200_defensive",
+    "industry_momentum_12_1_top3",
+    "industry_momentum_6_1_top3",
+    "industry_momentum_12_1_trend_filtered",
+    "sector_breadth_switch_6_of_9",
+    "breadth_scaled_industry_momentum",
+    "vix_curve_contango",
+    "vix_curve_hysteresis",
+    "vix_curve_and_equity_trend",
+    "vix_percentile_and_trend",
+    "vix_implied_vol_target",
+    "equity_asset_manager_positive",
+    "equity_leveraged_contrarian",
+    "equity_leveraged_crowding_guard",
+    "treasury_asset_manager_duration",
+    "asset_manager_relative_rotation",
+    "skew_high_premium",
+    "skew_low_stress",
+    "vvix_high_premium",
+    "vvix_low_stress",
+    "joint_extreme_tail_guard",
+    "positive_curve_slope",
+    "steep_curve_premium",
+    "low_credit_stress",
+    "tightening_credit_trend",
+    "joint_curve_credit_guard",
+    "w9_sec_cash_conversion_annual_v1",
+    "W9_02_form4_retention_v1",
+    "W9_03_SEC202_attention_v1",
+    "w9_04_cnms_intermediation_v1",
+    "w9_05_wpsr_draw_v1",
+    "cn08_cash_backed_growth_v1",
+    "CN09_SSE_CAPPED_CLOSE_V1",
+    "w10_04_cnms_close_lag1"
+  ],
+  "registration_cutoff": "2026-12-29T05:18:27.237600+00:00",
+  "sources": {
+    "complete_security_chains": 0,
+    "executable_panels": 0,
+    "limitation": "Documentation-only audit. Neither original price and exit chains nor auction allocations supplied.",
+    "tiers": {
+      "public_documentation": [
+        "SEC-FSD",
+        "SEC-345",
+        "SEC-8K",
+        "BLS-CPI"
+      ],
+      "rights_pending": [
+        "FINRA-legacy",
+        "XSHG-XSHE",
+        "XBSE"
+      ],
+      "schedule_checked": [
+        "CFTC-COT",
+        "EIA-legacy"
+      ]
+    }
+  },
+  "verified_prospective_days": 0
+}

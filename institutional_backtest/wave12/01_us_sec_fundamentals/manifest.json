@@ -1,0 +1,45 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "preregistration": "31ae429",
+  "round_b": "9d3b6f9",
+  "round_c": "b7d510a",
+  "python": "3.12.16",
+  "inputs": [
+    "sources.jsonl",
+    "header_checks.json",
+    "daily_check.json"
+  ],
+  "license": "SEC public static archives, aggregate diagnostics only, no raw redistribution or vendor inputs",
+  "commands": [
+    "python -B capture.py .raw",
+    "python -B capture.py .raw/extra --extra",
+    "python -B delay.py .raw",
+    "python -B diagnostic.py .raw --probe",
+    "python -B replay_daily.py .raw/day",
+    "python -B -m unittest test_wave12_delay"
+  ],
+  "tests": "15 passed, audit and completeness byte replay passed, daily local chain verified",
+  "new_candidates": 1,
+  "returns": null,
+  "prospective_days": 0,
+  "sha256": {
+    ".gitignore": "9e0c0888088052010e35648d4ca15630a5b8de7ec849e8d5e493ac12620d9122",
+    "README.md": "abe94e2b53c87834034ffa84274017a0d53dfa2fc5153a86b6abf618c58f1226",
+    "REVIEW.md": "edb28bd2ebf1a8e9b00ddcb150e2645e122c9301d681b7b07ea3ca9300a39617",
+    "audit.json": "ce9cfd1c0d77426ef3d28b40ee620344457bae2f327a576176d86eb0ec1ab6e7",
+    "candidate_ledger.json": "9adafd13b1b1d838d048c399736b0e0c1edbb279eb49e9a68e4c26029ea183de",
+    "capture.py": "4c1e886559d2b53131f2da90c0df0b3717fe819ffc1b79f4c60764a026d89a03",
+    "completeness.json": "eb3cf43fb5144033eefdff02f36a5f116e7c6a5431d7832b24dac03494055e33",
+    "daily_check.json": "65987df78d2b1668a118ec61e5a499e411b15d15fe0b53256cded0601f2616a2",
+    "daily_receipt.py": "b3fc9aa18597f955881a4e598b9d6ce970626f917d6a15791b26674a15f28664",
+    "delay.py": "019a2e56fc7a43e52bfac28af0b73ec526cdd2a50345ca276cd31666414af0fe",
+    "diagnostic.py": "ea36ad3f569aa30994cce57fb2d9fd20843421da23e8e63678487650494d6f51",
+    "header_checks.json": "22f054460d31fe88d2d8028ca181b3f7cd548488470938f9627917d1c8bcbcd0",
+    "preregistration.json": "3a0b15146ab9d88a887806238522cc38f1566bf98abd7906c2021080beca1ac3",
+    "replay_daily.py": "f4046e228562115274a4243d13719226535e790fe5bc5e29417e8430f7bebc9e",
+    "round_b.json": "a53d84cc3a1b899249fcae5764a4ed59e2d3b6f4bfffdefdc2567b1cdb73c0e0",
+    "sources.jsonl": "7d9d8136d2d043f907247e033e8671d65adc50d50df7755bbd2bf20c70b0c70a",
+    "test_wave12_delay.py": "b4f0ed62f3c3d91641d6d169e2a6fc537c03cfe68f99c9a96f2f1296807af3ae"
+  }
+}

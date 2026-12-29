@@ -1,0 +1,42 @@
+{
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "registered": "32ee0da02c4c87769c28233b2bf879be411d8903",
+  "diagnostic_freeze": "44eb10d683a99a55348131c0593f191ba5fc65e9",
+  "first_features": "632f0c45ebbd8fcce76534d5a51a7ecebe616841",
+  "utc": "2026-12-29T05:23:15.754608+00:00",
+  "runtime": "Python 3.12.16, stdlib, pdftotext for optional PDF check",
+  "source_policy": "Public manual reading and document checks only. No model use license claimed. SSE indexed search URL order and exclusions in discovery.json and diagnostic.json. Index bytes unavailable. CNINFO public PDF response hashes, URLs and acquisition times in provenance.json and repaired.json.",
+  "commands": [
+    "python3 -B inspect12.py > provenance.json (first_features commit)",
+    "python3 -B inspect12.py > repaired.json (corrected version)",
+    "python3 -B cn12.py > result.json",
+    "python3 -B cn12.py | cmp - result.json",
+    "python3 -B -m unittest -v"
+  ],
+  "tests": "23 passed, offline output identical. First test run 4 fixture failures repaired. REVIEW.md lists adverse cases.",
+  "outputs": [
+    "discovery.json",
+    "diagnostic.json",
+    "provenance.json",
+    "repaired.json",
+    "evidence_table.json",
+    "result.json"
+  ],
+  "sha256": {
+    "README.md": "49e65afd2573398e5d4c310a661e6bc51c330f0f2a2cdd89fd43ef2e7ace7243",
+    "REVIEW.md": "15ce1ffc07c8f5c34df47e6b8e45422ce082ed51947badca1c0cb4cbd57d7562",
+    "candidate_ledger.json": "52da81d68f8c3b73050f2bb3cfbb2e5042c7e5060ae05b7e14aed300428be9e7",
+    "cn12.py": "d8e7c0e942e1bc67cd340224bb45deef6ac24459e918a939e3be3d7b8825ed97",
+    "diagnostic.json": "6bc7c052d6b0ff2a8f81a26dd5ca74fe67803d49cc49497431fa1325871defcd",
+    "discovery.json": "1746d83966cc3c7563d4797123bea630d0fbc4b293155fdb35e62bafbfdcf6b5",
+    "evidence_table.json": "2791b7826312cb19c4053ddebe4b63bc4b5da7c9d1401e81b5552e58219faa5a",
+    "inference12.py": "d2d33533734f036d9f9e30801b2f0f6039f960e137502eee0896a211dcf3b374",
+    "inspect12.py": "f1723c6bcbc4bd59d7971cb5e07eb3acbf913d826ea60f2bb75de1d63f84f8cd",
+    "preregistration.json": "7896ecd68d8754e48ba9ba471b78bfc0e6cd7bfeb9a1e0dcad4a92eb5901d70b",
+    "provenance.json": "c8a9b3a0b5f19f1413db244309a8be997094d6160308f0f1d048bde60a5fe2ea",
+    "repaired.json": "941e73002250ac68764574c0668ec23f33289cce91b07727baaabe03abc27e2f",
+    "result.json": "b3304296581e323c23be871323342075e5bd78272d548cccf4126ed51e9ab9e4",
+    "test_cn12_events.py": "07d9e093a4b2e3c32c311b9514c1e87d4ec4483858951d5af5a40e9195adb007"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "base_tree": "69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+  "public_commit": "98580defc813d58cf061dcdf1fd127f049ef0f0a",
+  "local_base": "f6a72cc1b28d6fe287c8e4b3783fdb2cc44ef420",
+  "recorded_host_utc": "2026-12-29T05:45:12.341880+00:00",
+  "software": "Python 3.12.16, PyArrow 25.0.1, pdftotext 25.03.0",
+  "inputs": "sources.json links, first_probe.json and auctions.json PDF hashes, aggregate_check.json OSAP hash, viability13.PINS",
+  "usage": "US federal auction facts and CC BY 4.0 attributed aggregate coverage only. Other provider metadata only. No restricted inputs or raw payload redistribution.",
+  "peer_preregistration_sha256": {
+    "04_cftc_prospective": "013cfaf0cef2aced97d0d8039b2ab88d259ee2df5de373c8921059731a85b3b3",
+    "01_public_factor_returns": "fba92cafd5a3dff8fe7cf32fd7116f4f4ac484c293bd23ee6e86b8deedac1d00",
+    "07_cn_public_factor_data": "30b81e0d939792420c86222c0a89221d0de2f18052b10019dcc04bfcf86f5157",
+    "05_bls_prospective": "3856041262d371380395b8d30516fb7d53edf5ec5f10206983480389134c1985",
+    "10_integration": "4af772da76807e9e412003467b0fbcca1ed25b7ea303ba58b36495635e953ced"
+  },
+  "generated": [
+    "first_probe.json",
+    "auctions.json",
+    "aggregate_check.json",
+    "evidence.json"
+  ],
+  "commands": [
+    "python -B viability13.py",
+    "python -B -m unittest -v test_viability13",
+    "python -B viability13.py --require-stock",
+    "python -B treasury_probe.py --fetch-public",
+    "python -B aggregate_probe.py --fetch-public-aggregate"
+  ],
+  "exit_codes": [
+    0,
+    0,
+    2,
+    0,
+    0
+  ],
+  "tests": "9 passed; byte replay matched; stock gate blocked",
+  "sha256": {
+    "README.md": "3a21f22663b6723d041343f351bd0b303a455f50007e57e9ca2e9d959101d098",
+    "REVIEW.md": "837b13292367e415a8fa8a2ceca2cf8c64ae21691f4bb0dbdc479be67cfd3c53",
+    "aggregate_check.json": "2d73ec1ff0b836cfb100fccba603a7efbaa0ea9a94c660f8631ef8f354b1d0f2",
+    "aggregate_preregistration.json": "149050f46625c3c5e92ca49576dc9a009dbfd94827ce99880898c95ace516f45",
+    "aggregate_probe.py": "b474136436241e602eb4a98273a7095fd87449093d4eb4556e8b6a717a1aa31a",
+    "auctions.json": "8f555cd259ecb3f7391c0cdddb1e46362d4083c9c5219bb2341abe1454ecf899",
+    "candidate_ledger.json": "bc98632f8c2e586842c439a2d3d6c8f5a72bd1252c08e885eb120741294f3c92",
+    "evidence.json": "d01cfcd49a8a62f7cf00f46ac06f314b303e0ff632e50f881225310be4eebab2",
+    "first_probe.json": "a18cf0aa14e78d46231b3974e5bacbf836edf8e62fb416c3d05d16cc690a618b",
+    "preregistration.json": "29b5cc9f5f30fd358111fc1c5d52b2e487e48125d3c589130df95f0fbbf75c35",
+    "sources.json": "6a33b467bd913895e026b3d2373fc4aa04a114e79cc63d5753e2370d1af0f0b0",
+    "test_viability13.py": "0f2fe1e3b5b7d932dc979577f12ae7623f1d2d1ef73060df1aaf300dce0fe6ad",
+    "treasury_probe.py": "aaf1f3a50549e7ce843ca1cde70266f6ba0269b82abe952cc8075c581d166130",
+    "viability13.py": "7a471aaa4956efbaff3c40dcbb9fbb42d71a4274fba7b74e19158edf03eabff6"
+  }
+}

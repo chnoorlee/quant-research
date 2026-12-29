@@ -1,0 +1,36 @@
+{
+  "base": "c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "preregistration": "544fdbac51667580446a726ca741907f7faecc3f",
+  "branch": "wave9/04_us_finra_flow",
+  "environment": "Python 3.12.16 pandas 2.2.3 numpy 2.3.5 pyarrow 25.0.1 curl",
+  "commands": [
+    "python3 fetch.py",
+    "python3 -B -m unittest -v test_finra_flow",
+    "python3 study.py"
+  ],
+  "test_status": "7 passed; local snapshot replay",
+  "sources": [
+    {
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol{}.txt",
+      "dates": "audit.json signal field",
+      "timestamps_and_sha256": "audit.json",
+      "license": "FINRA public data, non-commercial research only, no raw redistribution assumed"
+    },
+    {
+      "path": "../../sector_data_cache",
+      "provider": "Yahoo via yfinance",
+      "timestamp": "2026-08-08T09:44:10.766620+00:00",
+      "license": "existing research snapshot only, no redistribution",
+      "sha256": {
+        "open.parquet": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+        "volume.parquet": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b",
+        "manifest.json": "862c6fc81d7fdd9ac49e657c212059a25a367f43cc1b8b5ae162e557ed14b9ce"
+      }
+    }
+  ],
+  "generated": {
+    "audit.json": "f3efa1b97ff5c54bcd3dcc65c7c3f5db8967141a6027e25353ad591b53be0fc3",
+    "results.json": "d6daa1e7b05692e8f8896c175a2ca6ac3db1b1b3f77037dc482f37bbf1fff3df",
+    "candidate_ledger.json": "12f44470b45ee06d596c87ee505df52fb562f1d90fcdca0c787b143bd2b56e47"
+  }
+}

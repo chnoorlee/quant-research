@@ -1,0 +1,13 @@
+{
+  "candidate_id": "W14_OSAP_REVERSAL_3_SKIP_1",
+  "at": "2026-12-29T06:05:42.372982+00:00",
+  "proof": "Review A admits no IDs. An intersection cannot exceed either set. Other reviews cannot override a veto.",
+  "reviewer_a_sha256": "384df68a8c17764aadda91f55b68b7b2bb99f6ad23005c4a3f3ae1caae7f0636",
+  "joint_upper_bound": 0,
+  "required": 20,
+  "return_access": false,
+  "pool_frozen": false,
+  "stock_admission": false,
+  "performance": null,
+  "state": "STOP_INSUFFICIENT_CERTIFICATION"
+}

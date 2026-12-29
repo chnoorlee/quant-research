@@ -1,0 +1,109 @@
+{
+  "01_public_factor_returns": {
+    "commit": "d0138864ef8c6e7e8f11f1f83af14b13b9e92142",
+    "tree": "c0887faed9ea0ad997f124132ca86e7a3a0b30dc",
+    "files": {
+      "README.md": "8709e180929ebd07c130a2e1553f7007ec6ff31d063fc24d8ff23de643ca6927",
+      "REVIEW.md": "0b6f5da7017548115e69ff1317f607c4c540c12175eb4c715acd780d162f473d",
+      "SOURCES.md": "722c3c83447b8c7dcb4dab2cad057325871d09252ec7b4c4a6a76aff2520b1bf",
+      "WORKER_DONE.md": "77d931244a913d8c08bf88b897043a85f8ff0895a3106d3ba50151bd0d196ac1",
+      "availability.json": "c091952950f6083cbb96a83b52ce854a6c423212e9d532c09e5ea754849fcda1",
+      "budget.json": "3964044e1daacc0ee2c06af9ea929aa4763beb19cdec40d18cffca1c7a6c9fa9",
+      "candidate_ledger.json": "47d8eaddc57be6d3ad13bcada0df45582e8c8204df6d5c7290b9bdab8a3314ad",
+      "french.py": "cb301125d5891e76d0938664011a78aa889ae9cc0670f5860f919f9752dd78bb",
+      "manifest.json": "7aaee9a23a1d17aa91496afc3df1268e0d2f122b3cff3a0195190033edaeb970",
+      "preregistration.json": "fba92cafd5a3dff8fe7cf32fd7116f4f4ac484c293bd23ee6e86b8deedac1d00",
+      "research.py": "50562e2b431c8c4c21f7825cd54ccb501cba5ce8d0fdb7fb8249d33ff872880c",
+      "results.json": "4870ee23d724c6d16f22c28be575156174732f94b25fbdcfc0c05bd55ca1a737",
+      "test_public_factor_returns.py": "490c58ee25925541534ef3f47418ff094af4fd85df47392bcbf6f3b364ecfb21"
+    },
+    "integration_fixes": {
+      "REVIEW.md": "be8c1fc1d900230f86dcf4d826301ae77a98d2378d46b1f3d16f444fdd09fc7c",
+      "manifest.json": "5a31a7c7d1afaffc605998d9812e7547b3f7b97fd52fab24e3d50690fc5ce611"
+    }
+  },
+  "04_cftc_prospective": {
+    "commit": "4b62e4946cd0d830b7454e75c84065e66c433c5f",
+    "tree": "8bf1f600d3f71854db0b669376775dfb5c82266f",
+    "files": {
+      ".gitignore": "0090a854cd9b906751909c1f21e1454e3de0f601a7f300f05246ef49dca5a770",
+      "README.md": "ca1d6f88d405e5ba29879cf69d43db459801fd0b62bdc1956316d47e310ed1cf",
+      "REVIEW.md": "0c920a6e64a53add88f9658b6d2edc1ca6b9eceea4fd73b0c140ed84b8e5e0b4",
+      "WORKER_DONE.md": "a61d0c70773fa610e3d4131744ff70a791f8efcad80cdf8e923fe344c99c9dc4",
+      "candidate_ledger.json": "6a5d4345aa15b5b609587e86066c76614ded4dff92931e9dc736d45fa25cac39",
+      "check_times.json": "830fecaf650ffed7f2949a5bb811f794a8989b5f1b462dc25610c1ae5394a280",
+      "initial.json": "33c59e805d762327c274653529ae29c6b1a7bb331e25d9244b69aec232dfd9e6",
+      "manifest.json": "02877d255292dc2d0660fb7d288d42f0b0f0fe8d1de4b1d43bf257a041a22a0b",
+      "observe13.py": "ac30615872c07081c688e65c318bc02a88d09f3a8a208546ac932e8f9a2dea66",
+      "preregistration.json": "013cfaf0cef2aced97d0d8039b2ab88d259ee2df5de373c8921059731a85b3b3",
+      "test_observe13.py": "dc201b294d26a4c93805386cb4f0fe3cae61741deacfd040489c3d1bf2a2407a"
+    },
+    "integration_fixes": {
+      "manifest.json": "b537c97c22cb4e2d2f7b448d6da2a0d365bdeee4fa29d7ac95160d0c94b2b42f",
+      "observe13.py": "15ba849b28156708757f331162535da7cd7536045cbb5e251bbf27b037c30152",
+      "test_observe13.py": "e7c3b4378d3d0aecbc2d644001750d5597f2acff9283c12e70454661a0550c4d"
+    }
+  },
+  "05_bls_prospective": {
+    "commit": "9a00e4b5466c983d1053b3841f4b852ddf832ab8",
+    "tree": "9c7499ca4594bd61ab02d543038653ae43bc6537",
+    "files": {
+      ".gitignore": "01c9c7cf0f94237049af1ffb52110b959311cb4afe36ae333e2436a09ff1cddf",
+      "README.md": "bedd06ee92cb79995fe87f0c6fbba55a98a3fb0bc06addd9c0553d7fe94ea852",
+      "REVIEW.md": "01544f0a94e834c437af4647cb7a1fe91802f3dda6866e212e8b623be84722df",
+      "WORKER_DONE.md": "44d5d754a6790bb68a7a9e74148a58a779440cd1728bcc31e019b2a7336fa58b",
+      "baseline.json": "69a78b3b701ba82ff2644f8bbd790c716d617d0193d029580be765262ca45ef5",
+      "bls_watch.py": "56ee329f41ee692e480d7c2bf5a1046fe74cc35abe5d55a575424906ea6f4c43",
+      "candidate_ledger.json": "f865033012f140fb1a2e93d848cf2a1a9d9756d3c68a288b7f1fb0a6c2940c72",
+      "manifest.json": "25b51edb4a59ec4db015d4c92c99b5da51ded4cd43ff142b9426cf06e43e02f0",
+      "preregistration.json": "3856041262d371380395b8d30516fb7d53edf5ec5f10206983480389134c1985",
+      "schedule.json": "0d320c3a8585b2e0c7aa3f816b06aba91e27da95167f60fd1c4abb3434ebdad2",
+      "test_w13_bls.py": "113e6c8331701fb988b1bad139ddbf34c8c31c31333fe48ace4fcbab0637c95c"
+    },
+    "integration_fixes": {}
+  },
+  "06_public_data_viability": {
+    "commit": "d9296cc384cd7588d748644eb40b82a06cc1c477",
+    "tree": "4a78e4c6941b5d4e418c3b6bc7dbf82c8af07d7a",
+    "files": {
+      "README.md": "3a21f22663b6723d041343f351bd0b303a455f50007e57e9ca2e9d959101d098",
+      "REVIEW.md": "837b13292367e415a8fa8a2ceca2cf8c64ae21691f4bb0dbdc479be67cfd3c53",
+      "WORKER_DONE.md": "4719611e932e127e47c0d78bc962c7a95c94a39ce1d7348e302cdd99abfd4653",
+      "aggregate_check.json": "2d73ec1ff0b836cfb100fccba603a7efbaa0ea9a94c660f8631ef8f354b1d0f2",
+      "aggregate_preregistration.json": "149050f46625c3c5e92ca49576dc9a009dbfd94827ce99880898c95ace516f45",
+      "aggregate_probe.py": "b474136436241e602eb4a98273a7095fd87449093d4eb4556e8b6a717a1aa31a",
+      "auctions.json": "8f555cd259ecb3f7391c0cdddb1e46362d4083c9c5219bb2341abe1454ecf899",
+      "candidate_ledger.json": "bc98632f8c2e586842c439a2d3d6c8f5a72bd1252c08e885eb120741294f3c92",
+      "evidence.json": "d01cfcd49a8a62f7cf00f46ac06f314b303e0ff632e50f881225310be4eebab2",
+      "first_probe.json": "a18cf0aa14e78d46231b3974e5bacbf836edf8e62fb416c3d05d16cc690a618b",
+      "manifest.json": "05b360b6c66e7c604cbdfde5787267607148de9d26e4d9ef69ab69d025d4119b",
+      "preregistration.json": "29b5cc9f5f30fd358111fc1c5d52b2e487e48125d3c589130df95f0fbbf75c35",
+      "sources.json": "6a33b467bd913895e026b3d2373fc4aa04a114e79cc63d5753e2370d1af0f0b0",
+      "test_viability13.py": "0f2fe1e3b5b7d932dc979577f12ae7623f1d2d1ef73060df1aaf300dce0fe6ad",
+      "treasury_probe.py": "aaf1f3a50549e7ce843ca1cde70266f6ba0269b82abe952cc8075c581d166130",
+      "viability13.py": "7a471aaa4956efbaff3c40dcbb9fbb42d71a4274fba7b74e19158edf03eabff6"
+    },
+    "integration_fixes": {}
+  },
+  "07_cn_public_factor_data": {
+    "commit": "c6d2df90ac68994cb86f7c48eae0642d0a11526e",
+    "tree": "c1240f943e6717c955047219fb9df0fd3d9e945f",
+    "files": {
+      "README.md": "0c98657b94cfae195892b3576020dabd4a6296004c1341ef9cfc4bdd2706a89d",
+      "REVIEW.md": "9b353684ae5e3918b461dd11a2235cff1e015dfa1e03471bd37e3907d909dea7",
+      "WORKER_DONE.md": "2178edbf657f805066d2c0785918988e5ddcc06a98a773592ac96f682d58a051",
+      "candidate_ledger.json": "dfc33b27e3bb7b80e6f50485fdc0538497005f2e2c88774a3c390f83e2e3170d",
+      "design.json": "e03d0de904f275d52da88379aced4e969eefd973e5e4ce86e0674b848eef9ae3",
+      "gate13.py": "bf0f8da7368c9fa4a41d7fc2313febaf5ad91359766f43136c313962cc6d6ba3",
+      "manifest.json": "b4d4c2519272453765b4209fcb9ec41625b5ba74b091b1f08eafa278f8ac9aa1",
+      "notice13.py": "9d274d70bd16ab32164e4ee54782d3e8f0fe9195256f334f107e8e51e5fece10",
+      "observations.json": "7e4d7e3b4ef517405e8f36e0c6f37a249cecb47322fbcfa8dc955b5290031d26",
+      "preregistration.json": "30b81e0d939792420c86222c0a89221d0de2f18052b10019dcc04bfcf86f5157",
+      "registry.json": "ee7ba5388d1d050a1e53676275b4215cec9b5631f687aad741ae015642e7c1e0",
+      "result.json": "11948710b1cc4faf98393351a9c1cab8d67d154a2004dd0d3e73db8e71f66905",
+      "sensitivity13.py": "13874b0122f77945b664eeb625ac646e6016c34e32f256cdab2e92a8ed035268",
+      "test_cn13.py": "9f9d39ddf3c1a3052b3b28d3ebb132f9044974f69ddff4926828b5bbe4bbbae2"
+    },
+    "integration_fixes": {}
+  }
+}

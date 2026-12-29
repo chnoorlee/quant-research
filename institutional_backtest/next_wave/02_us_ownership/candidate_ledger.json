@@ -1,0 +1,17 @@
+{
+  "nonbaseline_trials": 1,
+  "historical_survivors": 0,
+  "alpha_found": false,
+  "candidates": [
+    {
+      "id": "W9_02_form4_retention_v1",
+      "status": "historical_exploratory",
+      "decision": "INSUFFICIENT",
+      "research_only": true,
+      "reason": "6 issuers below 30 required",
+      "results": "results.json",
+      "excess_10": 0.04794319281349603,
+      "baseline_excess_10": 0.012807615062274704
+    }
+  ]
+}

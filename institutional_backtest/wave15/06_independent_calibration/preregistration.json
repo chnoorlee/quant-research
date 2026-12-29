@@ -1,0 +1,27 @@
+{
+ "id":"W15_06_INDEPENDENT_SYNTHETIC",
+ "frozen_host_utc":"2026-12-29T06:19:21Z",
+ "base":"0aeeb5e052ea8056f310078124a14fa7c8a38180",
+ "tree":"ed38e0edd279a8c515899cde93acf59276fac081",
+ "scope":"Pure synthetic challenge. No economic data, labels or trial; no other Wave 15 team results used. Prior 61, denominator 69, unchanged.",
+ "alpha":"strict below 1/1380, inherited diagnostic only",
+ "methods":["HAC6 normal intercept Bartlett no df correction","iid one-sided Student t (df n-1)","exact one-sided binomial count of positive signs using inclusive tail","fixed conditional symmetry e-process at lambda=0.5, reject when log product > log(1380)"],
+ "lengths":[[80,56,56],[160,112,112]],
+ "models_in_order":[
+  "iid standardized Gaussian",
+  "iid t3 divided by sqrt(3)",
+  "stationary Gaussian AR(1) phi=0.65 continued across segments",
+  "conditional heteroskedastic X_t=Z_t times (sqrt(1.9) if independent Gaussian Z_{t-1}<0 else sqrt(0.1)), continuous across segments with fresh initial lag",
+  "cross-segment Gaussian common prefix shock weight sqrt(.8), independent idiosyncratic weight sqrt(.2); iid marginally per segment",
+  "Gaussian shared path-level intercept loading .5, iid weight sqrt(.75), including across segments",
+  "iid skew: +.3 with probability .98 else -14.7, add iid uniform [-.001,.001], mean exactly zero",
+  "iid centered reverse skew: negative of the preceding law on a fresh random stream"
+ ],
+ "seeds":"NumPy PCG64 SeedSequence([15062026,stage,length_index,model_index]), zero based in listed order, batch 1024. No seed reuse between stages or designs.",
+ "stages":[{"stage":0,"N":32768,"purpose":"verification"},{"stage":1,"N":65536,"purpose":"locked independent replication"}],
+ "events":["three marginal zero means individually","all-zero simultaneous rejection","three rotations one zero, other two shifted +4","all shifted +0.6 simultaneous rejection (power)"],
+ "inference":"Fixed samples only. Common draws across tests and translations. For each stage, model, length, method and event including power, simultaneous upper and lower exact Clopper-Pearson bounds, 0.05/(2*2*8*2*4*8) per tail. 1024 intervals total. No pooling. U < 1/1380 required on every null cell including both stages for cross-DGP clearance. L >= 1/1380 is a counterexample at simultaneous confidence, otherwise unresolved unless upper passes. Never revive old tests.",
+ "controls":"Compare iid HAC to Wave14 finite-sample 80/56 references; Student t nominal; analytic sign size; e-process conditional symmetry bound. Compute exact discrete resolution, effective sample sizes under declared covariance, and bounded rare negative shock counterexample. Power has no approval role.",
+ "stopping":"Retain every failure or precision shortfall. No tuning, no real data, no live authorization.",
+ "new_trials":0
+}

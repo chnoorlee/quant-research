@@ -1,0 +1,74 @@
+{
+  "scope": "planning only, no return observations",
+  "as_of": "2026-12-29T05:20:40Z",
+  "quarters": [
+    {
+      "start": "2026-04-01",
+      "end": "2026-06-30",
+      "potential_days": 91,
+      "block": 20,
+      "upper_bound": 4
+    },
+    {
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "potential_days": 92,
+      "block": 20,
+      "upper_bound": 4
+    }
+  ],
+  "calendar_ceiling": {
+    "start": "2026-07-01",
+    "end": "2026-12-15",
+    "potential_days": 168,
+    "block": 10,
+    "upper_bound": 16
+  },
+  "weekday_ceiling": {
+    "start": "2026-07-01",
+    "end": "2026-12-15",
+    "potential_days": 120,
+    "block": 10,
+    "upper_bound": 12
+  },
+  "tests": [
+    {
+      "id": "w12_sec_10k_filing_delay_change_v1",
+      "unit": "annual cohorts",
+      "maximum": 2,
+      "minimum": 20,
+      "impossible_in_pilot": true
+    },
+    {
+      "id": "W12_02_plan_flag",
+      "unit": "20-session blocks per quarter",
+      "maximum": 4,
+      "minimum": 24,
+      "impossible_in_pilot": true
+    },
+    {
+      "id": "W12_02_director_alignment",
+      "unit": "20-session blocks per quarter",
+      "maximum": 4,
+      "minimum": 24,
+      "impossible_in_pilot": true
+    },
+    {
+      "id": "W12_03_utility_obligations_203_v1",
+      "unit": "disjoint 10-session label intervals",
+      "maximum": 16,
+      "minimum": 20,
+      "impossible_in_pilot": true
+    }
+  ],
+  "planning_only": {
+    "family": 59,
+    "strict_raw_p_below": "1/1180",
+    "min_plus_one_resamples": 1180,
+    "min_all_positive_blocks": 11,
+    "illustrative_independent_blocks": 398,
+    "positive_required": 231,
+    "null_tail": 0.0007783758657709777,
+    "power_at_60pct": 0.8023799102454549
+  }
+}

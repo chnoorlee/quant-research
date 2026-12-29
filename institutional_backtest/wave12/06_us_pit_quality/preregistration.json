@@ -1,0 +1,12 @@
+{
+ "registered_host_utc":"2026-12-29T05:16:42Z",
+ "id":"w12_06_governance_v1",
+ "base":"d87eaacd4f7224772445cd034a3834f4c454995f",
+ "prior":50, "nonbaseline_trials":0, "candidate_ids":[],
+ "inputs":"Frozen acceptance contract, original 42 and Wave 9-11 registries, sibling public research preregistration files only as available. Public policy and data-description pages for SEC, FINRA, EIA and mainland exchanges. No market returns, licensed data or metered calls.",
+ "scope":"Audit US and CN separately for access, use rights, versions, public release, receipt, identifier and exit history, actual execution. No trading, return tests, resampling or holdout selection.",
+ "gates":"Documentary availability alone insufficient. Fail closed for missing fields. Review frozen primary signed prediction, timing, cost, baseline, independent units, stopping, falsification, repeated sample and mechanism. One primary endpoint per registered variant.",
+ "multiplicity":"BH q=0.05 within whole declared batch; Bonferroni 0.05/(50+all subsequent trials), unavailable tests retained with internal p=1. Additional prospective-only spending cap 0.05/[n(n+1)] for global index n>50. No retroactive significance.",
+ "freeze":"External hash anchor and exact prior ledger, canonical identities and mechanism, lock before first observation, no overlapping reused security sessions or labels, embargo at least one full verified session, no interim p-values, no synthetic verified days. Costs pinned by strategy-specific hash, no cost optimization.",
+ "outcome":"Evidence review and reproducible negative controls only. Zero capital regardless of statistics."
+}

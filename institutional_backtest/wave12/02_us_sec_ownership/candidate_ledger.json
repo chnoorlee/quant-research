@@ -1,0 +1,53 @@
+{
+  "alpha_found": false,
+  "candidates": [
+    {
+      "decision": "DATA_BLOCKED",
+      "historical_survivor": false,
+      "id": "W12_02_plan_flag",
+      "independent_q3_by_classified_issuer": 63,
+      "performance": null,
+      "reasons": [
+        "PUBLIC_DISSEMINATION_UNVERIFIED",
+        "PIT_ELIGIBILITY_UNVERIFIED",
+        "Q3_BOUNDARY_INCOMPLETE",
+        "ENTRY_SESSIONS_UNVERIFIED",
+        "INSUFFICIENT_20_SESSION_BLOCKS",
+        "PERMITTED_PRICE_CHAIN_MISSING",
+        "EXECUTION_AND_DELISTINGS_UNVERIFIED",
+        "SALE_PLAN_LINK_UNVERIFIED",
+        "Q3_flagged_BELOW_100"
+      ],
+      "research_only": true,
+      "results": "results.json",
+      "status": "DATA_BLOCKED"
+    },
+    {
+      "decision": "DATA_BLOCKED",
+      "historical_survivor": false,
+      "id": "W12_02_director_alignment",
+      "independent_q3_by_classified_issuer": 65,
+      "performance": null,
+      "reasons": [
+        "PUBLIC_DISSEMINATION_UNVERIFIED",
+        "PIT_ELIGIBILITY_UNVERIFIED",
+        "Q3_BOUNDARY_INCOMPLETE",
+        "ENTRY_SESSIONS_UNVERIFIED",
+        "INSUFFICIENT_20_SESSION_BLOCKS",
+        "PERMITTED_PRICE_CHAIN_MISSING",
+        "EXECUTION_AND_DELISTINGS_UNVERIFIED",
+        "DIRECTOR_APPOINTMENT_UNVERIFIED",
+        "Q3_flagged_BELOW_100"
+      ],
+      "research_only": true,
+      "results": "results.json",
+      "status": "DATA_BLOCKED"
+    }
+  ],
+  "capital": 0,
+  "historical_survivors": 0,
+  "new": 2,
+  "nonbaseline_trials": 2,
+  "prior": 50,
+  "verified_prospective_days": 0
+}

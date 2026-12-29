@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {
+      "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20231226_5733939.shtml",
+      "retrieved_utc": "2026-12-29T02:04:46.737952+00:00",
+      "sha256": "168656590f8d3ada12dfbf117cd318b05effacfc951520128f55cdd65e8c6f41",
+      "bytes": 28896
+    },
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600519,day,2024-01-02,2024-01-04,3,",
+      "retrieved_utc": "2026-12-29T02:04:49.355460+00:00",
+      "sha256": "af14aa3cb243ee9e9ac79c41a34fa8e24ef0720bf2dffc6741d3b30c4684b844",
+      "bytes": 1823
+    },
+    {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600519,day,2024-01-02,2024-01-04,3,qfq",
+      "retrieved_utc": "2026-12-29T02:04:52.013604+00:00",
+      "sha256": "d8e0c2a463e0ac43c342e75a6ffe602a01cb3a6fae987283688104d551a24e6b",
+      "bytes": 1860
+    }
+  ],
+  "symbol": "600519.XSHG",
+  "sessions": 3,
+  "differing_opens": 3,
+  "research_only": true,
+  "pit": false,
+  "outcomes_by_slippage_bp": {
+    "0": [
+      "unknown_status_or_action",
+      "unknown_status_or_action"
+    ],
+    "10": [
+      "unknown_status_or_action",
+      "unknown_status_or_action"
+    ],
+    "25": [
+      "unknown_status_or_action",
+      "unknown_status_or_action"
+    ],
+    "50": [
+      "unknown_status_or_action",
+      "unknown_status_or_action"
+    ]
+  }
+}

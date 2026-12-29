@@ -1,0 +1,63 @@
+{
+  "prior": {
+    "events": 84,
+    "same_name_overlaps": 0,
+    "unmatched": 0,
+    "dates": 81,
+    "controls": 379,
+    "subsequent_peer_signals": 82,
+    "overlap_pairs": 37,
+    "components": 49,
+    "identical_inputs": 7,
+    "duplicates": 0,
+    "same_matching": true
+  },
+  "missing": {},
+  "status": "rejected",
+  "alpha_found": false,
+  "coverage": {
+    "events": 28,
+    "same_name_overlaps": 0,
+    "unmatched": 0,
+    "dates": 24,
+    "controls": 66,
+    "subsequent_peer_signals": 16,
+    "overlap_pairs": 28,
+    "components": 7
+  },
+  "market": {
+    "data_cache": {
+      "downloaded": "2026-08-08T06:55:03.766222+00:00",
+      "open": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+      "volume": "ab5c48548c4cf5f49c8b942fcd49b5f7f45e9a735fa665456fc2401d77ab50d3"
+    },
+    "sector_data_cache": {
+      "downloaded": "2026-08-08T09:44:10.766620+00:00",
+      "open": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+      "volume": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b"
+    }
+  },
+  "gross": {
+    "event": 0.0005938271125817222,
+    "peer": 0.00517618231241838,
+    "sector": 0.00011759073854949083,
+    "SPY": 0.006831602635978928
+  },
+  "net_bp": {
+    "0": -45.82355199836659,
+    "5": -55.82355199836659,
+    "10": -65.82355199836658,
+    "25": -95.82355199836658,
+    "50": -145.82355199836658
+  },
+  "hac": {
+    "se": 0.004386099597537156,
+    "ci95": [
+      -0.015179110411009484,
+      0.002014400011336166
+    ],
+    "p": 0.9332874113580623,
+    "bh": 0.9332874113580623,
+    "bonf49": 1
+  }
+}

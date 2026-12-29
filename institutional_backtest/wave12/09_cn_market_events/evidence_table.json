@@ -1,0 +1,19 @@
+{
+  "kind":"public_document_linkage_only",
+  "issuer":"603337",
+  "plan_id":"2024-078",
+  "first_filing_id":"2024-085",
+  "later_result_id":"2025-009",
+  "issuer_purchase_date":"2024-12-12",
+  "first_pdf_directory_date":"2024-12-13",
+  "later_document_disclosure_date_mentions":["2024-12-12","2024-12-13"],
+  "public_timestamp_verified":null,
+  "original_capture_timestamp_verified":null,
+  "historical_calendar_and_membership_verified":false,
+  "continuous_execution_timestamp_verified":false,
+  "independent_auction_receipts":null,
+  "corporate_action_and_terminal_ledger":null,
+  "license_for_model_replay":null,
+  "research_decision":"reject_path_no_timing",
+  "returns":null
+}

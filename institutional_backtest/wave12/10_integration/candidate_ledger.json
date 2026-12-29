@@ -1,0 +1,12 @@
+{
+  "role": "10_integration",
+  "scope": "director controls only, peer registrations reported separately in registry.json",
+  "prior": 50,
+  "new": 0,
+  "candidates": [],
+  "historical_survivors": 0,
+  "verified_prospective_days": 0,
+  "capital": 0,
+  "alpha_found": false,
+  "status": "research_only"
+}

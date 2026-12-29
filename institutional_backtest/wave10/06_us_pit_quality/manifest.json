@@ -1,0 +1,38 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "tree": "56e99603b25e1aa498c68df900b46d62f8b560c5",
+  "utc_host": "2026-12-29T02:31:14.290109+00:00",
+  "commands": [
+    "python -B audit06.py",
+    "python -B audit06.py --require-admission",
+    "python -B -m unittest -v test_gate06"
+  ],
+  "expected_exit": [
+    0,
+    2,
+    0
+  ],
+  "tests": "10 passed",
+  "inputs": "evidence.json inputs (54 SHA256), panels downloaded timestamps",
+  "generated": [
+    "evidence.json",
+    "sec_notice.json",
+    "candidate_ledger.json"
+  ],
+  "license": "local yfinance derivatives only, public SEC filing metadata only, no raw redistribution",
+  "sources": [
+    "https://github.com/chnoorlee/quant-research",
+    "https://www.sec.gov/Archives/edgar/data/1418091/000087666122000890/0000876661-22-000890-index.htm"
+  ],
+  "sha256": {
+    "README.md": "9ac434b38cf434be3157e55107c67dcd773925859d94411c3911293bdbe0ac0f",
+    "REVIEW.md": "a5b3a970c3d154111d578f556ac0c6ddeb34be60b6de5af46c802e388838517a",
+    "audit06.py": "dee49f6b461786008444a693b9996d82477afffc87301970be07d5e229233351",
+    "candidate_ledger.json": "e1a0e2daf32dabe111211a0f21897d97c2a5f511c9b9b37981aae4f2b3d8614e",
+    "evidence.json": "7866c603914ec20342c1edfc5a307c24a4e932c500e4d639a9e75af86359def0",
+    "gate06.py": "2759131c74d146967be12ec41131776ecb5993f6833459d298074c1f94b94350",
+    "preregistration.json": "247b684c999796e59d040b0192053586c4860d98e3adbecd4c2dfefb0aaa31be",
+    "sec_notice.json": "7461a2e81616f4a9a7685824f843f2801694d6d271db298370bee6d870c7dbab",
+    "test_gate06.py": "18c01d0aa5484037865c7aadf7a70f708f86b75f924a93223f9997c8be430883"
+  }
+}

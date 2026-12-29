@@ -1,0 +1,14 @@
+{
+ "candidate":"W16_OSAP_SOURCE_DIVERSIFICATION",
+ "evidence":"wave13/06_public_data_viability/",
+ "pins":{
+ "aggregate_probe.py":"b474136436241e602eb4a98273a7095fd87449093d4eb4556e8b6a717a1aa31a",
+ "aggregate_preregistration.json":"149050f46625c3c5e92ca49576dc9a009dbfd94827ce99880898c95ace516f45",
+ "aggregate_check.json":"2d73ec1ff0b836cfb100fccba603a7efbaa0ea9a94c660f8631ef8f354b1d0f2"
+ },
+ "reason":"STOP_PRIOR_FULL_MACHINE_QC",
+ "distinction":"Full input decode and per-column finiteness checks by Wave13. Only quality statistics released there. Not evidence of previous performance selection. No qualifying machine-unread cells certified.",
+ "decision":"Terminal block before any Wave16 return access, regardless of structural result. Scope limited to the registered aggregate object.",
+ "return_access":false,
+ "alpha_found":false
+}

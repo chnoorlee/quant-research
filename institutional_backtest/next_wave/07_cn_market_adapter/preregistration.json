@@ -1,0 +1,11 @@
+{
+ "registered_utc_host":"2026-12-29T02:02:39Z",
+ "id":"CN07_EXEC_V1",
+ "kind":"infrastructure diagnostic only",
+ "alpha_candidates":[], "experiment_count":1,
+ "mechanism":"Settlement lock and price constraints remove infeasible liquidity. Seller stamp duty creates asymmetric costs.",
+ "sample":"600519 XSHG, 2024-01-02 through 04, exploratory only. No selection or holdout.",
+ "formula":"1000000 CNY initial. Buy 100 at second session open following first close, sell 100 at third open following second close. Compare cash baseline. No data signal or publication lag assumed. Aggregate fills/rejections, no inference.",
+ "costs":"inclusive commission assumption 3bp min 5, transfer 0.1bp, stamp 5bp sell, extra slippage 0/10/25/50bp",
+ "veto":"Unknown calendar, missing raw opens, limits, halt, status or corporate action evidence block strict round trip. If incomplete, demonstrate rejection on real available fields and exercise mechanics separately with labeled fixtures. No PIT or delist history implies research only."
+}

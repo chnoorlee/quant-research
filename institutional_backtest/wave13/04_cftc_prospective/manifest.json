@@ -1,0 +1,26 @@
+{
+  "base": "f6a72cc1b28d6fe287c8e4b3783fdb2cc44ef420",
+  "base_tree": "69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+  "commands": [
+    "python3 -B -m unittest -v test_observe13",
+    "python3 -B observe13.py --plan",
+    "python3 -B observe13.py --replay-initial",
+    "python3 -B observe13.py --observe 1 (pre-window only, silent)"
+  ],
+  "freeze": "0d997775a8d5716fb36f77b3389ce3ba6d0d7c93",
+  "license": "CFTC public federal information only, no raw distribution or recurring service",
+  "public_base": "98580defc813d58cf061dcdf1fd127f049ef0f0a",
+  "sha256": {
+    ".gitignore": "0090a854cd9b906751909c1f21e1454e3de0f601a7f300f05246ef49dca5a770",
+    "README.md": "ca1d6f88d405e5ba29879cf69d43db459801fd0b62bdc1956316d47e310ed1cf",
+    "REVIEW.md": "0c920a6e64a53add88f9658b6d2edc1ca6b9eceea4fd73b0c140ed84b8e5e0b4",
+    "candidate_ledger.json": "6a5d4345aa15b5b609587e86066c76614ded4dff92931e9dc736d45fa25cac39",
+    "check_times.json": "830fecaf650ffed7f2949a5bb811f794a8989b5f1b462dc25610c1ae5394a280",
+    "initial.json": "33c59e805d762327c274653529ae29c6b1a7bb331e25d9244b69aec232dfd9e6",
+    "observe13.py": "15ba849b28156708757f331162535da7cd7536045cbb5e251bbf27b037c30152",
+    "preregistration.json": "013cfaf0cef2aced97d0d8039b2ab88d259ee2df5de373c8921059731a85b3b3",
+    "test_observe13.py": "e7c3b4378d3d0aecbc2d644001750d5597f2acff9283c12e70454661a0550c4d"
+  },
+  "sources": "initial.json",
+  "tests": "11 original plus 1 exclusive deadline control"
+}

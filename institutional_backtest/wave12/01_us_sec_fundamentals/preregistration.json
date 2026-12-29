@@ -1,0 +1,13 @@
+{
+ "candidate_id":"w12_sec_10k_filing_delay_change_v1",
+ "registered_utc":"2026-12-29 05:17:13 UTC",
+ "count":1,"prior_global":50,
+ "mechanism":"A slower annual close relative to the same issuer's prior cycle may reflect internal control friction or adverse news. Shorter filing delay predicts stronger subsequent relative returns. No sign flip or tuning.",
+ "formula":"calendar days from June 30 fiscal period end to max(filed date, UTC acceptance date), prior year minus current. Higher better. Unique original FY 10-K per CIK for both observations, no 10-K/A visible for either matched period. No substitution of later comparative values.",
+ "scope":"SEC Financial Statement Data Sets 2016Q3,2017Q3,2021Q3,2022Q3. Current cohorts 2017 and 2022 Q3 original FY 10-K June 30 end, exclude 30 fixed Wave10 CIKs. Different quarter files from Wave10, partial issuer overlap possible. Audit full-index master.idx current Q3 and next Q4 for completeness and 25/25-NSE flags if available. Static open files only. No licensed inputs.",
+ "timing":"Close of first NYSE session in October, require filing and UTC acceptance strictly before signal date. Actual archived original publication chain, subsequent amendments through signal and timestamped security links required for performance. End-of-September historical data proxy only.",
+ "coverage":"Each current cohort >=100 eligible and >=80% of in-scope current filers paired; independently reconcile original accessions, 100% point-in-time ordinary US listing links, halt and action audit, genuine exits including delisting proceeds, independent vendor replay. Missing evidence blocks returns.",
+ "portfolio":"Long equal-weight highest ceil(N/5), ties ascending permanent security ID, vs eligible equal. Next executable session open to 63 sessions later at open, reject unexplained missing fills or exits. One-way full traded notional 0/10 (5 commission+5 slip)/25/50 bps plus impact. No shorts.",
+ "decision":"Feasibility only in this iteration. Future efficacy requires >=20 independent annual clusters, chronological 60/20/20 development/veto/veto, positive mean annual Spearman IC and 10bp excess each split. Null nonpositive CAPM alpha, annual block inference, one-sided 5% BH within wave and Bonferroni all attempts >=51, immutable original contract and >=252 untouched sessions. No reuse as untouched history.",
+ "fallback":"When index not obtainable, report internal denominator only. No return estimates on incomplete evidence."
+}

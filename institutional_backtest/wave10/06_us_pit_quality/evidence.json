@@ -1,0 +1,194 @@
+{
+  "admitted_panels": 0,
+  "capital": 0,
+  "errors": {},
+  "inputs": {
+    "alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+    "data_cache/benchmark.parquet": "3ce2ca00ba98909d1fd52446c058fa35d14bfea9a18a50e7ebf93abf19804274",
+    "data_cache/close.parquet": "9556156b8e2c046f8a3891f922127a1dd19b005f4aab2b67470d3c39014e2115",
+    "data_cache/high.parquet": "0993682620704e8ad6ca166d41a1aa3b5b30c6b348562f216bdd45865a5a6922",
+    "data_cache/low.parquet": "354c4af0fd1c0a8a22eb369d0918111cc99dbebdc10d45cebe15b17f1de268d0",
+    "data_cache/manifest.json": "7cbc25c84a61dbdd066344ef1ff9241c50e0a92d57bf5a68b25d16be6b53578c",
+    "data_cache/open.parquet": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+    "data_cache/volume.parquet": "ab5c48548c4cf5f49c8b942fcd49b5f7f45e9a735fa665456fc2401d77ab50d3",
+    "etf_data_cache/benchmark.parquet": "273597f7fddd6c5d06450089cc5035ccdbc2c354f5dd3cbec7c21b08e41a0591",
+    "etf_data_cache/close.parquet": "0fcc9cf4f8f5aa2a5a3e80371a6237f35df470032a8fde836919f322005191de",
+    "etf_data_cache/high.parquet": "40df611389721c753d0dc63fedb50873465de751e639002db299468dd234143c",
+    "etf_data_cache/low.parquet": "cedeaf84bb9c0c8910bdd01610410b00675f02a906f14d866cf993b2b17b2ab3",
+    "etf_data_cache/manifest.json": "41cda74624239478d6cba732dd2459e33c624fa9384d190ecea6c34524433891",
+    "etf_data_cache/open.parquet": "7ecf43e0b6f387bb41f2077c424465c320f7470236b09a1cda1ac03d6c314c54",
+    "etf_data_cache/volume.parquet": "ba9fa73e4b4d3f55b51462892ed0818db68efa973c18d9dd59c3c62e1e6af2e4",
+    "macro_market_cache/benchmark.parquet": "419a3e9c315710c626ea66ea737157ed4ebec43130dc31849e92fddcab5a3ed0",
+    "macro_market_cache/close.parquet": "75b4acb8c8546dcc782deed89f71f5987ccfdb4e9c45d9146dbf0de985d2b14f",
+    "macro_market_cache/high.parquet": "a090bde6bed62febdf5a5dfd76aaeec19f79861f56f2daf5ec248d76c9faad18",
+    "macro_market_cache/low.parquet": "2d31a517119420c816ed4577c563cfc48f6b356fdf6690ff40c0e5209f922760",
+    "macro_market_cache/manifest.json": "b668c2f777c50b386b3cb66b7c451569ca12a071cf712f1ae87b2cec96603344",
+    "macro_market_cache/open.parquet": "7d78350d7acb756d7eb0b3e556723346d73ac6d7b198b899c695885e04f5f230",
+    "macro_market_cache/volume.parquet": "11dac20c0d300361d26cc9a7c1405639f09d0a8dc12a08e2f12decf1b8d33d97",
+    "next_wave/integration/ledger.json": "e1b82822b2f77da0447323d541ee655741b0c01a295b88f908e8bd67cfa2d335",
+    "positioning_market_cache/benchmark.parquet": "3be3c36820933bac95fd2aa7cdc88a4aec49d6735eb98dc56a5c55da2daca53f",
+    "positioning_market_cache/close.parquet": "eae3e04261fa3fc201220ec2d6369b5f79ca9c2604e37a82eaf13c225a751641",
+    "positioning_market_cache/high.parquet": "b571c20cbb99d712bb0da6693c1b92153daaed48f18f1a06f776a9fa0c75465c",
+    "positioning_market_cache/low.parquet": "801c60918487d60a9529edfefb7b0d8d3ad22d890d3796f8135c8657dcbca825",
+    "positioning_market_cache/manifest.json": "8605f255749ac9da2bba082b0020ccc6d0be0fc306980e5510998495d3d9170a",
+    "positioning_market_cache/open.parquet": "f5c11ad5d0831aa7e968520d7ddc80b978e011fa9b0925f2e9a81d8a1f2900a1",
+    "positioning_market_cache/volume.parquet": "c4dbb441fcc1eb37b5d5367826119986896017b08f656010e951275292f76882",
+    "results/paper_trade/artifact_manifest.json": "94746a5804276d5709b9effc1dfea9139121c6ccd8c4f2fde12ecab6c8b3c728",
+    "results/paper_trade/next_session_targets.csv": "611554d5ecfa1f9c2169962ecf1da9bce71130e607ce0d87494e9a47912926f5",
+    "results/paper_trade/paper_snapshot.json": "f03c60671051b5a60c62438d6a5127b1bb3df302daec87dba4c2243e0b3681d6",
+    "sector_data_cache/benchmark.parquet": "7f55b18768c4d7f87c1e0a4168cb05387d2ed88e07d8879ea3f5f27107fd056e",
+    "sector_data_cache/close.parquet": "bbc3e5916f86cb8f96ac8d008133ca81e3a3687b58e77e78e5991659519bb960",
+    "sector_data_cache/high.parquet": "0f7097bbf3bd9e3e8b5ed41b5f8fd3a3afe2e81161f664c3b65a09aa140cc536",
+    "sector_data_cache/low.parquet": "45d36ae0a8dd0301c5b9c68f4887dbb072b6f13e523c6bdf19367477dbb48cf8",
+    "sector_data_cache/manifest.json": "862c6fc81d7fdd9ac49e657c212059a25a367f43cc1b8b5ae162e557ed14b9ce",
+    "sector_data_cache/open.parquet": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+    "sector_data_cache/volume.parquet": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b",
+    "tailrisk_market_cache/benchmark.parquet": "0476545c9b206fbeb32203b6c3d84050df6fd7e8c346297bb5a8383d38404312",
+    "tailrisk_market_cache/close.parquet": "59de1768fc78108b151e962e6302110eaf4996f202213ef81a23ef9b963edb5f",
+    "tailrisk_market_cache/high.parquet": "30639eaaa1bd0193cc6c1ff50fe45e5f9003209628adf29420e87231facfcfd5",
+    "tailrisk_market_cache/low.parquet": "f6bc81c893277da26464b4477c80d59291fe2cff3caf47d1acb7de4182b2bcdb",
+    "tailrisk_market_cache/manifest.json": "d5aaeea83021a229cc42613d403f5a08993cccbdb85e0dcf98beeda027b5f86e",
+    "tailrisk_market_cache/open.parquet": "07fa602de9893e5604cebbdbaa1aed0146d4a5f7805e5c0824fcedae4f697e24",
+    "tailrisk_market_cache/volume.parquet": "8df3d7ca297f521d0e488b6b9d3f5e174732eeec324892226733f0a6aa369b07",
+    "volatility_market_cache/benchmark.parquet": "c542fce1d4d5a016d9347720ec34ba5ca90bdfab18053437176bdf86aa5ff3ef",
+    "volatility_market_cache/close.parquet": "a9c8fb633fa27a413825f46b1f417f7a2e706df0b77ec8d7e6c8ca48f11389db",
+    "volatility_market_cache/high.parquet": "9bdee1ed37067f5811351d46263690be620fb318adc437edb5293c80bd8bbe9b",
+    "volatility_market_cache/low.parquet": "c30427e272e79a4e321356ba02019feaad87da6c5d1652ea8b9f74dd42b41ef9",
+    "volatility_market_cache/manifest.json": "510401dc36cbcb022d6aeadff65cf569f552ee64d814f59eb566c720e29d4773",
+    "volatility_market_cache/open.parquet": "e7e68fb850aa30e19a59637e218bb44e6defc3d81a38e5afea94f35e0a424166",
+    "volatility_market_cache/volume.parquet": "8df3d7ca297f521d0e488b6b9d3f5e174732eeec324892226733f0a6aa369b07"
+  },
+  "legacy_paper": {
+    "blockers": [
+      "historical_snapshot",
+      "no_external_daily_chain"
+    ],
+    "created_at_utc": "2026-08-08T09:29:20.118490+00:00",
+    "exchange_calendar_validated": false,
+    "status": "SNAPSHOT_ONLY_NO_ORDERS_SENT"
+  },
+  "panels": {
+    "data_cache": {
+      "bars": 3420,
+      "blockers": [
+        "normalized_only",
+        "no_PIT_master",
+        "no_exit_returns",
+        "no_action_vintages",
+        "no_receipt_history",
+        "no_independent_replay",
+        "license_not_verified",
+        "nonpositive_volume"
+      ],
+      "downloaded": "2026-08-08T06:55:03.766222+00:00",
+      "nonpositive": 1,
+      "requested": 30,
+      "retained": 30,
+      "verified": 6
+    },
+    "etf_data_cache": {
+      "bars": 4827,
+      "blockers": [
+        "normalized_only",
+        "no_PIT_master",
+        "no_exit_returns",
+        "no_action_vintages",
+        "no_receipt_history",
+        "no_independent_replay",
+        "license_not_verified"
+      ],
+      "downloaded": "2026-08-08T09:20:02.373372+00:00",
+      "nonpositive": 0,
+      "requested": 12,
+      "retained": 12,
+      "verified": 6
+    },
+    "macro_market_cache": {
+      "bars": 5937,
+      "blockers": [
+        "normalized_only",
+        "no_PIT_master",
+        "no_exit_returns",
+        "no_action_vintages",
+        "no_receipt_history",
+        "no_independent_replay",
+        "license_not_verified"
+      ],
+      "downloaded": "2026-08-08T11:36:21.574462+00:00",
+      "nonpositive": 0,
+      "requested": 2,
+      "retained": 2,
+      "verified": 6
+    },
+    "positioning_market_cache": {
+      "bars": 4174,
+      "blockers": [
+        "normalized_only",
+        "no_PIT_master",
+        "no_exit_returns",
+        "no_action_vintages",
+        "no_receipt_history",
+        "no_independent_replay",
+        "license_not_verified"
+      ],
+      "downloaded": "2026-08-08T10:52:14.575518+00:00",
+      "nonpositive": 0,
+      "requested": 3,
+      "retained": 3,
+      "verified": 6
+    },
+    "sector_data_cache": {
+      "bars": 6045,
+      "blockers": [
+        "normalized_only",
+        "no_PIT_master",
+        "no_exit_returns",
+        "no_action_vintages",
+        "no_receipt_history",
+        "no_independent_replay",
+        "license_not_verified"
+      ],
+      "downloaded": "2026-08-08T09:44:10.766620+00:00",
+      "nonpositive": 0,
+      "requested": 11,
+      "retained": 11,
+      "verified": 6
+    },
+    "tailrisk_market_cache": {
+      "bars": 4930,
+      "blockers": [
+        "normalized_only",
+        "no_PIT_master",
+        "no_exit_returns",
+        "no_action_vintages",
+        "no_receipt_history",
+        "no_independent_replay",
+        "license_not_verified"
+      ],
+      "downloaded": "2026-08-08T11:12:35.408327+00:00",
+      "nonpositive": 0,
+      "requested": 2,
+      "retained": 2,
+      "verified": 6
+    },
+    "volatility_market_cache": {
+      "bars": 4930,
+      "blockers": [
+        "normalized_only",
+        "no_PIT_master",
+        "no_exit_returns",
+        "no_action_vintages",
+        "no_receipt_history",
+        "no_independent_replay",
+        "license_not_verified"
+      ],
+      "downloaded": "2026-08-08T10:13:21.930283+00:00",
+      "nonpositive": 0,
+      "requested": 2,
+      "retained": 2,
+      "verified": 6
+    }
+  },
+  "status": "research_only",
+  "verified_prospective_days": 0
+}

@@ -1,0 +1,29 @@
+{
+  "base": "ad9069ebe5a3a88b49045358521934b78972e187",
+  "prereg": "b27e2179214e8f14aaa08fd5b5a806f8135e53a4",
+  "runtime": "Python 3.12 stdlib",
+  "sources": [
+    "https://library.wku.edu.cn/zh-hans/2022/09/02/71146",
+    "https://library.wku.edu.cn/zh-hans/node/2041",
+    "https://file.csmar.com/group1/M00/AA/99/CuIKV2XAnKiABeLbAB4nDGC5Ano840.pdf#page=51"
+  ],
+  "license": "public references only; synthetic CSV only; no licensed access",
+  "commands": [
+    "python3 -B -m unittest -q",
+    "python3 -B synthetic_demo.py > synthetic_evidence.json",
+    "python3 -B synthetic_demo.py | diff - synthetic_evidence.json"
+  ],
+  "tests": "13 synthetic tests after integration, Python 3.12.16",
+  "sha256": {
+    "README.md": "02b97e0e30981e8ccb4fc4f96657f261090af7b9972a00f2a1265fb5c11d7170",
+    "REVIEW.md": "7b08815919e2af93d701f80379b43c98c78739334a1ece7f75968e77429cbbbe",
+    "WORKER_DONE.md": "c7162ed0dfb3c09fba3361d00fd3f4e30ecb6def2e89fa57a9776dd788d51eda",
+    "candidate_ledger.json": "157ad611ae508417ca35609ce118fe5ae2f43794e15c111d0521fa19fbcb75f1",
+    "cn11.py": "8475fff0811549ba97918ee8490e84a0fd1baea6bb648a9a6459e948b75463fb",
+    "mapping.example.json": "6abc1cfd035e71785212d46df2207ee597d165423834c6b70fed9d10b0e3bc07",
+    "preregistration.json": "6df524a53362ae04f33aba63e497a2252acc36fcfb464f30a65e6f20a8cf0f01",
+    "synthetic_demo.py": "0bfcf135fa1564bb9701d49a58c02b5a84f6ff1d7185bfab9840cbdd8ce6913d",
+    "synthetic_evidence.json": "c86e243c2d217563e54c67aa419a4631576b17c6ed1be492ebe928bd10bca293",
+    "test_cn11_adapter.py": "6f3d1f46d47ad4dcd488c33554d5ce95e4ebbd78e5699af0adf54ec5208ab40c"
+  }
+}

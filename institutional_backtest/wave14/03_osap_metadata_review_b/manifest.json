@@ -1,0 +1,24 @@
+{
+  "role": "03_osap_metadata_review_b",
+  "base_commit": "46b42212ab1fb2aa794cb13cc3eb95b93ecf5487",
+  "public_commit": "1a26ee70f6a7866e1bdbb2c001c1b49b4829854d",
+  "base_tree": "24a045eb68552d09661285623218f1151d17f24c",
+  "mandate_sha256": "502dafae99837a8e1945ff8cc4a6660f600bbc6a81e0d7639908c2467e1c9d1d",
+  "source_details": "metadata.json, bibliography.json, README.md",
+  "tests": "python -B -m unittest -v test_osap_b (7 passed)",
+  "replay": "python -B review_b.py | cmp - decisions.json",
+  "status": "STOP_BEFORE_RETURNS",
+  "new_trials": 0,
+  "eligible": 0,
+  "read_returns": false,
+  "other_reviewer_output_used": false,
+  "sha256": {
+    "README.md": "d9c89026561f312dc81fd912425a597b0d658692898809c1bacfe90fbe753c7d",
+    "bibliography.json": "149ef00c8d84d7b4795d60d413eedaeb83a22713de983084b376ee98a6af4546",
+    "decisions.json": "f4cffcb1b6917c6b82fac3f2cbddf664bb65d5f0e519f213355c2df4c1ec67c2",
+    "metadata.json": "162b83b8c6c192322473505fab2f5321ed53176901b54c3970c1fd204e04e184",
+    "review_b.py": "ae5ac7dbd55f89f7c2dd8b7565bf94cdde41b29a46fafb5601c59197fde820d5",
+    "sources.py": "1a546f77a62459dffce3117e0a2e498d4881dda2c34fc1faadf4246d2acf6b05",
+    "test_osap_b.py": "c9a9863837daae820637a8207e3ea71615ea3a187f34c8375a1fa1cd38f142ff"
+  }
+}

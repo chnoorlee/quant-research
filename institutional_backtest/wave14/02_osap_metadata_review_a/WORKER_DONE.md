@@ -1,0 +1,2 @@
+# Wave 14 reviewer A
+Evidence commit 8416e8199184593198dd9e8e8d5b8993dbd326ac. Include tracked files only from institutional_backtest/wave14/02_osap_metadata_review_a/. Scope in README.md and manifest.json. Independently checked 212 Predictor identifiers, 73 year vetoes and 139 blocked. First 12 paper leads only. No admissions, no strategy registration. Four tests and both offline and HTTP-range metadata replay passed. Stop pending primary dates, author orientation, prior overlap and independent reconciliation.

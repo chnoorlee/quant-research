@@ -1,0 +1,31 @@
+{
+  "base": "ad9069ebe5a3a88b49045358521934b78972e187",
+  "registration": "fc9191b63ae5bc1f9d3e330886888026aa138834",
+  "scope": "Synthetic metadata and public policy references in README.md. No credentials or licensed data.",
+  "commands": [
+    "python3 -I -B run_checks.py",
+    "python3 -I -B local_run.py --synthetic"
+  ],
+  "tests": "17 supervisor cases, 61 total. Real positive directory test skips when temp root has Git ancestor. See REPORT.md for test-only mock scope.",
+  "sha256": {
+    "GUIDE.md": "a63431d9136aa42a96a209632df117e1b589d087f36c341186565e54314345b8",
+    "README.md": "f379ed443bae92ba51f4c61297070c9d57fec0e61ad76babd6be5ad37011bbc8",
+    "REPORT.md": "0fadbb15de4e519c4886b137d0fdfef03e210a0d09ca952016556adcd957f82c",
+    "REVIEW.md": "de700a30bbd0aaab8befea534693e5819f4c0df83573108b7f98bb6e102fb7e4",
+    "WORKER_DONE.md": "ae4db091220cca28f184970994381f530a793f925c94f2b0405496be76c571d7",
+    "candidate_ledger.json": "6cf3895dabc1b21ff6904396bf3377f0d0b63ec3d1636d791e65d3bbf701045c",
+    "local_run.py": "0323c7aede52b4516c2e03b72f589611c90ab8e618efc69c6e305bc1310ccfc1",
+    "offline.py": "0b59efd9d7cb50ae2f07faeac0e0b705354ace6181aae3b22ef874ab5b0eb591",
+    "preregistration.json": "44df8ba608a8876b7cbb1f90624a13ec1859b8fc51f0a7aeeade1f3f9b450a04",
+    "run_checks.py": "832c3eed6bed2d68afc25c6f5b367cb86fb29780830a86515e68797ad8b146b0",
+    "synthetic.json": "307a6184a1db1bded95f3f8b472270140128b554cc120f5e198bc4c7a8633f1d",
+    "test_local_run.py": "ee4a0647853206fafd42ba4bd4e394e6b590af954bfc9b4f639bc15347a5487d",
+    "test_offline.py": "336edc0321b23961c0a5e57d0ae07124023ba1df68bf08bdcad5edf25b3a751c"
+  },
+  "sources": {
+    "01": "f30ac5475b4ea597e67f51035a11bc6d33afad32",
+    "06": "a91d107d42df529016e4033657770ac315a7feaf",
+    "07": "4c3617c6413b58ce9f04edae698e021a21630ac5",
+    "10": "2281171f11a2ed0cdf2863cf8854abd14e7594b8"
+  }
+}

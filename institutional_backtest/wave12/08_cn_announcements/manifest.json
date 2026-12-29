@@ -1,0 +1,45 @@
+{
+  "worker": "08_cn_announcements",
+  "git_base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "base_tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "preregistration_commit": "9b07a129f20d60380b542b1514672e03ae08e411",
+  "contract_sha256": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+  "runtime": "Python 3.12.16 stdlib, Poppler pdftotext 25.03.0 for terms only",
+  "commands": [
+    "python -I -S -B terms_check.py > terms.json",
+    "python -I -S -B cn12.py --synthetic > results.json",
+    "python -I -S -B stress12.py --synthetic > stress.json",
+    "python -B -m unittest -v test_w12_cn08"
+  ],
+  "generated_files": [
+    "terms.json",
+    "results.json",
+    "stress.json"
+  ],
+  "tests": {
+    "initial": "11/13 passed",
+    "repaired": "13/13 passed",
+    "final": "20/20 passed",
+    "unexpected_CLI_argument": "exit 2 both",
+    "offline_replays": "identical"
+  },
+  "sources": "terms.json includes four policy/rule URLs, retrieval timestamps, HTTP status, content hashes. No security data queried.",
+  "license": "No redistribution of source content. Automated archival/cloud research rights unconfirmed. No real ingest.",
+  "status": "BLOCKED_PERMISSION_AND_PROSPECTIVE_COVERAGE",
+  "market_observations": 0,
+  "sha256": {
+    "PROTOCOL.md": "189d776ec9f64b8926404a9a3ac6c5de8f8232e63c9c21dfde85dec209059147",
+    "README.md": "fd8b8204efcfc38ab320d6ef743009ce4f54bb32634dace67cfda16efcbcc0b9",
+    "REVIEW.md": "1569fba6b2d7409b15d39c0531c47984c70349e516487255ebf78d2244f22c7a",
+    "candidate_ledger.json": "d0eb8e50fa95369ecb0dc9a79c4e3593aa3cb76f09dbbce23f6d1eb06df6df1e",
+    "cn12.py": "1321268bab50c18dc681b764a258ad59d4b80a0ad4b3a496b83f3236757af632",
+    "feed12.py": "2b9d3faf965186f95dca92ac95aa9b6e41951f29fe44381a6f1b697fbc1f57f8",
+    "preregistration.json": "db9744eb3a66b0ba2133b07cfd1ff669f4e27c7df0c785662c5f3c1d83238576",
+    "results.json": "a2da411a91004a47c0e04cf8077382e08809b0d127d11c89adfd5e4c3b5671a3",
+    "stress.json": "f923ee7cda17c67309ffda0c53498597a641156427d9a927082751b3994d736c",
+    "stress12.py": "bc0e281157c2e3879116545e1717a2e59bdc6fb688f571838d3f0b5aec34bdf5",
+    "terms.json": "ee87261dd363048a7d2fc781ff369a49fe7e0f08fbeff717158866fef25eff54",
+    "terms_check.py": "3d7095e9bd1c72db1cb557fd54cc2860846bdfeb45ed745726d91accc70ef76d",
+    "test_w12_cn08.py": "9c959f594e869a0dd1cd2e6cbe17d0579f615f1575d69d3d45572362b0e6adc3"
+  }
+}

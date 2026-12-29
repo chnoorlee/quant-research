@@ -1,0 +1,41 @@
+{
+  "base": "c0f4f874a6443715eaa73fc306055de2ecb7ebba",
+  "preregistration": "b8da49daaf9f0d2a49ad2bb44d7dcbce67077dac",
+  "commands": [
+    "python fetch.py",
+    "python study.py",
+    ".venv/bin/python -m pytest test_wpsr.py"
+  ],
+  "tests": "4 passed, Python 3.12.16, pytest 9.2.0, pyarrow 25.0.1. No legacy engine run.",
+  "eia": {
+    "records": "sources.json",
+    "license": "https://www.eia.gov/about/copyrights_reuse.php",
+    "timestamps": "host UTC retrieval times, not release times"
+  },
+  "prices": {
+    "source": "../../sector_data_cache/manifest.json",
+    "provider": "yfinance",
+    "license": "Existing research cache only, no redistribution rights assumed",
+    "utc": "2026-08-08T09:44:10.766620+00:00",
+    "files": {
+      "open.parquet": {
+        "sha256": "169f6b6c33180b0b930b085139f03b0862a7c7ec079a96d46a8f72ed5c31d475",
+        "bytes": 699031
+      },
+      "volume.parquet": {
+        "sha256": "bde35b602b705f64828d43fc9c49d037417b5fa5b8f8cf89fd31f5be972ce35b",
+        "bytes": 523352
+      }
+    }
+  },
+  "sha256": {
+    "sources.json": "b9945815474889c6af00efb15d77ff46684d6e7140337175e84f3576fb286985",
+    "preregistration.json": "1b20ed2f56eba35e7bbe067edefdfe55b530b9da3461ddd769f551fefc46e98f",
+    "candidate_ledger.json": "008ea32a94ba4a3644c364d98d808fdf32aa0f1a7072594d8529c620c5a130f3",
+    "result.json": "040e4ee43f7bc974a1e2d95db8db042942603515b80151ef0a2d1c7b6d0add59",
+    "fetch.py": "aa10c6846791504542b028c7c9d25192c83f9956f738b335497a0b2133715393",
+    "study.py": "c1731fd3c44f993e9f70a427a7f34525eb5b4a73f6cfbfce939f4a3423d9e292",
+    "test_wpsr.py": "ed9622e974f09d56996fd24220a86a145d72b99aa6c3e78fbc07794f98cccd8f",
+    "README.md": "1203d16ee842ca3e34dddd1554c74853ee1b4a828a391eee164146cf982d272b"
+  }
+}

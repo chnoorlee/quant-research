@@ -1,0 +1,12 @@
+{
+ "id":"W14_06_METADATA_ONLY","host_utc":"2026-12-29T05:58:24Z",
+ "base":"1a26ee70f6a7866e1bdbb2c001c1b49b4829854d",
+ "tree":"24a045eb68552d09661285623218f1151d17f24c",
+ "design_sha256":"502dafae99837a8e1945ff8cc4a6660f600bbc6a81e0d7639908c2467e1c9d1d",
+ "scope":"Read only publication, license, version metadata and registration schema. Test two independent inventories and closed statistical protocol with synthetic fixtures only. No return download, file preview, score, selection or strategy registration.",
+ "permission":"Public OSAP author pages and tagged documentation or Git LFS pointer only. Never a resolve URL, model ingestion of vendor data, private credentials, account or order.",
+ "evidence":"Compare SHA-256 LFS identity to Wave13, identify publisher and release statement. Require independent rights and custody review even if matching.",
+ "rules":"Exact NEXT_STUDY, latest of sample end, public appearance and formal publication no later than 2007-12, twelve whole months excluded. Full blinded census, exclude prior styles and replications. DOI or mechanism collision components keep ASCII first, minimum twenty. No completeness filter or post-selection.",
+ "statistics":"Audit 80/56/56 monthly endpoint resolution, one-sided HAC6, max three p, strict BH and Bonferroni floor 68+max(reserved,attempts), no pricing or labels. All unresolved items block. Zero new trials.",
+ "new_trials":0
+}

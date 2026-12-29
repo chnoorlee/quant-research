@@ -1,0 +1,106 @@
+{
+  "rejected": [
+    {
+      "code": "600327",
+      "dates": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ],
+      "daily": 3,
+      "sina_matches": 0,
+      "stable": 3,
+      "sohu_matches": 3,
+      "entry": [
+        [
+          0,
+          100
+        ],
+        "no_verified_chain"
+      ],
+      "exit_if_held": [
+        [
+          0,
+          100
+        ],
+        "no_verified_chain"
+      ],
+      "missing": [
+        "PIT",
+        "official_limits",
+        "auction",
+        "actions",
+        "terminal_path"
+      ]
+    },
+    {
+      "code": "600628",
+      "dates": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ],
+      "daily": 3,
+      "sina_matches": 0,
+      "stable": 3,
+      "sohu_matches": 3,
+      "entry": [
+        [
+          0,
+          100
+        ],
+        "no_verified_chain"
+      ],
+      "exit_if_held": [
+        [
+          0,
+          100
+        ],
+        "no_verified_chain"
+      ],
+      "missing": [
+        "PIT",
+        "official_limits",
+        "auction",
+        "actions",
+        "terminal_path"
+      ]
+    },
+    {
+      "code": "603777",
+      "dates": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ],
+      "daily": 3,
+      "sina_matches": 0,
+      "stable": 3,
+      "sohu_matches": 3,
+      "entry": [
+        [
+          0,
+          100
+        ],
+        "no_verified_chain"
+      ],
+      "exit_if_held": [
+        [
+          0,
+          100
+        ],
+        "no_verified_chain"
+      ],
+      "missing": [
+        "PIT",
+        "official_limits",
+        "auction",
+        "actions",
+        "terminal_path"
+      ]
+    }
+  ],
+  "verified_fills": null,
+  "returns": null,
+  "status": "data_blocked"
+}

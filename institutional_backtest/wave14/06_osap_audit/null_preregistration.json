@@ -1,0 +1,7 @@
+{
+ "host_utc":"2026-12-29T06:01:11Z",
+ "scope":"Pure synthetic calibration before simulation. No portfolio columns, labels, outcomes or changes to decision rule.",
+ "design":"For n=80,56, generate 100000 independent standard normal series each using numpy PCG64 seed 1406, separate initialization per n. No autocorrelation, no fitted parameters. Use constant-only Bartlett HAC6 gamma_j denominator n, no df adjustment. Upper tail normal 1/1380 strict threshold. Report single-split false-positive proportions with 95% Wilson bounds. This checks nominal size in a simple null only. No recalibration.",
+ "stress":"With two arbitrarily strong positive splits, third split can determine conjunction size; do not multiply marginal tail probabilities. Compute minimum null Monte Carlo draws for plus-one resolution as a diagnostic only.",
+ "trials":0
+}

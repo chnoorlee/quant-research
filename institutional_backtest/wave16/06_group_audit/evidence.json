@@ -1,0 +1,77 @@
+{
+  "bibliography": {
+    "actual_components": null,
+    "covered_key_size_counts": {
+      "1": 64,
+      "2": 12,
+      "3": 10,
+      "4": 2,
+      "6": 1,
+      "7": 1
+    },
+    "covered_only_total_variation": "1568/6255",
+    "excluded": 6,
+    "missing": 67,
+    "missing_ids_sha256": "f27df94af910f7c765a493e49c8169450b79a3e88c112ee672b9b021cf133fed",
+    "proxy_only_covered": 139,
+    "year_proxy_count": 206
+  },
+  "blocks": [
+    "machine exposure",
+    "upstream rights",
+    "supervisor clearance",
+    "incomplete graph",
+    "unverified unit and mapping"
+  ],
+  "capital": 0,
+  "prior_machine_overlap_months": 120,
+  "real_read_allowed": false,
+  "status": "BLOCKED",
+  "synthetic": {
+    "crossed_cost_bp": 0,
+    "distance": "1/4",
+    "parts": [
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      [
+        "d"
+      ],
+      [
+        "e"
+      ],
+      [
+        "f"
+      ]
+    ],
+    "risks": {
+      "aligned": {
+        "column_sd": 0.010041928905068677,
+        "correlation": 1.0,
+        "difference_sd": 0.0,
+        "group_sd": 0.010041928905068677,
+        "ratio": "1"
+      },
+      "cancel": {
+        "status": "BLOCKED_ZERO_VARIANCE"
+      },
+      "concentrate": {
+        "column_sd": 0.006694619270045784,
+        "correlation": 1.0,
+        "difference_sd": 0.001673654817511446,
+        "group_sd": 0.008368274087557229,
+        "ratio": "25/16"
+      },
+      "partial": {
+        "column_sd": 0.0041841370437786145,
+        "correlation": 1.0,
+        "difference_sd": 0.0029288959306450306,
+        "group_sd": 0.0012552411131335846,
+        "ratio": "9/100"
+      }
+    },
+    "separate_cost_bp": 20
+  }
+}

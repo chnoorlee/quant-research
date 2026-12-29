@@ -1,0 +1,101 @@
+{
+  "XSHG": {
+    "time_utc": "2026-12-29T05:18:36.240133+00:00",
+    "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20241223_10767110.shtml",
+    "http": 200,
+    "sha256": "15849bea2832ec969e1771506bf02706596738dfe6b74e8ffff95502d7a38ef6",
+    "size": 28440,
+    "closures": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        28,
+        2,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        6
+      ],
+      [
+        5,
+        1,
+        5,
+        5
+      ],
+      [
+        5,
+        31,
+        6,
+        2
+      ],
+      [
+        10,
+        1,
+        10,
+        8
+      ]
+    ]
+  },
+  "XSHE": {
+    "time_utc": "2026-12-29T05:18:39.237393+00:00",
+    "url": "https://www.szse.cn/disclosure/notice/general/t20241223_611283.html",
+    "http": 200,
+    "sha256": "1c5da711eadf27308c84f12b5908ef461fa9dc739d1476512da2754249c90c1f",
+    "size": 33553,
+    "error": "ValueError",
+    "status": null
+  },
+  "XBSE": {
+    "time_utc": "2026-12-29T05:18:43.448415+00:00",
+    "url": "https://www.bse.cn/important_news/200024437.html",
+    "http": 200,
+    "sha256": "a493234de8ddb5d1a60a7ed360e02cfb65af6ab4cfa01cc1e0e22d1fa078b5a6",
+    "size": 21355,
+    "closures": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        28,
+        2,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        6
+      ],
+      [
+        5,
+        1,
+        5,
+        5
+      ],
+      [
+        5,
+        31,
+        6,
+        2
+      ],
+      [
+        10,
+        1,
+        10,
+        8
+      ]
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+[
+ {"id":"MINGSHI","url":"https://en.mingshiim.com/database","version":"202610 indexed update label","definition":"CH3_VMG","block":"no verified environment permission or update lineage","paper":"https://www.mingshiim.com/static/upload/file/20220223/1645607691272792.pdf#page=16"},
+ {"id":"PKU","url":"https://www.gsm.pku.edu.cn/finvc/info/1027/1147.htm","version":"2026-12-04 page, 2025 attachment label","definition":"FF HML and other factors","block":"citation requested, different definitions and uncertain upstream","archive":"https://www.gsm.pku.edu.cn/finvc/info/1036/1104.htm"},
+ {"id":"PKU_SORTS","url":"https://www.gsm.pku.edu.cn/finvc/info/1028/1145.htm","version":"2026-12-04 page","definition":"mainboard VW quintiles","block":"not CH3 and not independent from PKU"},
+ {"id":"THU","url":"https://xyfintech.pbcsf.tsinghua.edu.cn/info/1011/1112.htm","version":"2022 page, 2019 report","definition":"anomaly sorts","block":"reported 2000-2018 study does not establish target coverage or permission"},
+ {"id":"JKP","url":"https://jkpfactors.com/data","version":"dynamic, SAS/R to Python migration documented","definition":"USD capped VW terciles","block":"CC BY-NC 4.0 public data, noncommercial scope must be respected, different method","method":"https://data.jkpfactors.com/documents/Documentation.pdf","release":"https://jkpfactors.com/release-notes"},
+ {"id":"QUANTACTIX","url":"https://quantactix.github.io/ChinaAShareEquityCharacteristics/","version":null,"definition":"characteristics and external factors","block":"CSMAR dependencies, copied factors not independent"},
+ {"id":"ZENODO_AP","url":"https://zenodo.org/records/20025878","version":"record 20025878","definition":"AP-Tree replication","block":"RESSET inputs, stated replication purpose only"},
+ {"id":"SSE","url":"https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/26_000029_Index_Methodology_cn.pdf#page=1","version":"2020-12 V1.1","definition":"180 value top 60","block":"index is not a spread"},
+ {"id":"SZSE","url":"https://www.cnindex.com.cn/docs/gz_399348.pdf#page=2","version":"399348 historical methodology","definition":"300 value composite top 100","block":"index is not a spread"},
+ {"id":"BSE","url":"https://www.bse.cn/uploads/6/file/public/202209/20220902173108_i0mug64is1.pdf#page=2","version":"2022 launch methodology","definition":"liquidity-screened size selection","block":"index is not a spread"}
+]

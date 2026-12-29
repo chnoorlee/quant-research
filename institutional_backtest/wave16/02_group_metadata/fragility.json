@@ -1,0 +1,86 @@
+{
+  "articulation_points": [
+    "CF",
+    "IdioVol3F",
+    "REV6",
+    "TotalAccruals"
+  ],
+  "bridges": [
+    [
+      "Activism1",
+      "Activism2"
+    ],
+    [
+      "AgeIPO",
+      "IndIPO"
+    ],
+    [
+      "AnalystRevision",
+      "REV6"
+    ],
+    [
+      "AnnouncementReturn",
+      "REV6"
+    ],
+    [
+      "CF",
+      "MeanRankRevGrowth"
+    ],
+    [
+      "CF",
+      "cfp"
+    ],
+    [
+      "CoskewACX",
+      "Coskewness"
+    ],
+    [
+      "DivInit",
+      "DivOmit"
+    ],
+    [
+      "EarnSupBig",
+      "IndRetBig"
+    ],
+    [
+      "IdioVol3F",
+      "IdioVolAHT"
+    ],
+    [
+      "Mom12m",
+      "Mom6m"
+    ],
+    [
+      "NOA",
+      "dNoa"
+    ],
+    [
+      "NetPayoutYield",
+      "PayoutYield"
+    ],
+    [
+      "VolSD",
+      "std_turn"
+    ],
+    [
+      "grcapx",
+      "grcapx3y"
+    ]
+  ],
+  "edges": 93,
+  "group_mass": "1/77",
+  "largest_baseline_mass": "3/43",
+  "max_earliest_year": 2009,
+  "maximum_column_multiplier": "129/77",
+  "mechanism_only_edges": 7,
+  "minimum_column_multiplier": "43/231",
+  "size_histogram": {
+    "1": 52,
+    "2": 10,
+    "3": 10,
+    "4": 3,
+    "6": 1,
+    "9": 1
+  },
+  "study_only_components": 83
+}

@@ -1,0 +1,121 @@
+{
+  "prior": 50,
+  "new": 8,
+  "total": 58,
+  "denominator": 59,
+  "budget_halt": [
+    "02"
+  ],
+  "markets": {
+    "US": [
+      {
+        "id": "w12_sec_10k_filing_delay_change_v1",
+        "status": "data_blocked",
+        "evidence": "01_us_sec_fundamentals/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      },
+      {
+        "id": "W12_02_plan_flag",
+        "status": "DATA_BLOCKED",
+        "evidence": "02_us_sec_ownership/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      },
+      {
+        "id": "W12_02_director_alignment",
+        "status": "DATA_BLOCKED",
+        "evidence": "02_us_sec_ownership/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      },
+      {
+        "id": "W12_03_utility_obligations_203_v1",
+        "status": "BLOCKED",
+        "evidence": "03_us_8k_events/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      },
+      {
+        "id": "w12_04_cot_cr4_unwind_v1",
+        "status": "data_blocked",
+        "evidence": "04_us_finra_structure/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      },
+      {
+        "id": "w12_05_cpi_energy_pass_v1",
+        "status": "DATA_BLOCKED",
+        "evidence": "05_us_macro_energy/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      }
+    ],
+    "CN": [
+      {
+        "id": "cn12_cancel_only_completion_v1",
+        "status": "BLOCKED_PERMISSION_AND_PROSPECTIVE_COVERAGE",
+        "evidence": "08_cn_announcements/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      },
+      {
+        "id": "CN12_FIRST_CANCEL_BUYBACK",
+        "status": "data_blocked",
+        "evidence": "09_cn_market_events/candidate_ledger.json",
+        "economic_test": false,
+        "raw_p": null,
+        "verified_days": 0
+      }
+    ]
+  },
+  "historical_survivors": 0,
+  "verified_prospective_days": 0,
+  "alpha_found": false,
+  "capital": 0,
+  "status": "research_only",
+  "diagnostics": {
+    "sec_pairs": [
+      [
+        88,
+        227
+      ],
+      [
+        153,
+        207
+      ]
+    ],
+    "disjoint_issuers": {
+      "W12_02_director_alignment": 65,
+      "W12_02_plan_flag": 63
+    },
+    "required_sessions": 211,
+    "cot_archive_rows": 52,
+    "cpi": {
+      "comparisons": 411,
+      "changes": 97,
+      "flips": 13,
+      "flip_months": [
+        "2021-12",
+        "2023-07",
+        "2023-12"
+      ],
+      "effective_n": 46.112251
+    },
+    "cn_calendars": {
+      "XBSE": 243,
+      "XSHE": 243,
+      "XSHG": 243
+    },
+    "synthetic_title_hits": 3,
+    "conflicting_dates": true,
+    "cn_overlap": "possible shared plans, no admissible panel to measure"
+  }
+}

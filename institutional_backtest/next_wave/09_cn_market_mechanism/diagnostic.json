@@ -1,0 +1,37 @@
+{
+  "synthetic_only": {
+    "normal": {
+      "status": "proxy_only",
+      "delayed": 0
+    },
+    "locked_buy": {
+      "status": "missed_entry"
+    },
+    "halt_buy": {
+      "status": "missed_entry"
+    },
+    "halt_sell": {
+      "status": "proxy_only",
+      "delayed": 1
+    },
+    "locked_sell": {
+      "status": "proxy_only",
+      "delayed": 1
+    },
+    "terminal": {
+      "status": "data_blocked",
+      "reason": "action_or_delisting"
+    },
+    "thin": {
+      "status": "missed_entry"
+    },
+    "queue": {
+      "status": "missed_entry"
+    }
+  },
+  "direct_pdfs": 0,
+  "real_complete_panels": 0,
+  "historical_performance": null,
+  "status": "data_blocked",
+  "alpha_found": false
+}

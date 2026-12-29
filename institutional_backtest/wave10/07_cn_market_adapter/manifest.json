@@ -1,0 +1,25 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "prereg": "0772be47e3918c8ad4d52ac47c287d99296e9ad5",
+  "runtime": "Python 3.12.16 Poppler 25.03.0",
+  "sources": "sources.json (URL, UTC, SHA256), first_probe.json (initial subset)",
+  "license": "public disclosure review only, raw redistribution unverified and excluded",
+  "commands": [
+    "python3 -B probe.py > sources.json",
+    "python3 -B gate10.py > evidence.json",
+    "python3 -B -m unittest -v"
+  ],
+  "tests": "9/10 then 10/10",
+  "sha256": {
+    "gate10.py": "105c83f01461b26fe0220a233fdc368189b990120f754461c4083679f07f2af4",
+    "test_wave10_cn07.py": "930441662938bb02d98df6ac4ec7241b6afdc2423d7c713d4c008de8fdd5a7ab",
+    "probe.py": "88797d5a8f692be88b9d93bc00bc4bb53417f131b89259c29ef074c9634319b7",
+    "candidate_ledger.json": "d85a9e36ceb2746bf1fc3e631ac32ab1611d8c0a9c639cff09d1f516795b6a3d",
+    "preregistration.json": "7757e978633279cd38bb533f0332e40219143f155a578e02374aee3ab97efb22",
+    "evidence.json": "81110c2d75accf1fb6553626742d60a7cb2975b27c9dd8e4bb97f457350c2d6a",
+    "first_probe.json": "f187a59808c1b0011f0ae46c40edd7280e8b746acbc7ffb4152c0bf686e4d582",
+    "sources.json": "cbbc5e6e00d87fde6425bd613c7aaab7942089189f9c062dba91a79ececde108",
+    "../../next_wave/07_cn_market_adapter/cn07.py": "5170a916f45fc4da44a4c62ac62fcd3a47452082a11b04f26cc4a900c7907c0d",
+    "../../next_wave/07_cn_market_adapter/fixture.json": "08cb25f538a2e870f1d4a376336e16fb0469b5e9bc478905a4eaabd167c2b41b"
+  }
+}

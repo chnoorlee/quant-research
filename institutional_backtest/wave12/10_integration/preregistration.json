@@ -1,0 +1,42 @@
+{
+  "scope": "wave12 director intake, effective prospectively only",
+  "recorded_utc": "2026-12-29T05:16:58.563493+00:00",
+  "base": "d87eaacd4f7224772445cd034a3834f4c454995f",
+  "tree": "4e8c91cbc5f158cfbc62876e84a65648406e1281",
+  "pins": {
+    "alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+    "results/research_ledger.json": "4830d75538987d93faf30263bd66414c6678d4b099e5bda901678dfa6c9d7d84",
+    "next_wave/integration/ledger.json": "e1b82822b2f77da0447323d541ee655741b0c01a295b88f908e8bd67cfa2d335",
+    "wave10/10_integration/global_ledger.json": "16ede5983a01182f637f45c81cdafac614b4b4552a3ad856d9c7073df0d7e020",
+    "wave11/10_integration/candidate_ledger.json": "6cf3895dabc1b21ff6904396bf3377f0d0b63ec3d1636d791e65d3bbf701045c"
+  },
+  "prior": 50,
+  "slots": {
+    "01": "US",
+    "02": "US",
+    "03": "US",
+    "04": "US",
+    "05": "US",
+    "06": "US",
+    "07": "CN",
+    "08": "CN",
+    "09": "CN"
+  },
+  "max_new_per_role": 1,
+  "batch": "all wave12 roles together",
+  "batch_BH_q": 0.05,
+  "global_bonferroni_alpha": 0.05,
+  "global_denominator": "50 + max(9, all new attempts), no refunds",
+  "missing_or_ineligible_p": 1,
+  "overflow": "count all, halt entire batch",
+  "decision": "no promotion until all nine signed off and independently reconciled; no capital authorization ever",
+  "changes": "different sign, rule, horizon, universe, model, selection or discretionary retry counts again. Identical replay needs verified prior binding. Historical or synthetic data cannot create prospective sessions.",
+  "gates": [
+    "public license and immutable point-in-time inputs",
+    "independent preregistration before access, unseen and purged samples",
+    "single frozen directional test with dependence-robust inference",
+    "development selection only, validation and confirmation veto only",
+    "frozen contract data, performance, execution, capacity and risk gates",
+    "independent custody of 252+ new paper sessions and separate human review"
+  ]
+}

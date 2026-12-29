@@ -1,0 +1,23 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "registration": "5dab4079358770383506234d09ac0eecc62640e4",
+  "sources": "sources.json",
+  "license": "SEC public filing facts, no raw redistribution. Existing yfinance cache date column only per upstream terms.",
+  "commands": [
+    "python3 form4_acquire.py",
+    "python3 -B form4_audit.py > results.json",
+    "python3 -B -m unittest -v",
+    "python3 -B form4_audit.py | cmp - results.json"
+  ],
+  "checks": "5 unittest pass, identical CLI replay, pytest unavailable",
+  "sha256": {
+    "sources.json": "9e458a2aa485c116b3ff681ba9136568f85118047cc71b10b03a0d3921153bd9",
+    "results.json": "38673b530bf88841475ef2e640820c54fdc64765683c521d2e94e8e940e4f98f",
+    "candidate_ledger.json": "8ba2d51652815978b16e30483aa4a4b784329fb3f0934efa7ab7f7965ce31e7d",
+    "preregistration.json": "8daa6e41d2591ab6b97aa73819ccb88c4ee1426ab507934674f0afddf12c4115",
+    "../../data_cache/open.parquet": "2c4653204e2801e590017dc113613cc36c983fc7bbc21cf09a02ad29209c6405",
+    "../../next_wave/02_us_ownership/ownership.py": "4bfc22b07f525ba26d7ccf7bd4954f44bc59146fa3c08ec6f7cf921c65c8922a",
+    "../../next_wave/02_us_ownership/manifest.json": "d8fee34fc8da9a23227c1e233b0cde391006d64341c85f19d1792008461f5606",
+    "../../alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75"
+  }
+}

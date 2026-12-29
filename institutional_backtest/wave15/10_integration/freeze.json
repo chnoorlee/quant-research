@@ -1,0 +1,15 @@
+{
+  "local_base":"49ad0a22f9adf89aa8913d605c975f181d44204e",
+  "published_base":"0aeeb5e052ea8056f310078124a14fa7c8a38180",
+  "base_tree":"ed38e0edd279a8c515899cde93acf59276fac081",
+  "prior_ledger_sha256":"906d0b69c8e02949950ff003c11be1bb4db8cd3f44658d77207e1f688197f7bf",
+  "contract_sha256":"8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+  "economic_candidates":0,"total":61,"denominator":69,"survivors":0,"days":0,
+  "return_access":false,"reopen":false,
+  "literature":"Wave14 NEXT_REVIEW order. Preserve all 139 unresolved IDs, 6 joint DOI leads first. Two separate sealed reviews. Strict intersection of original version, primary locator, DOI, signed definition, actual sample last month, exact first public and formal publication dates by 2007-12-31, 12 full months embargo, distinct mechanism. A dated public copy can bound first public from above only. No upper bound substitutes for strict dates. No rights inference or data access.",
+  "supervision":"01 and 06 must independently lock designs, sample sizes, null and power grids, seeds, multiplicity, resolution and stopping before simulations. Check git order and exact replay. Maintain separate estimands. No post hoc best-of. For simultaneous director review allocate .01 to director, .02 each to 01 and 06, Bonferroni within each across all size upper and power lower statements. Missing inputs, unregistered assumptions or inadequate power leave methods unqualified.",
+  "director":"Gaussian oracle feasibility ceiling only. Independent standard normal months, known unit variance, unknown segment means. At any alternative, replace one mean with zero leaving other two untouched. Neyman-Pearson for each such simple pair bounds every valid composite test by the weakest single-segment power. Also report actual independent all-three power. Compare annual standardized effects and minimum n for individual and joint 80% power under equal lengths. No strategy or outcome selection.",
+  "lengths":[[80,56,56],[160,112,112],[320,224,224]],
+  "annual_effects":[0.5,1,2],"power_floor":0.8,"alpha_inverse":1380,
+  "validation":"Synthetic z vectors, three independent columns per row. Nominal normal critical and conservative alpha/2. All-zero, each zero with other means +12 in z units, exact infinite-positive limit per rotation (marginal), then all 3 equal annual effects. Common random numbers within length. PCG64 SeedSequence([150069,index]) per length, 65536 rows. 3 x 2 x 10 = 60 cells. Simultaneous central 99% Clopper-Pearson Bonferroni over 120 tails. Require all theoretical rates covered. For each design require all seven null upper bounds strictly below 1/1380 and lower joint power >=0.8 for annual effect 1. No retries. Exact grid +1 p requires B>=1380. No transfer to non-Gaussian or estimated variance models."
+}

@@ -1,0 +1,9 @@
+{
+  "valid_clock": true,
+  "false_accepts": [
+    "report_after_receipt",
+    "anchor_after_close",
+    "revision",
+    "missing_anchor"
+  ]
+}

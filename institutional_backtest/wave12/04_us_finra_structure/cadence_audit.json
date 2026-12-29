@@ -1,0 +1,38 @@
+{
+  "observed": [
+    {
+      "asof": "2026-12-01",
+      "old_tuesday_rule": true,
+      "planned_release_date": "2026-12-04",
+      "actual_release_time": null
+    },
+    {
+      "asof": "2026-12-08",
+      "old_tuesday_rule": true,
+      "planned_release_date": "2026-12-11",
+      "actual_release_time": null
+    },
+    {
+      "asof": "2026-12-14",
+      "old_tuesday_rule": false,
+      "planned_release_date": "2026-12-16",
+      "actual_release_time": null
+    },
+    {
+      "asof": "2026-12-16",
+      "old_tuesday_rule": false,
+      "planned_release_date": "2026-12-18",
+      "actual_release_time": null
+    },
+    {
+      "asof": "2026-12-21",
+      "old_tuesday_rule": false,
+      "planned_release_date": "2026-12-23",
+      "actual_release_time": null
+    }
+  ],
+  "old_rule_matches": 2,
+  "calendar_matches": 5,
+  "actual_times_verified": 0,
+  "usage": "calendar_diagnostic_only"
+}

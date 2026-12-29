@@ -1,0 +1,5 @@
+{
+ "prior_trials":49,"nonbaseline_trials":1,"historical_survivors":0,"alpha_found":false,
+ "status":"NO_LIVE_ALPHA_FOUND",
+ "candidates":[{"id":"w10_04_cnms_close_lag1","parent":"w9_04_cnms_intermediation_v1","status":"data_blocked","scope":"research_only","results":"evidence.json","eligible_months":0,"required_months":4,"performance":null,"reason":"No contemporaneous monthly receipts or independent timestamp anchors. Controls excluded."}]
+}

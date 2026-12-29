@@ -1,0 +1,30 @@
+{
+  "tests": {
+    "01": 12,
+    "02": 9,
+    "06": 7,
+    "10": 11
+  },
+  "role": "10_integration",
+  "sha256": {
+    "BOUNDS.md": "539ff3797936da022e2d14b8337fbb00f162e34867c680d3c4d919b10c4c6e82",
+    "FIELD_GUIDE.md": "f79e07f3be74e3dd9586db30a52a51a3d176f75fe7630771341b3adcaec47d61",
+    "GUIDE.md": "51406d445f7771bb5ca1bbac383a2c2ed0eed841c427d44e3c2e4e0ab769fe41",
+    "README.md": "8ea8ea8be23a972d0aecb03be8e6c61234a0486d6b6e0fdbbd2b04cad82bb592",
+    "REPORT.md": "4823e7eccf19b64858007f17fe8d8e4ab5d1db0f8991d174aa68ae62b3f5e49f",
+    "WORKER_DONE.md": "29494ccfb3e6c17bef6123649bcd29c64a937740c6ddbca2c98c7f4db9139fb1",
+    "bound_lock.md": "aa13b7512b7a6e901820bf50d71b91677e06996c29250a094f4cf8e13e1280f4",
+    "cross_check.json": "dcb144580857fcf364b0c5660fb31a7e14923c1139e457550fb2156cd8819ce6",
+    "director16.py": "a33c94c27a48da3ce40546abd819b3b7cf1788ee3448dddad114e87fec66a424",
+    "envelope.json": "7031207a689575637d7fbb1312822f66e0acee49089d12ca1b4a448dbaa72f47",
+    "envelope16.py": "e6f34c13514f0e575d994e254315f380f0d408241b9a3f59589084c61691f8cb",
+    "global_ledger.json": "d5b9ed5fc84e37878e8d9812df4b18cab06a97592054f493a23c02ac6c2185ad",
+    "peers.json": "b848672ed37c34aab8489523484f698d7bb5149d2117ca5bf1e159d7d16de987",
+    "preregistration.json": "54b636b9aa8cd6c36b75ba873b07566553868dd3ac55bb19b7fce5f42fbf1723",
+    "review16.py": "b8f39dbb2f2c0bf39aea43608dd17bfcfb95df0c45ee299d0c635ec10267f209",
+    "run_checks.py": "59da18915a5565b1765ce3710199dca06410d9ff0638333cb0b497bcd6be3e8d",
+    "stop.json": "17738fde0e67a7d143f6fd7a3934a59c243faf8baa0df751fea142cecfceacb3",
+    "test_director16.py": "4c2647cdf79c06fdd1c5ffd72e874341d1d02d3919ee2baeab56d946af3843cc",
+    "test_review16.py": "4f7ff11abe696240a8346c9e2fe3820de4ce0754812a9622987163faf0066f01"
+  }
+}

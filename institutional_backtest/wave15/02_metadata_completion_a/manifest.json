@@ -1,0 +1,30 @@
+{
+  "base": "0aeeb5e052ea8056f310078124a14fa7c8a38180",
+  "base_tree": "ed38e0edd279a8c515899cde93acf59276fac081",
+  "registration": "ee877576cd9a35baed8c14d12f7a15607f335b33",
+  "checked": "2026-12-29 UTC",
+  "public_evidence": [
+    "evidence.json",
+    "followup.json",
+    "README.md"
+  ],
+  "rights": "Bibliographic facts, page pointers and summaries only. No PDF redistribution or rights inference.",
+  "commands": [
+    "python3 -B -m unittest -v test_bounds15a",
+    "python3 -B bounds15a.py | cmp - decisions.json"
+  ],
+  "checks": "5 passed, byte-identical decisions",
+  "sha256": {
+    "README.md": "89c3e51e73f4623864b6deade3826b9641428694fb1bca283694fbcb9f29bae7",
+    "preregistration.json": "afad22fffb87a471a9e71cc4560884b4c3290a43cbdcc1a0bd662387a73b361e",
+    "candidate_ledger.json": "ef4f8050214e32c49be2662826b9b79cc272714a616e0b17827bc72865894931",
+    "bounds15a.py": "12c20ec8f61e0ee3353c41871f0c78bacfb68c672340812693b0f1464f72a241",
+    "test_bounds15a.py": "6bed7ced2bb77b960396fd336164a0fbe162faa65ef4927217e5a35c604d1d0c",
+    "evidence.json": "d647e2c901ef03c315f4f644f25e54502eae2d3e2db3c962ce9712454a2f8ff0",
+    "followup.json": "47c4e247f8cdb659a1fbcb45ffd08f5e84471094e660de6e2d09948c871e1781",
+    "decisions.json": "f4d0bd48e1268fdef559f27720e7051ad3821cf8bf9412c7406f20c07d181b6f",
+    "../../wave14/02_osap_metadata_review_a/catalogue.json": "1b0c431568b22c25ca851920616a6d36cbac9134f950a9461cdc2691b62677d5",
+    "../../wave14/10_integration/STATISTICS.md": "86dde141c4467d2862f083d503a122bca47003f39b291284aafa56f0a11bf99f",
+    "../../wave14/10_integration/NEXT_REVIEW.md": "088943e4da9cbbb938b1d505fa1cd36041727a622cbf4db4a9a7ad5c06caabf6"
+  }
+}

@@ -1,0 +1,6 @@
+# Verification notes
+
+1. Commit cc124a8 froze paths, models, strict targets, safety margin, power requirement, endpoint family and two independent seed streams before execution. Commit c6828f4 pinned the kernel. Only synthetic diagnostics and fixed design documents were read.
+2. First result SHA256 5ef6b9665849c690a2016fcca5b632b634ad8c73940fe883429204e174544abc. Review found that normal survival probabilities under the Cantelli cutoff underflow in binary64. Preserve analytic log10 values with logsf. No parameter changes.
+3. Rerunning the full design reproduced all 864 estimates, counts and confidence limits exactly, with unchanged verdicts. The rerun is a deterministic check, not extra evidence. The final result adds log-scale controls. Independent scalar t and sign checks, a Bartlett matrix, Gamma skew calculation and binomial tail inversion cover implementation risks. All nine tests passed.
+4. No distribution-free efficacy claim. An exact reference test inside its model can fail a stronger simulation certification rule. Rejection of a general-purpose method here does not invalidate its conditional theorem. Violation in a stress model is evidence against portability, not a counterexample to assumptions it violates.

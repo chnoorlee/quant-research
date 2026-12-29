@@ -1,0 +1,19 @@
+{
+  "scope": "post-simulation independent standard normal null only",
+  "interpretation": "single split size, not joint all-null risk or observed performance",
+  "changed_rule": false,
+  "brackets": [
+    {
+      "n": 80,
+      "left": 0.003459910975,
+      "right": 0.003460274304,
+      "midpoint_ratio": 4.7749
+    },
+    {
+      "n": 56,
+      "left": 0.005255426515,
+      "right": 0.005255944369,
+      "midpoint_ratio": 7.2528
+    }
+  ]
+}

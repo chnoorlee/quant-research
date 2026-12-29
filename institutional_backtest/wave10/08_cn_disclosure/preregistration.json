@@ -1,0 +1,10 @@
+{
+ "registered_utc":"2026-12-29T02:27:45Z",
+ "replicates":"cn08_cash_backed_growth_v1","nonbaseline_count":0,
+ "scope":"Data eligibility only. FY2023 and FY2024 x 600519 000858 (4 known), 600809 603369 000568 002304 (8 additional survivor-selected peers). Historical exploratory, no holdout.",
+ "sources":"CNINFO annual filings category Jan-Dec of next calendar year, up to 3 pages per issuer for combined years. One original summary PDF per issuer-year. Exchange notices and alternate indexing if available. Public read only. No raw redistribution.",
+ "gate":"12/12 unique issuer and year original summaries, complete pagination, unambiguous revisions, independently timestamped original hash and release identity, calendar and execution evidence required. No date placeholder, HTTP modification time or creation time accepted. No imputation.",
+ "rule":"Unchanged operating cash flow >= attributable profit > comparative profit > 0. No factor recalculation or return test in metadata study. First exchange close strictly following local release date then next open, exit five sessions later. Dates alone used only to stress calendar boundaries.",
+ "costs":"Long 100 shares, T+1, dynamic limits and halts, actions and delisting audited. 5bp commission min RMB5, 5bp slippage per side, 0.1bp transfer, 5bp sell tax. Stress 0/5/10/25/50bp before floor.",
+ "decision":"Fail any gate => block. No test of net mean > zero and > unconditional equal-event baseline without evidence. Never promote."
+}

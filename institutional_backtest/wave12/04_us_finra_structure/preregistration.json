@@ -1,0 +1,13 @@
+{
+ "id":"w12_04_cot_cr4_unwind_v1",
+ "scope":"research_only",
+ "nonbaseline_trials":1,
+ "mechanism":"Large gross long concentration relative to gross shorts can amplify forced deleveraging. Compare tail concentration, not trader-category net positions. Hedges or common ownership can invalidate interpretation.",
+ "source":"CFTC Legacy Futures Only long form CME E-mini S&P 500, code 13874A only. Exact code and market must be verified. One official static archive schema check only if access permitted. No CFTC API, no FINRA downloads.",
+ "formula":"Percentage points C4 gross long minus C4 gross short. If strictly positive hold zero-yield USD cash, otherwise 100% SPY. No shorts, leverage, substitutions, alternate thresholds or derivatives trading.",
+ "time":"Only scheduled Wednesdays 2027, 52 slots. Require exact report as-of preceding Monday, including holiday weeks or block. Wednesday 15:30 America/New_York scheduled publication is only a lower bound. Require independently anchored complete original by Wednesday 16:00 ET, decide Wednesday close. Earliest fill confirmed next regular session open through following decision's next open. No Friday updates. No stale data. Last exit first regular open after 2028-01-05 close.",
+ "quality":"All 52 distinct slots must be timely. No post-cutoff backfills. Require explicit release/version provenance, authenticated immutable timestamp, approved data rights and independent price replay. Conflicting timely versions quarantine. Require verified venue sessions, open liquidity, no halt, point-in-time split, distributions, liquidation/delisting and executable costs or block.",
+ "statistics":"No historical fitting. Weeks 1-26 diagnostic, week 27 embargo, 28-52 veto. 2027 feasibility only, insufficient to promote. Require both exposure states >=5 observations per scored split, positive excess over SPY and cash after cost in both, annualized Sharpe >=0.50 at 10 bp and >=0 at 25 bp, drawdown <=25%. Null CAPM intercept <=0 vs SPY (zero cash), one-sided HAC lag 4, within-batch BH 5%, global Bonferroni 0.05/final cumulative trials (at least 51), no inference on missing samples. All original gates and >=252 new sessions plus separate untouched confirmation still required.",
+ "costs":"One-way 0/10/25/50 bp on absolute trades incl initial/final liquidation for candidate and SPY, base 5 commission + 5 slippage plus measured impact. Cash zero.",
+ "preflight":"No prices, no returns, no historical rotation. One past public government report may test field coverage only. Test calendar against official schedule and offline adversarial time/version fixtures. No attribution of prospective days."
+}
