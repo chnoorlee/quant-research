@@ -1,0 +1,8 @@
+{
+ "id":"CN11_LOCAL", "utc":"2026-12-29T02:43:52Z", "candidates":[],
+ "inputs":"generated CSV only, separate calendar and full historical grid, explicit mapping",
+ "license":"no account, no licensed data here, authorized offline use only",
+ "tests":"reject missing grid, stale or late versions, ambiguous mapping, impossible prices, incomplete rights and unproven allocation. Check T+1, cost arithmetic, deterministic receipt, no raw stdout.",
+ "baseline":"Wave10 fixed case only; schema diagnostic, no performance estimation or orders",
+ "gate":"synthetic controls must pass, all actual execution and PIT approvals disabled"
+}

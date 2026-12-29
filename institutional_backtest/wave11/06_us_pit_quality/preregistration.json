@@ -1,0 +1,10 @@
+{
+ "host_utc":"2026-12-29T02:44:00Z",
+ "base":"ad9069ebe5a3a88b49045358521934b78972e187",
+ "scope":"Infrastructure only. Offline synthetic session bundles, public policy pages. No licensed or price inputs, no performance or costs.",
+ "prior_ids":50,"new_candidates":[],
+ "gates":"Externally pinned calendar and witness key, UTC sequence, local day, no duplicates or gaps, wall vs monotonic drift <=2s, witness within 120s, evidence age <=24h for live review. Content revision and chain binding. No trusted time or verified days inferred.",
+ "policy":"No raw export. Local eligibility check only for coarse aggregate with explicit separate owner and institution grants. No uploads or communications.",
+ "reject":"Any missing or malformed evidence, stale, altered, repeated, cross-session or unapproved input.",
+ "baseline":"Wave10 shadow chain with caller-declared clocks, no capital"
+}

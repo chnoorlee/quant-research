@@ -1,0 +1,18 @@
+{
+  "synthetic_only": true,
+  "memory_replay_verified": true,
+  "counts": {
+    "no_request": 1,
+    "matched_fields_only": 2
+  },
+  "matched_fee_check_cny": "10.52",
+  "execution_verified": false,
+  "pit_verified": false,
+  "input_sha256": {
+    "mapping.json": "78751c10f626640f58b7998cce0a0877c5141488c877af9dd20c1062d9a8f350",
+    "calendar.csv": "601ed0fadf0241e7f72e239d893c3e080942a6bf541fd6e345e997b85151790d",
+    "universe.csv": "c6bdf005517d8d06444a29cd825db0c822892a62bc18c5b4ff08b7868bcdf3a3",
+    "panel.csv": "82c1abcd5a4581170485bd0d1519f99f5fbb8b94c898a114714171595a279758"
+  },
+  "code_sha256": "8475fff0811549ba97918ee8490e84a0fd1baea6bb648a9a6459e948b75463fb"
+}

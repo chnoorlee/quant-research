@@ -1,0 +1,36 @@
+{
+  "base": "ad9069ebe5a3a88b49045358521934b78972e187",
+  "tree": "f7545101533fa90c0ef2a42b3cf37d57f61a9f8a",
+  "utc_host": "2026-12-29T02:46:47.286798+00:00",
+  "runtime": "Linux Python 3.12.16 cryptography 50.0.0",
+  "sources": [
+    "https://wrds-www.wharton.upenn.edu/pages/about/ai-policy-on-chatgpt-and-other-generative-ai-tools/",
+    "https://wrds-www.wharton.upenn.edu/pages/about/data-download-and-analysis-policy/",
+    "https://library.wku.edu.cn/en/faq"
+  ],
+  "license": "Public policy consultation only, synthetic test bytes only. No licensed data or external anchoring.",
+  "commands": [
+    "python -B -m unittest -v test_custody06",
+    "python -B test_custody06.py | cmp - evidence.json",
+    "python -B custody06.py"
+  ],
+  "exits": [
+    0,
+    0,
+    2
+  ],
+  "tests": "13 passed",
+  "generated": [
+    "evidence.json"
+  ],
+  "sha256": {
+    "README.md": "3eed264617363112d1a310ae4300f010c17adf5cc948f9b2fabde21380cfbfde",
+    "REVIEW.md": "1945da23cbd3ba9fb47a19cc302e408238f26e7719855fbf7e41a533692ed093",
+    "candidate_ledger.json": "8c2d1e7c1aaeb1bea24dc07e206e9bce4ce1e1273533fab8ad228d5f695c592a",
+    "custody06.py": "5ba6577b08fd88d31c99a016836cdd1228ab621f90901ccfbec8fdabefce03cc",
+    "evidence.json": "3e3844f065de290c3015021bce27dc7c1b3aafcc5ceed7416b633a1a1acb5143",
+    "preregistration.json": "d1789205223e08128785ed9cdc80213dcd6c4e92aeec93184ef3aa516ebf8627",
+    "requirements.txt": "56e6301f491d336997805ec0e824b163ce5797a708440d68f52b6c3e60d63909",
+    "test_custody06.py": "a69c2fd95df1ec717ac31d54144cca8ee4550a17248b5c4b737c9452a043a759"
+  }
+}

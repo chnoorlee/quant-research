@@ -1,0 +1,10 @@
+*
+!.gitignore
+!*.py
+!*.sql
+!README.md
+!REVIEW.md
+!WORKER_DONE.md
+!manifest.json
+!preregistration.json
+!candidate_ledger.json
