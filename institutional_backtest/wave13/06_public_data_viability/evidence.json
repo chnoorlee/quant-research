@@ -1,0 +1,60 @@
+{
+  "aggregate": {
+    "months": 1200,
+    "null_cells": 78871,
+    "null_share": 0.31002752,
+    "observed_cells": 175529,
+    "series": 212,
+    "verified_first_vintage": false
+  },
+  "alpha_found": false,
+  "capital": 0,
+  "diagnostic": [
+    {
+      "auction": "2024-01-02",
+      "htm_gross_pct": "1.343633",
+      "http_modified_after_maturity": true,
+      "price_abs_error": "4.44E-7"
+    },
+    {
+      "auction": "2024-01-08",
+      "htm_gross_pct": "1.341038",
+      "http_modified_after_maturity": true,
+      "price_abs_error": "3.33E-7"
+    },
+    {
+      "auction": "2024-01-16",
+      "htm_gross_pct": "1.338442",
+      "http_modified_after_maturity": true,
+      "price_abs_error": "1.11E-7"
+    },
+    {
+      "auction": "2024-01-22",
+      "htm_gross_pct": "1.338442",
+      "http_modified_after_maturity": true,
+      "price_abs_error": "1.11E-7"
+    }
+  ],
+  "first_term_failures": 3,
+  "new_trials": 0,
+  "prior_floor": 59,
+  "prior_halt": [
+    "02"
+  ],
+  "prior_ids": 58,
+  "source_levels": {
+    "French": "historical_only",
+    "JKP": "historical_only",
+    "JST": "historical_only",
+    "KaggleUS": "blocked",
+    "MarketSince": "blocked",
+    "Massive": "blocked",
+    "NYSE_TAQ": "blocked",
+    "OSAP": "historical_only",
+    "SimFin": "blocked",
+    "TreasuryDirect": "historical_only",
+    "TreasurySecondary": "blocked"
+  },
+  "stock_admission": false,
+  "verified_days": 0
+}

@@ -1,0 +1,20 @@
+{
+ "replication_of":"w12_05_cpi_energy_pass_v1","new_nonbaseline_count":0,
+ "scope":"Public version audit only, zero return tests. Preserve all prior execution, sample, multiplicity and economic gates. No portfolio or prospective days.",
+ "field":"CPI-U US city average Energy seasonally adjusted one-month percent change in tenths of a percentage point, Table A, verify Table 1 and prose. Compare sign (>0) without trading.",
+ "timezone":"America/New_York",
+ "rule":"One GET per slot, no redirects, no retries, start inclusive end exclusive. Baseline latest current release and calendar once each before Jan 12. Prior-day schedule match required. Missed, stale or uncertain slots cannot be relabeled or backfilled. No independent witness. No intraday inference.",
+ "slots":{
+  "calendar":["2026-12-29T00:00","2027-01-12T00:00","schedule"],
+  "baseline":["2026-12-29T00:00","2027-01-12T00:00","2026-11"],
+  "check":["2027-01-12T09:00","2027-01-12T10:00","schedule"],
+  "first":["2027-01-13T08:31","2027-01-13T08:36","2026-12"],
+  "second":["2027-01-13T08:40","2027-01-13T08:45","2026-12"],
+  "third":["2027-01-13T09:30","2027-01-13T09:40","2026-12"],
+  "review":["2027-01-14T10:00","2027-01-14T11:00","2026-12"],
+  "recheck":["2027-02-10T09:00","2027-02-10T10:00","schedule"],
+  "revision":["2027-02-11T09:30","2027-02-11T10:00","2027-01"]
+ },
+ "expected":{"2026-11":"2026-12-10","2026-12":"2027-01-13","2027-01":"2027-02-11"},
+ "compare":"First valid in-window December observation vs later public versions and next issue previous-month column. Require explicit announcement date and embargo. Never promote a later response to the first slot. Changes to schedule require new freeze."
+}

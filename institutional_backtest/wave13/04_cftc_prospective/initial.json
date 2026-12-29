@@ -1,0 +1,45 @@
+{
+  "actual_publication": null,
+  "independent_witness": false,
+  "index": {
+    "listed_2026": true,
+    "listed_2027": false
+  },
+  "prospective_days": 0,
+  "receipts": [
+    {
+      "http": "200",
+      "kind": "schedule",
+      "rc": 0,
+      "received": "2026-12-29T05:38:11.721179+00:00",
+      "sha256": "6fea3d48ba1e2167fd64ee6b5a76a601e31c0f1c554f8d49cd00c5c8b0bc71f1",
+      "size": 43218,
+      "start": "2026-12-29T05:38:06.759890+00:00",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
+    },
+    {
+      "http": "200",
+      "kind": "index",
+      "rc": 0,
+      "received": "2026-12-29T05:38:14.826494+00:00",
+      "sha256": "f1ebb05cbe804922075e731ac8d9e58237efc81e0b8d7d6a565e574f9ed3d398",
+      "size": 79869,
+      "start": "2026-12-29T05:38:11.723077+00:00",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm"
+    }
+  ],
+  "schedule": {
+    "dates_digest": "f462facee79895f8aea41877804186da0f560039d54a250f70d17fa1a94157d3",
+    "delayed": [
+      "2027-01-04",
+      "2027-06-21",
+      "2027-11-15",
+      "2027-11-29",
+      "2027-12-27"
+    ],
+    "delayed_wednesdays": [],
+    "missing": [],
+    "total": 104,
+    "wednesdays": 52
+  }
+}

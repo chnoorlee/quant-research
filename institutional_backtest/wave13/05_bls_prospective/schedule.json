@@ -1,0 +1,48 @@
+{
+  "scheduled": false,
+  "timezone": "UTC",
+  "jobs": [
+    {
+      "command": "python bls_watch.py check",
+      "start": "2027-01-12T14:00:00+00:00",
+      "recommended": "2027-01-12T14:01:00+00:00",
+      "end_exclusive": "2027-01-12T15:00:00+00:00"
+    },
+    {
+      "command": "python bls_watch.py first",
+      "start": "2027-01-13T13:31:00+00:00",
+      "recommended": "2027-01-13T13:32:00+00:00",
+      "end_exclusive": "2027-01-13T13:36:00+00:00"
+    },
+    {
+      "command": "python bls_watch.py second",
+      "start": "2027-01-13T13:40:00+00:00",
+      "recommended": "2027-01-13T13:41:00+00:00",
+      "end_exclusive": "2027-01-13T13:45:00+00:00"
+    },
+    {
+      "command": "python bls_watch.py third",
+      "start": "2027-01-13T14:30:00+00:00",
+      "recommended": "2027-01-13T14:31:00+00:00",
+      "end_exclusive": "2027-01-13T14:40:00+00:00"
+    },
+    {
+      "command": "python bls_watch.py review",
+      "start": "2027-01-14T15:00:00+00:00",
+      "recommended": "2027-01-14T15:01:00+00:00",
+      "end_exclusive": "2027-01-14T16:00:00+00:00"
+    },
+    {
+      "command": "python bls_watch.py recheck",
+      "start": "2027-02-10T14:00:00+00:00",
+      "recommended": "2027-02-10T14:01:00+00:00",
+      "end_exclusive": "2027-02-10T15:00:00+00:00"
+    },
+    {
+      "command": "python bls_watch.py revision",
+      "start": "2027-02-11T14:30:00+00:00",
+      "recommended": "2027-02-11T14:31:00+00:00",
+      "end_exclusive": "2027-02-11T15:00:00+00:00"
+    }
+  ]
+}

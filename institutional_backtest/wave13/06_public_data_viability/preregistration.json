@@ -1,0 +1,9 @@
+{
+ "registered_utc_host":"2026-12-29T05:37:37Z",
+ "base_tree":"69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+ "worker":"06_public_data_viability","candidate_ids":[],"nonbaseline_trials":0,
+ "scope":"Public source admissibility, no alpha screen. Review academic portfolio libraries, government rates versus cash flows, stock panels and data rights before reading numerical samples. No WRDS or licensed private data. Code and permitted metadata only.",
+ "diagnostic":"First four regular 13-week US Treasury bills auctioned in January 2024 on January 2, 8, 16, 22. Official results only. For each require dated auction, issue, maturity, CUSIP, discount rate, quoted price per 100. Compute 100/P - 1 gross contractual hold-to-maturity, cross-check rounded P=100*(1-d*days/360) within 0.000001. Require 4/4, no substitution or imputing failed records. No compounding overlapping bills or claims about fills.",
+ "gates":"Only verified official or clearly open numerical material. Academic return series require documented purpose-specific rights, frequency and vintage. AI and redistribution separately checked. No stock approval without PIT membership, delistings, actions, original executable opens, calibrated costs, independent receipt and replay.",
+ "statistics":"Zero tests, no forecast, no portfolio, no fees modeled. Future candidates require locked primary endpoint, all attempts counted with whole-batch BH and global Bonferroni, independent untouched time and frozen acceptance contract. No live activity."
+}

@@ -1,0 +1,13 @@
+{
+ "candidate_id":"w13_us_style_risk_balance_v1",
+ "utc":"2026-12-29 05:38:33 UTC",
+ "attempts":1,
+ "hypothesis":"Persistent volatility differences concentrate equal-budget risk. Reallocating towards low trailing risk should reduce volatility by >=5% without giving up mean net spread return, relative to static equal style weights.",
+ "primary":"French US FF5 2x3 monthly July 2025 archived release only. All four non-market spreads SMB HML RMW CMA in published orientation; percent /100. No selection or sign changes. Historical aggregate research only. No alternate winner.",
+ "audit":"July 2024 same archive same columns, through 2023-12 for vintage robustness only. Require unchanged decision and <0.05 absolute change in pooled Sharpe difference on common interval. OSAP license check only, different portfolios not substitutes.",
+ "periods":"Development 1964-01 to 1993-12; validation 1994-01 to 2008-12; sealed chronological historical veto 2009-01 to 2024-12. Each segment starts fresh with 37 monthly warmup rows; no overlap or cross-boundary lookback. Not independent prospective data.",
+ "allocation":"At t use inverse sample standard deviation over exactly 36 months t-37 through t-2 inclusive, normalized to unit total overlay notional, rebalance monthly. Baseline 1/4 each. No optimization. Missing, duplicated, sentinel, invalid or incomplete intervals block.",
+ "cost":"Monthly spread notional resets, 0/10/25/50 bp each unit absolute overlay weight change, initial and final full cost for both in each split, plus fixed 100 bp annual drag both as sensitivity proxy at all tiers. Internal stock trades, impact, financing, borrow and fills unavailable. Not security-level net performance.",
+ "gates":"Per segment: 10bp overlay annual Sharpe >=0.50, >=0.10 above equal, annual volatility <=95% of equal, annualized mean spread advantage positive, max compounded monthly drawdown <=25%, 25bp Sharpe >=0. Per segment one-sided HAC Bartlett 6 intercept of net candidate regressed on net equal and market excess must be positive and p<0.05/global count (at least 2), BH within batch. Gaussian asymptotic. Also show paired circular 12-month block bootstrap 95% interval on Sharpe difference, 2000 draws, seed 1301+split index. Development failure binding, later veto only. No promotion even if historical pass. No alternative trials.",
+ "boundaries":"No raw returns to AI, logs or repository; deterministic local statistics only. No claims of observed executions, independent publisher or live alpha."
+}

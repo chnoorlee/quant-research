@@ -1,0 +1,22 @@
+{
+  "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+  "retrieved_utc": "2026-12-29T05:38:14.324297+00:00",
+  "sha256": "6416c0c679f8fa99a1bf8ad0b701b98913a09dd7eee14ef3a927c6af37abadbb",
+  "scope": "Derived schedule only. 14 dates shown, 2 elapsed and excluded. Local retrieval clock is not independently anchored.",
+  "timezone": "America/New_York",
+  "dates": [
+    "2027-01-08",
+    "2027-02-05",
+    "2027-03-05",
+    "2027-04-02",
+    "2027-05-07",
+    "2027-06-04",
+    "2027-07-02",
+    "2027-08-06",
+    "2027-09-03",
+    "2027-10-08",
+    "2027-11-05",
+    "2027-12-03"
+  ],
+  "time": "08:30"
+}

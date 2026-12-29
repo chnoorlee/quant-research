@@ -1,0 +1,26 @@
+[
+  {
+    "denominator": 60,
+    "assumed_annual_vol": 0.1,
+    "required_monthly_mean_bp": 131.96,
+    "single_series_80pct_power_mean_bp": 160.59
+  },
+  {
+    "denominator": 60,
+    "assumed_annual_vol": 0.2,
+    "required_monthly_mean_bp": 238.92,
+    "single_series_80pct_power_mean_bp": 296.19
+  },
+  {
+    "denominator": 100,
+    "assumed_annual_vol": 0.1,
+    "required_monthly_mean_bp": 136.95,
+    "single_series_80pct_power_mean_bp": 165.58
+  },
+  {
+    "denominator": 100,
+    "assumed_annual_vol": 0.2,
+    "required_monthly_mean_bp": 248.89,
+    "single_series_80pct_power_mean_bp": 306.16
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "base": "f6a72cc1b28d6fe287c8e4b3783fdb2cc44ef420",
+  "public_base": "98580defc813d58cf061dcdf1fd127f049ef0f0a",
+  "tree": "69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+  "freeze": "1c2af767b0071653fc00803750074e876d625374",
+  "sources": "baseline.json",
+  "license": "https://www.bls.gov/bls/linksite.htm",
+  "acquisition": "python -c 'import bls_watch as b; b.capture(\"calendar\"); b.capture(\"baseline\")' (one-time before sealing, not rerunnable)",
+  "commands": [
+    "python bls_watch.py report",
+    "python -m unittest -v test_w13_bls"
+  ],
+  "tests": "10 passed; on-host baseline replay identical",
+  "sha256": {
+    "../../wave12/05_us_macro_energy/audit_bls.py": "eed5f27006a5c04283a24b841f2d3489803b16324f698640ffa01b076430adf8",
+    "../../wave12/05_us_macro_energy/collect_bls.py": "884c2418b2850d4cea478a64d064674598eb7badb3728fbaea70a195d94dc3d9",
+    ".gitignore": "01c9c7cf0f94237049af1ffb52110b959311cb4afe36ae333e2436a09ff1cddf",
+    "README.md": "bedd06ee92cb79995fe87f0c6fbba55a98a3fb0bc06addd9c0553d7fe94ea852",
+    "REVIEW.md": "01544f0a94e834c437af4647cb7a1fe91802f3dda6866e212e8b623be84722df",
+    "baseline.json": "69a78b3b701ba82ff2644f8bbd790c716d617d0193d029580be765262ca45ef5",
+    "bls_watch.py": "56ee329f41ee692e480d7c2bf5a1046fe74cc35abe5d55a575424906ea6f4c43",
+    "candidate_ledger.json": "f865033012f140fb1a2e93d848cf2a1a9d9756d3c68a288b7f1fb0a6c2940c72",
+    "preregistration.json": "3856041262d371380395b8d30516fb7d53edf5ec5f10206983480389134c1985",
+    "schedule.json": "0d320c3a8585b2e0c7aa3f816b06aba91e27da95167f60fd1c4abb3434ebdad2",
+    "test_w13_bls.py": "113e6c8331701fb988b1bad139ddbf34c8c31c31333fe48ace4fcbab0637c95c"
+  }
+}

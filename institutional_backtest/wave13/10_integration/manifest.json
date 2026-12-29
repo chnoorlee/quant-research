@@ -1,0 +1,36 @@
+{
+  "base": "98580defc813d58cf061dcdf1fd127f049ef0f0a",
+  "base_tree": "69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+  "scope": "public timing, metadata, aggregate summary audit only",
+  "tests": {
+    "01": 12,
+    "04": 12,
+    "05": 10,
+    "06": 9,
+    "07": 12,
+    "10": 21
+  },
+  "sha256": {
+    "GUIDE.md": "d480824c04c38aab491f4e2f8999421267d4eaacf4798f381ca1eeac7b3bc0e6",
+    "NEXT_STUDY.md": "502dafae99837a8e1945ff8cc4a6660f600bbc6a81e0d7639908c2467e1c9d1d",
+    "OPERATIONS.md": "a368dc85aa22da56d213e9e5399a30beba45080eda27abf0f1271b395d1635ba",
+    "README.md": "5cee7802d263809fe7115d78972cbe849c5a2ddb8c1be46748fe963b60ef8a43",
+    "REPORT.md": "dcddb84e272b26f97bc4fe958e38d4d867d5ad485e2013f7bb0f9fd8fbd81a74",
+    "WORKER_DONE.md": "7bff49d4edef80afe067fc337c4add463d2ff377f6cabae61c23564b1b9deb7d",
+    "accept13.py": "59423f319afc8065687a0366e828f69eddd6daac988ab48d4ec827091a3751f2",
+    "agenda.json": "59a26a9952a21c1f1e1c1436ec5c0b35f34eabfb57427bcbe83ab67d75f9384c",
+    "agenda13.py": "f8b533e53ea5dc2f0d3f9dad7faddddeb5ebed492e888665af6ba6f22a16611d",
+    "candidate_ledger.json": "ee6ec18f4e5e14d4658b13790b67b730ed49bc19b2288bef2f0881ab61926499",
+    "director13.py": "7d5e37753e9810838d414340a96074c56b1fb70402fb63c40ff5222561cb5706",
+    "global_ledger.json": "bac26f970b6a892c522298fbdc4702905a05d424ea2d84626aa074cca23226f9",
+    "observe13.py": "7dbd6dabe94b6bf910ce37131525950856352c7243dbeacfeddc1a5a5079ae4d",
+    "peers.json": "890add18cfa18142a13290e3a45e544d35a5158c08edd32b82327fb206596402",
+    "preregistration.json": "4af772da76807e9e412003467b0fbcca1ed25b7ea303ba58b36495635e953ced",
+    "run_checks.py": "7bb798ac10084c84c8eaeb618119f6654c3c9123fdbd132808683413c50068dd",
+    "schedule.json": "790895e3f303ccca79058bfc9e8884d3a0ba95ee9d68604744ad46ff8fc3e667",
+    "slots.json": "de082fd917b21424e40c77680ab46638a879cc5f04b6e856ef9216cab22b88a6",
+    "test_director13.py": "b29dc011867ff2b3bce2c9ce03c0078161769873560a8f675693884701a98906",
+    "test_independent13.py": "93d3ee36b2a353c20d842f05cbcfac2efa2baa4f406de9fadd92101259a5f45b",
+    "test_observe13.py": "8d1f4cb6c7ea0092e47d72396b2c32773605c7fbe7a4bae6f2f693d2d106d70b"
+  }
+}

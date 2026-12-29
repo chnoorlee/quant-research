@@ -1,0 +1,23 @@
+{
+  "id": "W13_DIRECTOR_RECEIPT_V1",
+  "frozen_utc": "2026-12-29T05:37:45Z",
+  "base_tree": "69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+  "baseline": "f6a72cc1b28d6fe287c8e4b3783fdb2cc44ef420",
+  "remote_equivalent": "98580defc813d58cf061dcdf1fd127f049ef0f0a",
+  "contract_sha256": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+  "ledger_sha256": "2be83d56d3134625d4a3aaf435cd022001ab53d2065f535450d6e2af4d15f260",
+  "prior": 58, "prior_floor": 59, "reserved": 5, "peers": 5,
+  "budget": "Five pooled primary nonbaseline attempts. Count every variant and conditional branch even if unavailable. No refunds. Overflow blocks batch. BH within max(5,N), Bonferroni across 59+max(5,N), both strictly <0.05. Unverified p occupies a slot at one, observed field stays null. Additional stricter worker gates apply.",
+  "tracks": {
+    "feasibility": "No admissible observations or returns. Keep gaps and nulls.",
+    "aggregate_history": "Descriptive economic evidence for published portfolios or proxies only. No stock or execution inference, never counts paper days.",
+    "security_history": "Original frozen contract plus independent permission, pre-access protocol, PIT, delisting and action history, clock and full costed execution, risk, capacity and dual engine replay required. Development selection only. Veto only on purged later splits.",
+    "paper": "Independent custody, immutable freeze plus 252 or more fresh verified sessions. Manual review only, always zero capital."
+  },
+  "screen": "One frozen directional test per hypothesis, dependence-aware, positive net contrasts at base and 25 bp stress in each chronological split, PBO and loss probability <=0.5, base Sharpe >=0.5, stress Sharpe >=0, drawdown <=25%. Missing data or thresholds preclude promotion. No selection on known outcomes.",
+  "diagnostic": "First local availability of BLS Employment Situation releases may differ from scheduled dissemination. Feasibility only. Zero alpha trials. Inspect official reuse policy before calendar. Bind the next up to 12 strictly future published dates to reference month, Eastern time and immutable calendar digest. One optional local check per eligible release from +60 through +600 seconds, no retry, no credential, no network by default, no redirects or backfill. Missing schedules, invalid embargoes, unexpected release IDs, cached responses or missing rights fail closed. Local bytes never establish first publication or external witness status.",
+  "policy": "https://www.bls.gov/bls/linksite.htm",
+  "schedule": "https://www.bls.gov/schedule/news_release/empsit.htm",
+  "signal": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "deliverables": "Only public references, derived diagnostics, code and synthetic test cases. No raw redistribution, fees, brokerage, tasks installed or automatic trading."
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240102_1.pdf",
+    "observed_host_utc": "2026-12-29T05:39:29.649903+00:00",
+    "sha256": "6d84832418d9acb3e5a26c169c9ffb53cae2fbff78555545fe853dc80bfc72a4",
+    "size": 57113,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:31:05 GMT",
+    "facts": {
+      "auction": "2024-01-02",
+      "issue": "2024-01-04",
+      "maturity": "2024-04-04",
+      "security": "912797GZ4",
+      "discount_pct": "5.245",
+      "price": "98.674181"
+    }
+  },
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240108_2.pdf",
+    "observed_host_utc": "2026-12-29T05:39:32.819308+00:00",
+    "sha256": "eedd98010a00d5f4e2f0bd28a87cedfb9c76013620342efe74173c878d2338ec",
+    "size": 57123,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:32:24 GMT",
+    "facts": {
+      "auction": "2024-01-08",
+      "issue": "2024-01-11",
+      "maturity": "2024-04-11",
+      "security": "912797HF7",
+      "discount_pct": "5.235",
+      "price": "98.676708"
+    }
+  },
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240116_2.pdf",
+    "observed_host_utc": "2026-12-29T05:39:36.614719+00:00",
+    "sha256": "c08d8dfe70c06a914cd1ba381acbd3410bb8f30c64d8a065fc52055c498a1c87",
+    "size": 57115,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:31:21 GMT",
+    "facts": {
+      "auction": "2024-01-16",
+      "issue": "2024-01-18",
+      "maturity": "2024-04-18",
+      "security": "912796CX5",
+      "discount_pct": "5.225",
+      "price": "98.679236"
+    }
+  },
+  {
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240122_2.pdf",
+    "observed_host_utc": "2026-12-29T05:39:39.986353+00:00",
+    "sha256": "7b597ad10a04452667c226e6b30897dcea7f4b341356bbdca1d68e3d074bb539",
+    "size": 57127,
+    "status": 200,
+    "modified": "Fri, 22 May 2026 15:32:19 GMT",
+    "facts": {
+      "auction": "2024-01-22",
+      "issue": "2024-01-25",
+      "maturity": "2024-04-25",
+      "security": "912797HG5",
+      "discount_pct": "5.225",
+      "price": "98.679236"
+    }
+  }
+]

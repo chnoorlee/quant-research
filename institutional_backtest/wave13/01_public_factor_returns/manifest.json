@@ -1,0 +1,35 @@
+{
+  "base": "98580defc813d58cf061dcdf1fd127f049ef0f0a",
+  "base_tree": "69f1c85dac87aa8fdd1c0c63eaae049990f2876c",
+  "preregistration": "9a96e8e",
+  "budget": "ff342d4",
+  "before_review": "371ad28",
+  "sources": [
+    "SOURCES.md",
+    "availability.json"
+  ],
+  "license": "academic summary statistics only; no data redistribution",
+  "runtime": "Python 3.12.16 NumPy 2.3.5",
+  "commands": [
+    "python -B french.py > availability.json (initial metadata only; do not replace pins)",
+    "python -B research.py",
+    "python -B -m unittest -v test_public_factor_returns",
+    "python -B research.py | cmp - results.json"
+  ],
+  "test_status": "12 passed; byte-identical replay",
+  "new_candidates": 1,
+  "verified_days": 0,
+  "sha256": {
+    "README.md": "8709e180929ebd07c130a2e1553f7007ec6ff31d063fc24d8ff23de643ca6927",
+    "REVIEW.md": "be8c1fc1d900230f86dcf4d826301ae77a98d2378d46b1f3d16f444fdd09fc7c",
+    "SOURCES.md": "722c3c83447b8c7dcb4dab2cad057325871d09252ec7b4c4a6a76aff2520b1bf",
+    "availability.json": "c091952950f6083cbb96a83b52ce854a6c423212e9d532c09e5ea754849fcda1",
+    "budget.json": "3964044e1daacc0ee2c06af9ea929aa4763beb19cdec40d18cffca1c7a6c9fa9",
+    "candidate_ledger.json": "47d8eaddc57be6d3ad13bcada0df45582e8c8204df6d5c7290b9bdab8a3314ad",
+    "french.py": "cb301125d5891e76d0938664011a78aa889ae9cc0670f5860f919f9752dd78bb",
+    "preregistration.json": "fba92cafd5a3dff8fe7cf32fd7116f4f4ac484c293bd23ee6e86b8deedac1d00",
+    "research.py": "50562e2b431c8c4c21f7825cd54ccb501cba5ce8d0fdb7fb8249d33ff872880c",
+    "results.json": "4870ee23d724c6d16f22c28be575156174732f94b25fbdcfc0c05bd55ca1a737",
+    "test_public_factor_returns.py": "490c58ee25925541534ef3f47418ff094af4fd85df47392bcbf6f3b364ecfb21"
+  }
+}

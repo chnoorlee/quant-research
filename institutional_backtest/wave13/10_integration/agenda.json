@@ -1,0 +1,645 @@
+{
+  "installed": false,
+  "independently_witnessed": 0,
+  "windows": [
+    {
+      "source": "CFTC",
+      "step": "1",
+      "earliest_utc": "2027-01-06T20:35:00+00:00",
+      "target_utc": "2027-01-06T20:35:00+00:00",
+      "target_beijing": "2027-01-07T04:35:00+08:00",
+      "end_utc": "2027-01-06T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2026-12",
+      "earliest_utc": "2027-01-08T13:31:00+00:00",
+      "target_utc": "2027-01-08T13:32:00+00:00",
+      "target_beijing": "2027-01-08T21:32:00+08:00",
+      "end_utc": "2027-01-08T13:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "BLS_CPI",
+      "step": "check",
+      "earliest_utc": "2027-01-12T14:00:00+00:00",
+      "target_utc": "2027-01-12T14:01:00+00:00",
+      "target_beijing": "2027-01-12T22:01:00+08:00",
+      "end_utc": "2027-01-12T15:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_CPI",
+      "step": "first",
+      "earliest_utc": "2027-01-13T13:31:00+00:00",
+      "target_utc": "2027-01-13T13:32:00+00:00",
+      "target_beijing": "2027-01-13T21:32:00+08:00",
+      "end_utc": "2027-01-13T13:36:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_CPI",
+      "step": "second",
+      "earliest_utc": "2027-01-13T13:40:00+00:00",
+      "target_utc": "2027-01-13T13:41:00+00:00",
+      "target_beijing": "2027-01-13T21:41:00+08:00",
+      "end_utc": "2027-01-13T13:45:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_CPI",
+      "step": "third",
+      "earliest_utc": "2027-01-13T14:30:00+00:00",
+      "target_utc": "2027-01-13T14:31:00+00:00",
+      "target_beijing": "2027-01-13T22:31:00+08:00",
+      "end_utc": "2027-01-13T14:40:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "2",
+      "earliest_utc": "2027-01-13T20:35:00+00:00",
+      "target_utc": "2027-01-13T20:35:00+00:00",
+      "target_beijing": "2027-01-14T04:35:00+08:00",
+      "end_utc": "2027-01-13T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_CPI",
+      "step": "review",
+      "earliest_utc": "2027-01-14T15:00:00+00:00",
+      "target_utc": "2027-01-14T15:01:00+00:00",
+      "target_beijing": "2027-01-14T23:01:00+08:00",
+      "end_utc": "2027-01-14T16:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "3",
+      "earliest_utc": "2027-01-20T20:35:00+00:00",
+      "target_utc": "2027-01-20T20:35:00+00:00",
+      "target_beijing": "2027-01-21T04:35:00+08:00",
+      "end_utc": "2027-01-20T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "4",
+      "earliest_utc": "2027-01-27T20:35:00+00:00",
+      "target_utc": "2027-01-27T20:35:00+00:00",
+      "target_beijing": "2027-01-28T04:35:00+08:00",
+      "end_utc": "2027-01-27T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "5",
+      "earliest_utc": "2027-02-03T20:35:00+00:00",
+      "target_utc": "2027-02-03T20:35:00+00:00",
+      "target_beijing": "2027-02-04T04:35:00+08:00",
+      "end_utc": "2027-02-03T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-01",
+      "earliest_utc": "2027-02-05T13:31:00+00:00",
+      "target_utc": "2027-02-05T13:32:00+00:00",
+      "target_beijing": "2027-02-05T21:32:00+08:00",
+      "end_utc": "2027-02-05T13:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "BLS_CPI",
+      "step": "recheck",
+      "earliest_utc": "2027-02-10T14:00:00+00:00",
+      "target_utc": "2027-02-10T14:01:00+00:00",
+      "target_beijing": "2027-02-10T22:01:00+08:00",
+      "end_utc": "2027-02-10T15:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "6",
+      "earliest_utc": "2027-02-10T20:35:00+00:00",
+      "target_utc": "2027-02-10T20:35:00+00:00",
+      "target_beijing": "2027-02-11T04:35:00+08:00",
+      "end_utc": "2027-02-10T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_CPI",
+      "step": "revision",
+      "earliest_utc": "2027-02-11T14:30:00+00:00",
+      "target_utc": "2027-02-11T14:31:00+00:00",
+      "target_beijing": "2027-02-11T22:31:00+08:00",
+      "end_utc": "2027-02-11T15:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "7",
+      "earliest_utc": "2027-02-17T20:35:00+00:00",
+      "target_utc": "2027-02-17T20:35:00+00:00",
+      "target_beijing": "2027-02-18T04:35:00+08:00",
+      "end_utc": "2027-02-17T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "8",
+      "earliest_utc": "2027-02-24T20:35:00+00:00",
+      "target_utc": "2027-02-24T20:35:00+00:00",
+      "target_beijing": "2027-02-25T04:35:00+08:00",
+      "end_utc": "2027-02-24T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "9",
+      "earliest_utc": "2027-03-03T20:35:00+00:00",
+      "target_utc": "2027-03-03T20:35:00+00:00",
+      "target_beijing": "2027-03-04T04:35:00+08:00",
+      "end_utc": "2027-03-03T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-02",
+      "earliest_utc": "2027-03-05T13:31:00+00:00",
+      "target_utc": "2027-03-05T13:32:00+00:00",
+      "target_beijing": "2027-03-05T21:32:00+08:00",
+      "end_utc": "2027-03-05T13:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "10",
+      "earliest_utc": "2027-03-10T20:35:00+00:00",
+      "target_utc": "2027-03-10T20:35:00+00:00",
+      "target_beijing": "2027-03-11T04:35:00+08:00",
+      "end_utc": "2027-03-10T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "11",
+      "earliest_utc": "2027-03-17T19:35:00+00:00",
+      "target_utc": "2027-03-17T19:35:00+00:00",
+      "target_beijing": "2027-03-18T03:35:00+08:00",
+      "end_utc": "2027-03-17T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "12",
+      "earliest_utc": "2027-03-24T19:35:00+00:00",
+      "target_utc": "2027-03-24T19:35:00+00:00",
+      "target_beijing": "2027-03-25T03:35:00+08:00",
+      "end_utc": "2027-03-24T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "13",
+      "earliest_utc": "2027-03-31T19:35:00+00:00",
+      "target_utc": "2027-03-31T19:35:00+00:00",
+      "target_beijing": "2027-04-01T03:35:00+08:00",
+      "end_utc": "2027-03-31T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-03",
+      "earliest_utc": "2027-04-02T12:31:00+00:00",
+      "target_utc": "2027-04-02T12:32:00+00:00",
+      "target_beijing": "2027-04-02T20:32:00+08:00",
+      "end_utc": "2027-04-02T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "14",
+      "earliest_utc": "2027-04-07T19:35:00+00:00",
+      "target_utc": "2027-04-07T19:35:00+00:00",
+      "target_beijing": "2027-04-08T03:35:00+08:00",
+      "end_utc": "2027-04-07T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "15",
+      "earliest_utc": "2027-04-14T19:35:00+00:00",
+      "target_utc": "2027-04-14T19:35:00+00:00",
+      "target_beijing": "2027-04-15T03:35:00+08:00",
+      "end_utc": "2027-04-14T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "16",
+      "earliest_utc": "2027-04-21T19:35:00+00:00",
+      "target_utc": "2027-04-21T19:35:00+00:00",
+      "target_beijing": "2027-04-22T03:35:00+08:00",
+      "end_utc": "2027-04-21T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "17",
+      "earliest_utc": "2027-04-28T19:35:00+00:00",
+      "target_utc": "2027-04-28T19:35:00+00:00",
+      "target_beijing": "2027-04-29T03:35:00+08:00",
+      "end_utc": "2027-04-28T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "18",
+      "earliest_utc": "2027-05-05T19:35:00+00:00",
+      "target_utc": "2027-05-05T19:35:00+00:00",
+      "target_beijing": "2027-05-06T03:35:00+08:00",
+      "end_utc": "2027-05-05T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-04",
+      "earliest_utc": "2027-05-07T12:31:00+00:00",
+      "target_utc": "2027-05-07T12:32:00+00:00",
+      "target_beijing": "2027-05-07T20:32:00+08:00",
+      "end_utc": "2027-05-07T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "19",
+      "earliest_utc": "2027-05-12T19:35:00+00:00",
+      "target_utc": "2027-05-12T19:35:00+00:00",
+      "target_beijing": "2027-05-13T03:35:00+08:00",
+      "end_utc": "2027-05-12T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "20",
+      "earliest_utc": "2027-05-19T19:35:00+00:00",
+      "target_utc": "2027-05-19T19:35:00+00:00",
+      "target_beijing": "2027-05-20T03:35:00+08:00",
+      "end_utc": "2027-05-19T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "21",
+      "earliest_utc": "2027-05-26T19:35:00+00:00",
+      "target_utc": "2027-05-26T19:35:00+00:00",
+      "target_beijing": "2027-05-27T03:35:00+08:00",
+      "end_utc": "2027-05-26T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "22",
+      "earliest_utc": "2027-06-02T19:35:00+00:00",
+      "target_utc": "2027-06-02T19:35:00+00:00",
+      "target_beijing": "2027-06-03T03:35:00+08:00",
+      "end_utc": "2027-06-02T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-05",
+      "earliest_utc": "2027-06-04T12:31:00+00:00",
+      "target_utc": "2027-06-04T12:32:00+00:00",
+      "target_beijing": "2027-06-04T20:32:00+08:00",
+      "end_utc": "2027-06-04T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "23",
+      "earliest_utc": "2027-06-09T19:35:00+00:00",
+      "target_utc": "2027-06-09T19:35:00+00:00",
+      "target_beijing": "2027-06-10T03:35:00+08:00",
+      "end_utc": "2027-06-09T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "24",
+      "earliest_utc": "2027-06-16T19:35:00+00:00",
+      "target_utc": "2027-06-16T19:35:00+00:00",
+      "target_beijing": "2027-06-17T03:35:00+08:00",
+      "end_utc": "2027-06-16T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "25",
+      "earliest_utc": "2027-06-23T19:35:00+00:00",
+      "target_utc": "2027-06-23T19:35:00+00:00",
+      "target_beijing": "2027-06-24T03:35:00+08:00",
+      "end_utc": "2027-06-23T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "26",
+      "earliest_utc": "2027-06-30T19:35:00+00:00",
+      "target_utc": "2027-06-30T19:35:00+00:00",
+      "target_beijing": "2027-07-01T03:35:00+08:00",
+      "end_utc": "2027-06-30T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-06",
+      "earliest_utc": "2027-07-02T12:31:00+00:00",
+      "target_utc": "2027-07-02T12:32:00+00:00",
+      "target_beijing": "2027-07-02T20:32:00+08:00",
+      "end_utc": "2027-07-02T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "27",
+      "earliest_utc": "2027-07-07T19:35:00+00:00",
+      "target_utc": "2027-07-07T19:35:00+00:00",
+      "target_beijing": "2027-07-08T03:35:00+08:00",
+      "end_utc": "2027-07-07T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "28",
+      "earliest_utc": "2027-07-14T19:35:00+00:00",
+      "target_utc": "2027-07-14T19:35:00+00:00",
+      "target_beijing": "2027-07-15T03:35:00+08:00",
+      "end_utc": "2027-07-14T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "29",
+      "earliest_utc": "2027-07-21T19:35:00+00:00",
+      "target_utc": "2027-07-21T19:35:00+00:00",
+      "target_beijing": "2027-07-22T03:35:00+08:00",
+      "end_utc": "2027-07-21T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "30",
+      "earliest_utc": "2027-07-28T19:35:00+00:00",
+      "target_utc": "2027-07-28T19:35:00+00:00",
+      "target_beijing": "2027-07-29T03:35:00+08:00",
+      "end_utc": "2027-07-28T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "31",
+      "earliest_utc": "2027-08-04T19:35:00+00:00",
+      "target_utc": "2027-08-04T19:35:00+00:00",
+      "target_beijing": "2027-08-05T03:35:00+08:00",
+      "end_utc": "2027-08-04T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-07",
+      "earliest_utc": "2027-08-06T12:31:00+00:00",
+      "target_utc": "2027-08-06T12:32:00+00:00",
+      "target_beijing": "2027-08-06T20:32:00+08:00",
+      "end_utc": "2027-08-06T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "32",
+      "earliest_utc": "2027-08-11T19:35:00+00:00",
+      "target_utc": "2027-08-11T19:35:00+00:00",
+      "target_beijing": "2027-08-12T03:35:00+08:00",
+      "end_utc": "2027-08-11T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "33",
+      "earliest_utc": "2027-08-18T19:35:00+00:00",
+      "target_utc": "2027-08-18T19:35:00+00:00",
+      "target_beijing": "2027-08-19T03:35:00+08:00",
+      "end_utc": "2027-08-18T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "34",
+      "earliest_utc": "2027-08-25T19:35:00+00:00",
+      "target_utc": "2027-08-25T19:35:00+00:00",
+      "target_beijing": "2027-08-26T03:35:00+08:00",
+      "end_utc": "2027-08-25T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "35",
+      "earliest_utc": "2027-09-01T19:35:00+00:00",
+      "target_utc": "2027-09-01T19:35:00+00:00",
+      "target_beijing": "2027-09-02T03:35:00+08:00",
+      "end_utc": "2027-09-01T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-08",
+      "earliest_utc": "2027-09-03T12:31:00+00:00",
+      "target_utc": "2027-09-03T12:32:00+00:00",
+      "target_beijing": "2027-09-03T20:32:00+08:00",
+      "end_utc": "2027-09-03T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "36",
+      "earliest_utc": "2027-09-08T19:35:00+00:00",
+      "target_utc": "2027-09-08T19:35:00+00:00",
+      "target_beijing": "2027-09-09T03:35:00+08:00",
+      "end_utc": "2027-09-08T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "37",
+      "earliest_utc": "2027-09-15T19:35:00+00:00",
+      "target_utc": "2027-09-15T19:35:00+00:00",
+      "target_beijing": "2027-09-16T03:35:00+08:00",
+      "end_utc": "2027-09-15T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "38",
+      "earliest_utc": "2027-09-22T19:35:00+00:00",
+      "target_utc": "2027-09-22T19:35:00+00:00",
+      "target_beijing": "2027-09-23T03:35:00+08:00",
+      "end_utc": "2027-09-22T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "39",
+      "earliest_utc": "2027-09-29T19:35:00+00:00",
+      "target_utc": "2027-09-29T19:35:00+00:00",
+      "target_beijing": "2027-09-30T03:35:00+08:00",
+      "end_utc": "2027-09-29T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "40",
+      "earliest_utc": "2027-10-06T19:35:00+00:00",
+      "target_utc": "2027-10-06T19:35:00+00:00",
+      "target_beijing": "2027-10-07T03:35:00+08:00",
+      "end_utc": "2027-10-06T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-09",
+      "earliest_utc": "2027-10-08T12:31:00+00:00",
+      "target_utc": "2027-10-08T12:32:00+00:00",
+      "target_beijing": "2027-10-08T20:32:00+08:00",
+      "end_utc": "2027-10-08T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "41",
+      "earliest_utc": "2027-10-13T19:35:00+00:00",
+      "target_utc": "2027-10-13T19:35:00+00:00",
+      "target_beijing": "2027-10-14T03:35:00+08:00",
+      "end_utc": "2027-10-13T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "42",
+      "earliest_utc": "2027-10-20T19:35:00+00:00",
+      "target_utc": "2027-10-20T19:35:00+00:00",
+      "target_beijing": "2027-10-21T03:35:00+08:00",
+      "end_utc": "2027-10-20T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "43",
+      "earliest_utc": "2027-10-27T19:35:00+00:00",
+      "target_utc": "2027-10-27T19:35:00+00:00",
+      "target_beijing": "2027-10-28T03:35:00+08:00",
+      "end_utc": "2027-10-27T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "44",
+      "earliest_utc": "2027-11-03T19:35:00+00:00",
+      "target_utc": "2027-11-03T19:35:00+00:00",
+      "target_beijing": "2027-11-04T03:35:00+08:00",
+      "end_utc": "2027-11-03T20:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-10",
+      "earliest_utc": "2027-11-05T12:31:00+00:00",
+      "target_utc": "2027-11-05T12:32:00+00:00",
+      "target_beijing": "2027-11-05T20:32:00+08:00",
+      "end_utc": "2027-11-05T12:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "45",
+      "earliest_utc": "2027-11-10T20:35:00+00:00",
+      "target_utc": "2027-11-10T20:35:00+00:00",
+      "target_beijing": "2027-11-11T04:35:00+08:00",
+      "end_utc": "2027-11-10T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "46",
+      "earliest_utc": "2027-11-17T20:35:00+00:00",
+      "target_utc": "2027-11-17T20:35:00+00:00",
+      "target_beijing": "2027-11-18T04:35:00+08:00",
+      "end_utc": "2027-11-17T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "47",
+      "earliest_utc": "2027-11-24T20:35:00+00:00",
+      "target_utc": "2027-11-24T20:35:00+00:00",
+      "target_beijing": "2027-11-25T04:35:00+08:00",
+      "end_utc": "2027-11-24T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "48",
+      "earliest_utc": "2027-12-01T20:35:00+00:00",
+      "target_utc": "2027-12-01T20:35:00+00:00",
+      "target_beijing": "2027-12-02T04:35:00+08:00",
+      "end_utc": "2027-12-01T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "BLS_EMPLOYMENT",
+      "step": "2027-11",
+      "earliest_utc": "2027-12-03T13:31:00+00:00",
+      "target_utc": "2027-12-03T13:32:00+00:00",
+      "target_beijing": "2027-12-03T21:32:00+08:00",
+      "end_utc": "2027-12-03T13:40:00+00:00",
+      "inclusive_end": true
+    },
+    {
+      "source": "CFTC",
+      "step": "49",
+      "earliest_utc": "2027-12-08T20:35:00+00:00",
+      "target_utc": "2027-12-08T20:35:00+00:00",
+      "target_beijing": "2027-12-09T04:35:00+08:00",
+      "end_utc": "2027-12-08T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "50",
+      "earliest_utc": "2027-12-15T20:35:00+00:00",
+      "target_utc": "2027-12-15T20:35:00+00:00",
+      "target_beijing": "2027-12-16T04:35:00+08:00",
+      "end_utc": "2027-12-15T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "51",
+      "earliest_utc": "2027-12-22T20:35:00+00:00",
+      "target_utc": "2027-12-22T20:35:00+00:00",
+      "target_beijing": "2027-12-23T04:35:00+08:00",
+      "end_utc": "2027-12-22T21:00:00+00:00",
+      "inclusive_end": false
+    },
+    {
+      "source": "CFTC",
+      "step": "52",
+      "earliest_utc": "2027-12-29T20:35:00+00:00",
+      "target_utc": "2027-12-29T20:35:00+00:00",
+      "target_beijing": "2027-12-30T04:35:00+08:00",
+      "end_utc": "2027-12-29T21:00:00+00:00",
+      "inclusive_end": false
+    }
+  ]
+}

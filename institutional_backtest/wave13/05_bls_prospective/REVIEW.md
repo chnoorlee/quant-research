@@ -1,0 +1,6 @@
+# Review
+
+1. A fresh calendar date cannot provide a release witness. Freeze slots before reading the rolling page and preserve each failed or partial request. The original date and reference-month checks are retained.
+2. Baseline acquisition returned HTTP 200 twice. The Wave 12 extraction matched Tables A and 1 but returned prose_match=false and scheduled_next=null on the November 2026 HTML. A new local wrapper recognizes the explicit monthly phrase and the updated publication wording. Same SHA-256, no refetch. Monthly −4.6% and the January 13 notice now both validate. Cross-check the December and January calendar entries separately from publication receipts.
+3. Reject stale or ambiguous responses and later substitution. Synthetic tests cover signed disagreements, time boundaries, calendar drift, digest corruption, lockout and later revisions. After the two real receipts were stored, baseline acquisition was disabled. CLI report replays the same bytes locally. The January and February actions remain unobserved. No synthetic output enters baseline.json.
+4. Outstanding limitations include machine persistence, local clock trust, potential web caching and absence of a signed independent observation chain. A missing state must block the live fetch path. No historical candidate or performance decision changes.

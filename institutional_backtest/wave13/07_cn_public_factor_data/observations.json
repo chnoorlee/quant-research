@@ -1,0 +1,72 @@
+{
+  "JKP": {
+    "url": "https://jkpfactors.com/data",
+    "required": [
+      "CC BY-NC 4.0",
+      "USD",
+      "Factor Returns"
+    ],
+    "external_witness": false,
+    "http": 200,
+    "sha256": "9532f5710e1a0beb6746db449f9842b05d925b403d99ab9c7af332d5ffb33ff9",
+    "found": [
+      "CC BY-NC 4.0",
+      "USD",
+      "Factor Returns"
+    ],
+    "all_markers": true,
+    "observed_utc": "2026-12-29T05:39:08.312968+00:00"
+  },
+  "JKP_MIGRATION": {
+    "url": "https://jkpfactors.com/release-notes",
+    "required": [
+      "SAS/R",
+      "Python"
+    ],
+    "external_witness": false,
+    "http": 200,
+    "error": "ValueError",
+    "status": null,
+    "observed_utc": "2026-12-29T05:39:10.758949+00:00"
+  },
+  "PKU": {
+    "url": "https://www.gsm.pku.edu.cn/finvc/info/1027/1147.htm",
+    "required": [
+      "factors_monthly_2025.xlsx",
+      "HML-FF3",
+      "\u5f15\u7528"
+    ],
+    "external_witness": false,
+    "error": "HTTPError",
+    "status": 503,
+    "observed_utc": "2026-12-29T05:39:14.621873+00:00"
+  },
+  "THU": {
+    "url": "https://xyfintech.pbcsf.tsinghua.edu.cn/info/1011/1112.htm",
+    "required": [
+      "426",
+      "2019/10/30"
+    ],
+    "external_witness": false,
+    "http": 200,
+    "sha256": "9ee8867a79aaa75e4b33e7663ba12fed5d4bf04aeec4e4e5c0983019e35221ea",
+    "found": [
+      "426",
+      "2019/10/30"
+    ],
+    "all_markers": true,
+    "observed_utc": "2026-12-29T05:39:18.574055+00:00"
+  },
+  "MINGSHI": {
+    "url": "https://en.mingshiim.com/database",
+    "required": [
+      "CH-3",
+      "monthly",
+      "202610"
+    ],
+    "external_witness": false,
+    "error": "HTTPError",
+    "status": 503,
+    "observed_utc": "2026-12-29T05:39:20.888976+00:00"
+  }
+}

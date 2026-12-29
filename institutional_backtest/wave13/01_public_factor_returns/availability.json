@@ -1,0 +1,22 @@
+[
+  {
+    "year": 2025,
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202025%20Update/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+    "utc": "2026-12-29T05:39:20.119853+00:00",
+    "status": 200,
+    "sha256": "42492fc7fe23de2c44058e77414e1d35c451bf8d289dfff75c5b80c2804324e2",
+    "size": 11681,
+    "modified": "Mon, 22 Sep 2025 19:07:26 GMT",
+    "months": 745
+  },
+  {
+    "year": 2024,
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/Historical_Archives/08%202024%20Update/ftp/F-F_Research_Data_5_Factors_2x3_CSV.zip",
+    "utc": "2026-12-29T05:39:25.239758+00:00",
+    "status": 200,
+    "sha256": "1fe2f152df67c30146bbf6ebcc9c81d09f67ce403f2e99dfd736817150e10b14",
+    "size": 11456,
+    "modified": "Tue, 01 Oct 2024 19:21:47 GMT",
+    "months": 733
+  }
+]

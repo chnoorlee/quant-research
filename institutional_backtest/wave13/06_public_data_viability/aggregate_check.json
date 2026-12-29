@@ -1,0 +1,16 @@
+{
+  "source": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/resolve/Data-Release-2026.10/Portfolios/Full%20Sets%20OP/PredictorLSretWide.parquet",
+  "http": 200,
+  "bytes_read": 1439671,
+  "sha256_read": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+  "status": "metadata_only",
+  "rows": 1200,
+  "series": 212,
+  "null_cells": 78871,
+  "nonfinite": 0,
+  "empty_series": 0,
+  "month_breaks": 0,
+  "first": "1926-01-30",
+  "last": "2025-12-31",
+  "observed_host_utc": "2026-12-29T05:42:20.624045+00:00"
+}
