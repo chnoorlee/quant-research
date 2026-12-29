@@ -1,0 +1,24 @@
+{
+  "base": "0aeeb5e052ea8056f310078124a14fa7c8a38180",
+  "base_tree": "ed38e0edd279a8c515899cde93acf59276fac081",
+  "registration": "cc124a80c47f439e65042be3c458589e23755d26",
+  "kernel": "c6828f4",
+  "runtime": "Python 3.12.16 numpy 2.3.5 scipy 1.17.0",
+  "license": "Self-generated synthetic data only; no external downloads",
+  "tests": "9 passed, 864 replicated counts and intervals",
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python -B calibration.py > results.json",
+    "OPENBLAS_NUM_THREADS=1 python -B -m unittest -v test_inference15"
+  ],
+  "sha256": {
+    "../../wave14/10_integration/NEXT_REVIEW.md": "088943e4da9cbbb938b1d505fa1cd36041727a622cbf4db4a9a7ad5c06caabf6",
+    "../../wave14/10_integration/STATISTICS.md": "86dde141c4467d2862f083d503a122bca47003f39b291284aafa56f0a11bf99f",
+    "README.md": "e0a9f1cc8c417f5e752b125cb676ee88e4416eaa866b4afc6d3ef21937b89311",
+    "REVIEW.md": "25cbe6f8fe3b87a5c17e6d259766733d177a7071117f38f89e6b2e4f570f6065",
+    "calibration.py": "4054325f0b085ea89f4a484cb1284c2da0f742851229305da8e26890695f6cff",
+    "candidate_ledger.json": "c29e5adac5ee3c392721939ce6d9b4bbb34a48ed37b4adbad939cb4b78878c6d",
+    "preregistration.json": "bc014fbc5e0d5edaf4b53b94e248d40a1c02cd66de6b0aed1050311ecdee2c17",
+    "results.json": "e9e56ee0c2321749d5563954666c0450d1cf7e4be500846f00c83abddff65871",
+    "test_inference15.py": "ccde158f813716fabc4c3d1697ed9be38f165f337cf65155360fba364a2c2ee2"
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "AbnormalAccruals":["https://cuhk.edu.hk/acy2/workshop/June2009Wasley/Xie_AR_01.pdf#page=12","Xie 2001, PDF p.12. Annual 1971–1992 interval only. No terminal month. Accrual persistence overlaps Sloan."],
+ "Accruals":["https://www.jstor.org/stable/248290","Sloan 1996. Stable identifier not DOI, no timing upgrade. Accrual persistence overlaps Xie."],
+ "AccrualsBM":["https://link.springer.com/article/10.1023/B:REQU.0000049321.34133.95","Bartov and Kim lead only. No verified accessible page. Accrual and value overlap."],
+ "Activism2":["https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2005.00819.x","Shared governance paper with Activism1. Not independent."],
+ "AnalystRevision":["https://rpc.cfainstitute.org/research/financial-analysts-journal/1984/earnings-expectations-and-security-prices","Hawkins et al., 1 September 1984, publisher abstract March 1975 to December 1980. Revision mapping and debut missing."],
+ "AnalystValue":["https://www.sciencedirect.com/science/article/pii/S0165410198000263","Shares Frankel and Lee paper with AOP. Cannot count twice."]
+}

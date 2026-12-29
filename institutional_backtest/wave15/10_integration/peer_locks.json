@@ -1,0 +1,26 @@
+{
+  "01_inference_calibration": {
+    "commit": "cc124a80c47f439e65042be3c458589e23755d26",
+    "filename": "institutional_backtest/wave15/01_inference_calibration/preregistration.json",
+    "sha256": "bc014fbc5e0d5edaf4b53b94e248d40a1c02cd66de6b0aed1050311ecdee2c17",
+    "timestamp": "2026-12-29T01:19:05-05:00"
+  },
+  "02_metadata_completion_a": {
+    "commit": "ee877576cd9a35baed8c14d12f7a15607f335b33",
+    "filename": "institutional_backtest/wave15/02_metadata_completion_a/preregistration.json",
+    "sha256": "afad22fffb87a471a9e71cc4560884b4c3290a43cbdcc1a0bd662387a73b361e",
+    "timestamp": "2026-12-29T01:18:36-05:00"
+  },
+  "03_metadata_completion_b": {
+    "commit": "09f3bf56a99735ceb654a540daf0668eaa99dc8d",
+    "filename": "institutional_backtest/wave15/03_metadata_completion_b/order.json",
+    "sha256": "98befd5da794f3b9de61b33f2fc0b887e37d52457836700b47215d783a24113f",
+    "timestamp": "2026-12-29T01:18:36-05:00"
+  },
+  "06_independent_calibration": {
+    "commit": "60aab7d62570dc752db4e75bdf7e4a692a934ddb",
+    "filename": "institutional_backtest/wave15/06_independent_calibration/preregistration.json",
+    "sha256": "6300224c9eb7b927c374acc4fa4c9e84ac309168139ec941a58c2ff8046540e0",
+    "timestamp": "2026-12-29T01:19:22-05:00"
+  }
+}

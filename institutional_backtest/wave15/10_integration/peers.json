@@ -1,0 +1,66 @@
+{
+  "01_inference_calibration": {
+    "commit": "dc9d605053fcda83dd4de301ce7400cb36478619",
+    "tree": "032ab21d34398ae72dd514266726839226c24845",
+    "sha256": {
+      "README.md": "e0a9f1cc8c417f5e752b125cb676ee88e4416eaa866b4afc6d3ef21937b89311",
+      "REVIEW.md": "25cbe6f8fe3b87a5c17e6d259766733d177a7071117f38f89e6b2e4f570f6065",
+      "WORKER_DONE.md": "770e631a9bb64c8efe08e438beafd4ab43ef63bbb51a5f09c8a0ed330cef85ca",
+      "calibration.py": "4054325f0b085ea89f4a484cb1284c2da0f742851229305da8e26890695f6cff",
+      "candidate_ledger.json": "c29e5adac5ee3c392721939ce6d9b4bbb34a48ed37b4adbad939cb4b78878c6d",
+      "manifest.json": "4eabd8bab4b22ae8e4d52eb23bac0c65e020b3df699ad5ded8d8a054961de326",
+      "preregistration.json": "bc014fbc5e0d5edaf4b53b94e248d40a1c02cd66de6b0aed1050311ecdee2c17",
+      "results.json": "e9e56ee0c2321749d5563954666c0450d1cf7e4be500846f00c83abddff65871",
+      "test_inference15.py": "ccde158f813716fabc4c3d1697ed9be38f165f337cf65155360fba364a2c2ee2"
+    }
+  },
+  "02_metadata_completion_a": {
+    "commit": "6f381e8f9a21ac25dcb5d04a5fd430edd3dcdee9",
+    "tree": "c85fd3355eee9bd0fa1e5ed61d9e7541cba03028",
+    "sha256": {
+      "README.md": "89c3e51e73f4623864b6deade3826b9641428694fb1bca283694fbcb9f29bae7",
+      "WORKER_DONE.md": "b0a8723b80f02d2cef541e57abd2226e5ceea34227f21b9297a770d0926a10a4",
+      "bounds15a.py": "12c20ec8f61e0ee3353c41871f0c78bacfb68c672340812693b0f1464f72a241",
+      "candidate_ledger.json": "ef4f8050214e32c49be2662826b9b79cc272714a616e0b17827bc72865894931",
+      "decisions.json": "f4d0bd48e1268fdef559f27720e7051ad3821cf8bf9412c7406f20c07d181b6f",
+      "evidence.json": "d647e2c901ef03c315f4f644f25e54502eae2d3e2db3c962ce9712454a2f8ff0",
+      "followup.json": "47c4e247f8cdb659a1fbcb45ffd08f5e84471094e660de6e2d09948c871e1781",
+      "manifest.json": "4b98cbc6465a10af81fe0aa9aea63e3eb6b94206b706b992cdb5d80ff8a58f4d",
+      "preregistration.json": "afad22fffb87a471a9e71cc4560884b4c3290a43cbdcc1a0bd662387a73b361e",
+      "test_bounds15a.py": "6bed7ced2bb77b960396fd336164a0fbe162faa65ef4927217e5a35c604d1d0c"
+    }
+  },
+  "03_metadata_completion_b": {
+    "commit": "575f097d7641b72f5b62e1f885cf4d3ca020c324",
+    "tree": "9761887f64c1a6711074b90358a3d97b74575594",
+    "sha256": {
+      "README.md": "4fb7b95c12ac4a7e5719a0f2558897128250b9db2e1f03417920b3c5af41ae61",
+      "WORKER_DONE.md": "ba43c4fe0b1e6bac790ac94cbcabb42aedc3c98ffe031fcd91fa38c45a5248c9",
+      "additional.json": "3bb3ded4d59838739754b74ec14bf4fdc3d636e6f810cfc8aab0d2fae40618cc",
+      "audit_b15.py": "efda8bab73bfa9c39a862ec14825ec206d63705a6a7eccdac3d92481ccc90896",
+      "evidence.json": "3023203b5b21a18112de63df4564205a3ff4c91cd5b60b6f2028314ffd04d6b4",
+      "manifest.json": "596cfdeb3bca6e8d7e70ce696442ebc002d4abe28e6020b7cc132bf2918ce420",
+      "order.json": "98befd5da794f3b9de61b33f2fc0b887e37d52457836700b47215d783a24113f",
+      "priority.json": "ada1339198524331f6100eea1b79282fccf8232fc742b7fb45e90d63ac6e81bf",
+      "publisher_leads.json": "9425470576421985dca9dd25860bab3c0d60a252c84f3d65104da3289f759e40",
+      "test_b15_literature.py": "4b74606bbafc1d4de6c67072751002487d8e389a857b95b665fb855837f49604"
+    }
+  },
+  "06_independent_calibration": {
+    "commit": "647656c2146becdf1e78dc0fe4c62dacbe824d1d",
+    "tree": "65b958de45ea085113c63535a5e2de58ea0ff80e",
+    "sha256": {
+      "README.md": "9526861bee36a658c9cd914b7558fc5881d19ef3749430ec3284895450f2a6f3",
+      "WORKER_DONE.md": "3e5a93e642b9682e236be6079cba3efb2ea6f00186024d4cc9e9ce52017c74d6",
+      "audit15.py": "1e314039a17f86e5d30d4c08548e9648eca1c3e895dcf47bde414e106b9e95c8",
+      "candidate_ledger.json": "499789b4e8cbbf6d616b8534ed579734400471a288ee3046bbfb94bdf6d3eef5",
+      "challenge15.py": "b0a3dbd5c6670a6ae0ccc0da7a57bcb931e0483cc31db8a73a413667f8b0a805",
+      "evidence.json": "91f317822631e337e672361c96b40aa38c1a195b526bacc2b6adb7e49e0e7a1c",
+      "manifest.json": "adeaa3f9dd038d6c45be3600aecd6934259a75537ceb931c7d47b91bc4fad985",
+      "preregistration.json": "6300224c9eb7b927c374acc4fa4c9e84ac309168139ec941a58c2ff8046540e0",
+      "stage0.json": "562c25edad6ac681e3c727c9ba1b548dbd2a7cd57c914dad4179ba73f8b5d26b",
+      "stage1.json": "da047fdfe52099aea0133e64123ce3da91cd701f2a2ed7ca1bc0adec6dd2873e",
+      "test_challenge15.py": "5b1b7aba9667e984c6e44ff9e3e31c1f095dc09043081553aaa630fc6b1c0451"
+    }
+  }
+}

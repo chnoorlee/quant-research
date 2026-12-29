@@ -1,0 +1,126 @@
+{
+  "AM": {
+    "doi": "10.1111/j.1540-6261.1992.tb04398.x",
+    "paper": "Fama & French, The Cross-Section of Expected Stock Returns",
+    "issue": "1992-06",
+    "pages": "JF 47, 427–465",
+    "version": "HEC-hosted journal text, PDF pp.14–15,18, Tables III–IV",
+    "source": "https://people.hec.edu/rosu/wp-content/uploads/sites/43/2023/09/Fama-French-Cross-section-of-expected-stock-returns-1992.pdf#page=14",
+    "date_note": "July 1963 to December 1990 stated for the study. Leverage discussion p.18 differentiates market and book denominators.",
+    "paper_end": "1990-12",
+    "online": null,
+    "preprint": "2511246 | 2014-10-18 | later SSRN listing cannot establish earlier availability",
+    "direction_lead": "Higher market leverage, distinct from book leverage. Association in the paper does not certify ex ante portfolio orientation.",
+    "group": "relative valuation via leverage",
+    "overlap": [
+      "BMdec",
+      "BookLeverage",
+      "prior value style"
+    ],
+    "gap": "Common DOI and accounting identities require value overlap check. No exact original public debut.",
+    "publisher": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x"
+  },
+  "AOP": {
+    "doi": "10.1016/S0165-4101(98)00026-3",
+    "paper": "Frankel & Lee, Accounting valuation, market expectation, and cross-sectional stock returns",
+    "issue": "1998-06",
+    "pages": "JAE 25, 283–319",
+    "version": "Elsevier journal PDF pp.1,21,24,27, front matter and analyst forecast error design",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0165410198000263/pdf#page=21",
+    "date_note": "Issue 30 June 1998 precedes acceptance 7 August 1998 on p.1. A 1993 cohort is not necessarily the last follow-up month.",
+    "paper_end": null,
+    "online": null,
+    "preprint": "6528 and 105768 | July/August 1998 indexing leads with a different title ending Book-to-Market Effect. Version identity unresolved.",
+    "direction_lead": "Lower predicted analyst optimism under an overvaluation hypothesis. Do not transfer the sign of a valuation ratio to a forecast-error measure.",
+    "group": "analyst optimism and residual income",
+    "overlap": [
+      "AnalystValue",
+      "prior value style"
+    ],
+    "gap": "Issue conflict. Distinguish prediction date, forecast horizon and last test month. No variant sign certification.",
+    "issue_conflict": true,
+    "publisher": "https://doi.org/10.1016/S0165-4101(98)00026-3"
+  },
+  "Activism1": {
+    "doi": "10.1111/j.1540-6261.2005.00819.x",
+    "paper": "Cremers & Nair, Governance Mechanisms and Equity Prices",
+    "issue": "2005-12",
+    "pages": "JF 60, 2859–2894",
+    "version": "Wiley journal PDF p.8, sample selection. NYU May 2003 working paper pp.2–3,10.",
+    "source": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2005.00819.x#page=8",
+    "date_note": "September 1990 to December 2001 in the journal methodology and May draft. March draft p.14 also mentions December 2002, not used to characterize journal endpoint.",
+    "paper_end": "2001-12",
+    "online": "2005-11-10",
+    "drafts": [
+      "https://pages.stern.nyu.edu/~rengle/Nair.pdf#page=10",
+      "https://pages.stern.nyu.edu/~eofek/PhD/papers/CR_Mechanisms_WP.pdf#page=1"
+    ],
+    "preprint": "938528 | linked listings mention 18 September 2003 and 20 October 2006. Neither date establishes the earliest draft.",
+    "direction_lead": "Jointly strong internal monitoring and external takeover exposure. Complementarity gives no standalone unconditional sign.",
+    "group": "governance complementarity",
+    "overlap": [
+      "Activism2"
+    ],
+    "gap": "Map exact interaction, monitor definition and sort conditioning. No independently verified first circulation.",
+    "publisher": "https://doi.org/10.1111/j.1540-6261.2005.00819.x"
+  },
+  "AdExp": {
+    "doi": "10.1111/0022-1082.00411",
+    "paper": "Chan, Lakonishok & Sougiannis, The Stock Market Valuation of Research and Development Expenditures",
+    "issue": "2001-12",
+    "pages": "JF 56, 2431–2456",
+    "version": "UConn-hosted journal text pp.21–22 Table VII, advertising subsection",
+    "source": "https://users.business.uconn.edu/jgolec/phd/RD-JF01.pdf#page=21",
+    "date_note": "April formation vintages 1975 to 1995 in Table VII, PDF p.22. Catalogue ends 1996. Follow-up endpoint unverified.",
+    "paper_end": null,
+    "online": "2002-12-17",
+    "preprint": "195488 and 227564 | posting leads January and June 2000. No verified archived advertising table in these versions.",
+    "direction_lead": "Higher advertising intensity under expensed-intangible undervaluation hypothesis. Denominator and stand-alone leg unresolved.",
+    "group": "expense treatment of intangibles",
+    "overlap": [
+      "R&D-intensive sorts",
+      "prior value style"
+    ],
+    "gap": "Exact advertising horizon and author sign missing. Publisher online date later than print.",
+    "publisher": "https://doi.org/10.1111/0022-1082.00411"
+  },
+  "AgeIPO": {
+    "doi": "10.1111/j.1540-6261.1991.tb03743.x",
+    "paper": "Ritter, The Long-Run Performance of Initial Public Offerings",
+    "issue": "1991-03",
+    "pages": "JF 46, 3–27",
+    "version": "Author-hosted journal PDF pp.1,9,14, offering versus event windows",
+    "source": "https://site.warrington.ufl.edu/ritter/files/The-Long-Run-Performance-of-Initial-Public-Offerings-1991-03.pdf#page=9",
+    "date_note": "Author copy p.9 describes a 36-month window. August 1987 appears in a subperiod and cannot establish final coverage. Prior presentation months are not publication timestamps.",
+    "paper_end": null,
+    "online": null,
+    "preprint": "1505889 | 17 November 2009 later posting. No proof of original public draft date.",
+    "direction_lead": "Older rather than recent issuers under temporary issuance optimism. A matched cohort design does not establish a monotone age strategy.",
+    "group": "issuance lifecycle",
+    "overlap": [
+      "issuance activity"
+    ],
+    "gap": "Offering date, listing age and months since IPO require distinct mappings. No certified terminal month.",
+    "publisher": "https://doi.org/10.1111/j.1540-6261.1991.tb03743.x"
+  },
+  "AnnouncementReturn": {
+    "doi": "10.1111/j.1540-6261.1996.tb05222.x",
+    "paper": "Chan, Jegadeesh & Lakonishok, Momentum Strategies",
+    "issue": "1996-12",
+    "pages": "JF 51, 1681–1713",
+    "version": "Publisher title and abstract p.1681. University author bibliography, no exact table verified.",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1996.tb05222.x",
+    "date_note": "1992 end-year only from catalogue. No confirmed last announcement window.",
+    "paper_end": null,
+    "online": null,
+    "preprint": "7836 and 225438 | linked October 1996 and July 2000 records. Not proof of which definition circulated first.",
+    "direction_lead": "Positive surprise continuation under delayed information assimilation. Distinguish price response from standardized earnings surprise.",
+    "group": "earnings news diffusion",
+    "overlap": [
+      "prior momentum style",
+      "earnings surprise"
+    ],
+    "gap": "Exact table and sign, disclosure window and distinctness from prior momentum remain unresolved.",
+    "publisher": "https://doi.org/10.1111/j.1540-6261.1996.tb05222.x"
+  }
+}
