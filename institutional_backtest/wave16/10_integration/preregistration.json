@@ -1,0 +1,23 @@
+{
+ "id":"W16_OSAP_SOURCE_DIVERSIFICATION",
+ "public_head":"d4b6aeb5d52809adc37a8d2c8dc95c4ef64df12c",
+ "base_tree":"7ec308a0cf90a7ac46ddd40ccbdc14c60b895f2d",
+ "prior":61,"prior_floor":69,"reserved":1,"registered":1,"total":62,"floor":70,
+ "rule":"One US aggregate exploratory variance contrast, failure charged. 69 + max(1,attempts). No post hoc rescue. No inference, alpha, security or capital eligibility. Do not reopen W14/15.",
+ "pins":{
+ "alpha_acceptance_contract.yaml":"8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+ "wave15/10_integration/NEXT_REVIEW.md":"dc95b56bed16313ba7962caf28d7a41e3ca3252588c919dde959854ecb9dff64",
+ "wave15/10_integration/global_ledger.json":"d8ca76748d79d3aae9884f4e1c8e071a4f783b58e103bcaa623b46e10b3415a4",
+ "wave15/03_metadata_completion_b/evidence.json":"3023203b5b21a18112de63df4564205a3ff4c91cd5b60b6f2028314ffd04d6b4",
+ "wave14/03_osap_metadata_review_b/metadata.json":"162b83b8c6c192322473505fab2f5321ed53176901b54c3970c1fd204e04e184"
+ },
+ "object":"OpenSourceAP/CrossSection Data-Release-2026.10 Portfolios/Full Sets OP/PredictorLSretWide.parquet",
+ "oid":"fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+ "universe":"W14 212 metadata IDs, later of formal publication and sample end year <=2007 as proxy, one whole calendar year embargo. W15 139 cross-check. Exclude AOP chronology conflict. Use published LS direction once. No missing, replacement, re-signing or data-driven drops. Any additional material identity, date, rights or unit conflict blocks entire access. Proxy only, not exact PIT.",
+ "edges":"Within screened ID set, join same exact W15 citation_key OR same nonempty casefolded DOI OR explicit mechanism links below. Deduplicate links, transitive components, ASCII sorted identifiers. Treat ambiguous citation collision conservatively as joined. No return correlations or unlisted inferred links.",
+ "mechanism_links":[["Accruals","AbnormalAccruals","AccrualsBM","TotalAccruals"],["BM","BMdec","AM","BookLeverage","Leverage"],["ChInv","ChInvIA"],["Mom12m","Mom6m","Mom6mJunk","MomVol"],["IdioVol3F","IdioVolAHT"],["NetPayoutYield","PayoutYield"],["AnalystRevision","REV6"],["UpRecomm","DownRecomm","ChangeInRecommendation"],["NetEquityFinance","ShareIss5Y","CompEquIss"],["NetDebtFinance","DebtIssuance"],["ShortInterest","IO_ShortInterest"],["grcapx","grcapx3y"]],
+ "weights":"Static monthly target 1/(G*component_size) vs 1/N on same fixed universe. No drift fitting. Require N>=20, G>=20, source-level effective groups in control >=10, at least 5 multi-ID components and total variation >=0.05. Proxy links not evidence of economic independence. Lock group and weight hash before access.",
+ "endpoint":"Paired monthly sample variance ratio group/control (ddof=1). Primary full Jan 2009-Dec 2025 inclusive 204 months, descriptive veto Jan 2009-Dec 2016 and Jan 2017-Dec 2025. Gross full <=0.90 and both splits strictly <1, all costs ratios <1 all windows for further research only. Zero variance or nonfinite or duplicate, missing, unexpected schema, date or unit conflict -> stop. No p value, validation claim or tuning.",
+ "cost":"0/10/25/50 bp per unit gross sleeve reset L1, entry and terminal each 1, internal t charge sum_i w_i*abs(r_i,t-1), static unit notional. Carry 100bp annual /12 both. Independent window boundaries. Decimal simple monthly units only after documented conversion. Does not model underlying trading.",
+ "access":"SEALED. Before 01 single read require specific file and upstream permission, auditable prior object/column/month exposure inventory including byte ranges, proof of unseen cells across versions, signed aggregate units and immutable digest, matched frozen graph plus code hashes and synthetic replay, independent 06 review and explicit director release. No pointers alone, no previous partial reads presumed unseen. No retry or alternate data."
+}

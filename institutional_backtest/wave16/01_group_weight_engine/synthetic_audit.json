@@ -1,0 +1,224 @@
+{
+  "fictional_only": true,
+  "market_evidence": false,
+  "structure": {
+    "columns": 25,
+    "groups": 20,
+    "nonsingletons": 5,
+    "same_weights": false,
+    "group_sizes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "weight_L1": 0.3,
+    "tv": 0.15,
+    "max_group_base": 0.08,
+    "max_group_grouped": 0.05,
+    "max_column_base": 0.04,
+    "max_column_grouped": 0.05,
+    "group_hhi_base": 0.056,
+    "group_hhi_grouped": 0.05,
+    "effective_groups_base": 17.857142857142858,
+    "effective_groups_grouped": 20,
+    "column_hhi_base": 0.04,
+    "column_hhi_grouped": 0.04375,
+    "effective_columns_base": 25,
+    "effective_columns_grouped": 22.857142857142858,
+    "toy_break_even_correlation": 0.38461538461538464,
+    "plan_sha256": "d92e6646db2f3276fbf277381c9df1f35ac242beef8f4c267b7c7d934695cb93"
+  },
+  "cases": [
+    {
+      "rho": 0.0,
+      "predicted_ratio": 1.09375,
+      "synthetic": {
+        "windows": {
+          "full": {
+            "n": 204,
+            "gross_ratio": 1.09375,
+            "net_ratios": {
+              "0": 1.09375,
+              "10": 1.0971806438154685,
+              "25": 1.1017501443332918,
+              "50": 1.1072345817175897
+            },
+            "annualized_reset_L1_group": 0.22460836166709142,
+            "annualized_reset_L1_control": 0.2246059313154696
+          },
+          "early": {
+            "n": 96,
+            "gross_ratio": 1.1049422050593427,
+            "net_ratios": {
+              "0": 1.1049422050593427,
+              "10": 1.1075948240287565,
+              "25": 1.1107979274283182,
+              "50": 1.113534483131689
+            },
+            "annualized_reset_L1_group": 0.3568235536027179,
+            "annualized_reset_L1_control": 0.3569103292471074
+          },
+          "late": {
+            "n": 108,
+            "gross_ratio": 1.9143022691046394,
+            "net_ratios": {
+              "0": 1.9143022691046394,
+              "10": 1.7139214798193938,
+              "25": 1.3482703964992058,
+              "50": 1.1416558517459947
+            },
+            "annualized_reset_L1_group": 0.3283135236757949,
+            "annualized_reset_L1_control": 0.3282338573711634
+          }
+        },
+        "veto": [
+          "full_gross",
+          "full_0",
+          "full_10",
+          "full_25",
+          "full_50",
+          "early_gross",
+          "early_0",
+          "early_10",
+          "early_25",
+          "early_50",
+          "late_gross",
+          "late_0",
+          "late_10",
+          "late_25",
+          "late_50"
+        ],
+        "alpha_found": false,
+        "verified_days": 0,
+        "capital_authorized": false
+      }
+    },
+    {
+      "rho": 0.38461538461538464,
+      "predicted_ratio": 1.0,
+      "synthetic": {
+        "windows": {
+          "full": {
+            "n": 204,
+            "gross_ratio": 1.0,
+            "net_ratios": {
+              "0": 1.0,
+              "10": 1.0010129421371554,
+              "25": 1.0026833601641167,
+              "50": 1.0058050129421763
+            },
+            "annualized_reset_L1_group": 0.2150818845717442,
+            "annualized_reset_L1_control": 0.21496274163488643
+          },
+          "early": {
+            "n": 96,
+            "gross_ratio": 1.009485169917819,
+            "net_ratios": {
+              "0": 1.009485169917819,
+              "10": 1.010011729871387,
+              "25": 1.0107893854197094,
+              "50": 1.0119825875045076
+            },
+            "annualized_reset_L1_group": 0.3460424473630789,
+            "annualized_reset_L1_control": 0.3461560270950682
+          },
+          "late": {
+            "n": 108,
+            "gross_ratio": 0.8626135426572525,
+            "net_ratios": {
+              "0": 0.8626135426572525,
+              "10": 1.1152300548097405,
+              "25": 1.1942231492269713,
+              "50": 1.1426289187724612
+            },
+            "annualized_reset_L1_group": 0.32009562262393454,
+            "annualized_reset_L1_control": 0.3197502912761046
+          }
+        },
+        "veto": [
+          "full_gross",
+          "full_0",
+          "full_10",
+          "full_25",
+          "full_50",
+          "early_gross",
+          "early_0",
+          "early_10",
+          "early_25",
+          "early_50",
+          "late_10",
+          "late_25",
+          "late_50"
+        ],
+        "alpha_found": false,
+        "verified_days": 0,
+        "capital_authorized": false
+      }
+    },
+    {
+      "rho": 1.0,
+      "predicted_ratio": 0.8928571428571429,
+      "synthetic": {
+        "windows": {
+          "full": {
+            "n": 204,
+            "gross_ratio": 0.8928571428571429,
+            "net_ratios": {
+              "0": 0.8928571428571429,
+              "10": 0.8913859532637344,
+              "25": 0.8897996347421133,
+              "50": 0.8890549872759368
+            },
+            "annualized_reset_L1_group": 0.22467314176074854,
+            "annualized_reset_L1_control": 0.2246611413357334
+          },
+          "early": {
+            "n": 96,
+            "gross_ratio": 0.9067762480126708,
+            "net_ratios": {
+              "0": 0.9067762480126708,
+              "10": 0.9055189919821552,
+              "25": 0.9041904244495511,
+              "50": 0.9036760364139524
+            },
+            "annualized_reset_L1_group": 0.35669926323983825,
+            "annualized_reset_L1_control": 0.35668804338715776
+          },
+          "late": {
+            "n": 108,
+            "gross_ratio": 0.47203149581916454,
+            "net_ratios": {
+              "0": 0.47203149581916454,
+              "10": 0.5406644377560942,
+              "25": 0.6935748632368409,
+              "50": 0.8855124072051209
+            },
+            "annualized_reset_L1_group": 0.3285171646251702,
+            "annualized_reset_L1_control": 0.32849228703924216
+          }
+        },
+        "veto": [],
+        "alpha_found": false,
+        "verified_days": 0,
+        "capital_authorized": false
+      }
+    }
+  ]
+}

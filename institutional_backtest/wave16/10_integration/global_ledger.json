@@ -1,0 +1,1365 @@
+{
+  "candidate": "W16_OSAP_SOURCE_DIVERSIFICATION",
+  "prior": 61,
+  "new": 1,
+  "total": 62,
+  "denominator": 70,
+  "survivors": 0,
+  "verified_days": 0,
+  "capital": 0,
+  "alpha_found": false,
+  "performance": null,
+  "empirical_evaluations": 0,
+  "return_access": false,
+  "disposition": "STOP_PRIOR_FULL_MACHINE_QC",
+  "matched_prior_oid": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+  "machine_unread_cells_certified": 0,
+  "required_cells": 28152,
+  "graph_sha256": "2c3e5a73f85a14419eb967ac6b0b4fcab93be205a6bafd50200b17ce43dadcfe",
+  "components": [
+    [
+      "AM",
+      "BM",
+      "BMdec",
+      "BookLeverage",
+      "Leverage"
+    ],
+    [
+      "AbnormalAccruals",
+      "Accruals",
+      "AccrualsBM",
+      "DelCOA",
+      "DelCOL",
+      "DelEqu",
+      "DelFINL",
+      "DelLTI",
+      "DelNetFin",
+      "TotalAccruals"
+    ],
+    [
+      "Activism1",
+      "Activism2"
+    ],
+    [
+      "AdExp",
+      "RD"
+    ],
+    [
+      "AgeIPO",
+      "IndIPO"
+    ],
+    [
+      "AnalystRevision",
+      "AnnouncementReturn",
+      "REV6"
+    ],
+    [
+      "AnalystValue",
+      "PredictedFE"
+    ],
+    [
+      "BPEBM",
+      "EBM",
+      "NetDebtPrice"
+    ],
+    [
+      "Beta"
+    ],
+    [
+      "BetaLiquidityPS"
+    ],
+    [
+      "BidAskSpread"
+    ],
+    [
+      "CF",
+      "MeanRankRevGrowth"
+    ],
+    [
+      "ChForecastAccrual"
+    ],
+    [
+      "ChInv",
+      "ChInvIA",
+      "GrSaleToGrInv",
+      "GrSaleToGrOverhead"
+    ],
+    [
+      "ChangeInRecommendation",
+      "ConsRecomm",
+      "DownRecomm",
+      "UpRecomm"
+    ],
+    [
+      "CompEquIss",
+      "DebtIssuance",
+      "IntanBM",
+      "IntanCFP",
+      "IntanEP",
+      "IntanSP",
+      "NetDebtFinance",
+      "NetEquityFinance",
+      "ShareIss5Y",
+      "XFIN"
+    ],
+    [
+      "CoskewACX"
+    ],
+    [
+      "Coskewness"
+    ],
+    [
+      "CredRatDG"
+    ],
+    [
+      "DelBreadth"
+    ],
+    [
+      "DivInit",
+      "DivOmit"
+    ],
+    [
+      "DivYieldST"
+    ],
+    [
+      "DolVol"
+    ],
+    [
+      "EP"
+    ],
+    [
+      "EarnSupBig",
+      "IndRetBig"
+    ],
+    [
+      "EarningsSurprise"
+    ],
+    [
+      "EquityDuration"
+    ],
+    [
+      "ExchSwitch"
+    ],
+    [
+      "ExclExp"
+    ],
+    [
+      "FEPS"
+    ],
+    [
+      "FR"
+    ],
+    [
+      "FirmAge"
+    ],
+    [
+      "FirmAgeMom"
+    ],
+    [
+      "ForecastDispersion"
+    ],
+    [
+      "Governance"
+    ],
+    [
+      "GrLTNOA"
+    ],
+    [
+      "Herf",
+      "HerfAsset",
+      "HerfBE"
+    ],
+    [
+      "High52"
+    ],
+    [
+      "IO_ShortInterest",
+      "ShortInterest"
+    ],
+    [
+      "IdioVol3F",
+      "IdioVolAHT",
+      "RealizedVol",
+      "betaVIX"
+    ],
+    [
+      "Illiquidity"
+    ],
+    [
+      "IndMom"
+    ],
+    [
+      "Investment"
+    ],
+    [
+      "LRreversal",
+      "MRreversal"
+    ],
+    [
+      "MS"
+    ],
+    [
+      "Mom12m",
+      "Mom6m",
+      "Mom6mJunk",
+      "MomVol"
+    ],
+    [
+      "MomRev"
+    ],
+    [
+      "NOA"
+    ],
+    [
+      "NetPayoutYield",
+      "PayoutYield"
+    ],
+    [
+      "OScore"
+    ],
+    [
+      "OperProf"
+    ],
+    [
+      "OrderBacklog"
+    ],
+    [
+      "OrderBacklogChg"
+    ],
+    [
+      "PS"
+    ],
+    [
+      "Price"
+    ],
+    [
+      "PriceDelayRsq",
+      "PriceDelaySlope",
+      "PriceDelayTstat"
+    ],
+    [
+      "ProbInformedTrading"
+    ],
+    [
+      "RDIPO"
+    ],
+    [
+      "RIO_Disp",
+      "RIO_MB",
+      "RIO_Turnover",
+      "RIO_Volatility"
+    ],
+    [
+      "RevenueSurprise"
+    ],
+    [
+      "RoE",
+      "VarCF",
+      "VolMkt",
+      "VolumeTrend"
+    ],
+    [
+      "SP"
+    ],
+    [
+      "STreversal"
+    ],
+    [
+      "ShareRepurchase"
+    ],
+    [
+      "ShareVol"
+    ],
+    [
+      "Size"
+    ],
+    [
+      "Spinoff"
+    ],
+    [
+      "SurpriseRD"
+    ],
+    [
+      "Tax"
+    ],
+    [
+      "VolSD",
+      "std_turn"
+    ],
+    [
+      "cfp"
+    ],
+    [
+      "dNoa"
+    ],
+    [
+      "fgr5yrLag"
+    ],
+    [
+      "grcapx",
+      "grcapx3y"
+    ],
+    [
+      "sfe"
+    ],
+    [
+      "zerotrade12M",
+      "zerotrade1M",
+      "zerotrade6M"
+    ]
+  ],
+  "edges": [
+    [
+      "AM",
+      "BM",
+      [
+        "mechanism:1"
+      ]
+    ],
+    [
+      "AM",
+      "BMdec",
+      [
+        "citation:Fama and French | 1992 | JF",
+        "mechanism:1"
+      ]
+    ],
+    [
+      "AM",
+      "BookLeverage",
+      [
+        "citation:Fama and French | 1992 | JF",
+        "mechanism:1"
+      ]
+    ],
+    [
+      "AM",
+      "Leverage",
+      [
+        "mechanism:1"
+      ]
+    ],
+    [
+      "AbnormalAccruals",
+      "Accruals",
+      [
+        "mechanism:0"
+      ]
+    ],
+    [
+      "AbnormalAccruals",
+      "AccrualsBM",
+      [
+        "mechanism:0"
+      ]
+    ],
+    [
+      "AbnormalAccruals",
+      "TotalAccruals",
+      [
+        "mechanism:0"
+      ]
+    ],
+    [
+      "Accruals",
+      "AccrualsBM",
+      [
+        "mechanism:0"
+      ]
+    ],
+    [
+      "Accruals",
+      "TotalAccruals",
+      [
+        "mechanism:0"
+      ]
+    ],
+    [
+      "AccrualsBM",
+      "TotalAccruals",
+      [
+        "mechanism:0"
+      ]
+    ],
+    [
+      "Activism1",
+      "Activism2",
+      [
+        "citation:Cremers and Nair | 2005 | JF"
+      ]
+    ],
+    [
+      "AdExp",
+      "RD",
+      [
+        "citation:Chan, Lakonishok and Sougiannis | 2001 | JF"
+      ]
+    ],
+    [
+      "AgeIPO",
+      "IndIPO",
+      [
+        "citation:Ritter | 1991 | JF"
+      ]
+    ],
+    [
+      "AnalystRevision",
+      "REV6",
+      [
+        "mechanism:6"
+      ]
+    ],
+    [
+      "AnalystValue",
+      "PredictedFE",
+      [
+        "citation:Frankel and Lee | 1998 | JAE"
+      ]
+    ],
+    [
+      "AnnouncementReturn",
+      "REV6",
+      [
+        "citation:Chan, Jegadeesh and Lakonishok | 1996 | JF"
+      ]
+    ],
+    [
+      "BM",
+      "BMdec",
+      [
+        "mechanism:1"
+      ]
+    ],
+    [
+      "BM",
+      "BookLeverage",
+      [
+        "mechanism:1"
+      ]
+    ],
+    [
+      "BM",
+      "Leverage",
+      [
+        "mechanism:1"
+      ]
+    ],
+    [
+      "BMdec",
+      "BookLeverage",
+      [
+        "citation:Fama and French | 1992 | JF",
+        "mechanism:1"
+      ]
+    ],
+    [
+      "BMdec",
+      "Leverage",
+      [
+        "mechanism:1"
+      ]
+    ],
+    [
+      "BPEBM",
+      "EBM",
+      [
+        "citation:Penman, Richardson and Tuna | 2007 | JAR"
+      ]
+    ],
+    [
+      "BPEBM",
+      "NetDebtPrice",
+      [
+        "citation:Penman, Richardson and Tuna | 2007 | JAR"
+      ]
+    ],
+    [
+      "BookLeverage",
+      "Leverage",
+      [
+        "mechanism:1"
+      ]
+    ],
+    [
+      "CF",
+      "MeanRankRevGrowth",
+      [
+        "citation:Lakonishok, Shleifer, Vishny | 1994 | JF"
+      ]
+    ],
+    [
+      "ChInv",
+      "ChInvIA",
+      [
+        "mechanism:2"
+      ]
+    ],
+    [
+      "ChInvIA",
+      "GrSaleToGrInv",
+      [
+        "citation:Abarbanell and Bushee | 1998 | AR"
+      ]
+    ],
+    [
+      "ChInvIA",
+      "GrSaleToGrOverhead",
+      [
+        "citation:Abarbanell and Bushee | 1998 | AR"
+      ]
+    ],
+    [
+      "ChangeInRecommendation",
+      "DownRecomm",
+      [
+        "mechanism:7"
+      ]
+    ],
+    [
+      "ChangeInRecommendation",
+      "UpRecomm",
+      [
+        "mechanism:7"
+      ]
+    ],
+    [
+      "CompEquIss",
+      "IntanBM",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "CompEquIss",
+      "IntanCFP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "CompEquIss",
+      "IntanEP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "CompEquIss",
+      "IntanSP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "CompEquIss",
+      "NetEquityFinance",
+      [
+        "mechanism:8"
+      ]
+    ],
+    [
+      "CompEquIss",
+      "ShareIss5Y",
+      [
+        "citation:Daniel and Titman | 2006 | JF",
+        "mechanism:8"
+      ]
+    ],
+    [
+      "ConsRecomm",
+      "DownRecomm",
+      [
+        "citation:Barber et al. | 2001 | JF"
+      ]
+    ],
+    [
+      "ConsRecomm",
+      "UpRecomm",
+      [
+        "citation:Barber et al. | 2001 | JF"
+      ]
+    ],
+    [
+      "DebtIssuance",
+      "NetDebtFinance",
+      [
+        "mechanism:9"
+      ]
+    ],
+    [
+      "DelCOA",
+      "DelCOL",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOA",
+      "DelEqu",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOA",
+      "DelFINL",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOA",
+      "DelLTI",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOA",
+      "DelNetFin",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOA",
+      "TotalAccruals",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOL",
+      "DelEqu",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOL",
+      "DelFINL",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOL",
+      "DelLTI",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOL",
+      "DelNetFin",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelCOL",
+      "TotalAccruals",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelEqu",
+      "DelFINL",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelEqu",
+      "DelLTI",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelEqu",
+      "DelNetFin",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelEqu",
+      "TotalAccruals",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelFINL",
+      "DelLTI",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelFINL",
+      "DelNetFin",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelFINL",
+      "TotalAccruals",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelLTI",
+      "DelNetFin",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelLTI",
+      "TotalAccruals",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DelNetFin",
+      "TotalAccruals",
+      [
+        "citation:Richardson et al. | 2005 | JAE"
+      ]
+    ],
+    [
+      "DivInit",
+      "DivOmit",
+      [
+        "citation:Michaely, Thaler and Womack | 1995 | JF"
+      ]
+    ],
+    [
+      "DownRecomm",
+      "UpRecomm",
+      [
+        "citation:Barber et al. | 2001 | JF",
+        "mechanism:7"
+      ]
+    ],
+    [
+      "EBM",
+      "NetDebtPrice",
+      [
+        "citation:Penman, Richardson and Tuna | 2007 | JAR"
+      ]
+    ],
+    [
+      "EarnSupBig",
+      "IndRetBig",
+      [
+        "citation:Hou | 2007 | RFS"
+      ]
+    ],
+    [
+      "GrSaleToGrInv",
+      "GrSaleToGrOverhead",
+      [
+        "citation:Abarbanell and Bushee | 1998 | AR"
+      ]
+    ],
+    [
+      "Herf",
+      "HerfAsset",
+      [
+        "citation:Hou and Robinson | 2006 | JF"
+      ]
+    ],
+    [
+      "Herf",
+      "HerfBE",
+      [
+        "citation:Hou and Robinson | 2006 | JF"
+      ]
+    ],
+    [
+      "HerfAsset",
+      "HerfBE",
+      [
+        "citation:Hou and Robinson | 2006 | JF"
+      ]
+    ],
+    [
+      "IO_ShortInterest",
+      "ShortInterest",
+      [
+        "mechanism:10"
+      ]
+    ],
+    [
+      "IdioVol3F",
+      "IdioVolAHT",
+      [
+        "mechanism:4"
+      ]
+    ],
+    [
+      "IdioVol3F",
+      "RealizedVol",
+      [
+        "citation:Ang et al. | 2006 | JF"
+      ]
+    ],
+    [
+      "IdioVol3F",
+      "betaVIX",
+      [
+        "citation:Ang et al. | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanBM",
+      "IntanCFP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanBM",
+      "IntanEP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanBM",
+      "IntanSP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanBM",
+      "ShareIss5Y",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanCFP",
+      "IntanEP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanCFP",
+      "IntanSP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanCFP",
+      "ShareIss5Y",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanEP",
+      "IntanSP",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanEP",
+      "ShareIss5Y",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "IntanSP",
+      "ShareIss5Y",
+      [
+        "citation:Daniel and Titman | 2006 | JF"
+      ]
+    ],
+    [
+      "LRreversal",
+      "MRreversal",
+      [
+        "citation:De Bondt and Thaler | 1985 | JF"
+      ]
+    ],
+    [
+      "Mom12m",
+      "Mom6m",
+      [
+        "citation:Jegadeesh and Titman | 1993 | JF",
+        "mechanism:3"
+      ]
+    ],
+    [
+      "Mom12m",
+      "Mom6mJunk",
+      [
+        "mechanism:3"
+      ]
+    ],
+    [
+      "Mom12m",
+      "MomVol",
+      [
+        "mechanism:3"
+      ]
+    ],
+    [
+      "Mom6m",
+      "Mom6mJunk",
+      [
+        "mechanism:3"
+      ]
+    ],
+    [
+      "Mom6m",
+      "MomVol",
+      [
+        "mechanism:3"
+      ]
+    ],
+    [
+      "Mom6mJunk",
+      "MomVol",
+      [
+        "mechanism:3"
+      ]
+    ],
+    [
+      "NetDebtFinance",
+      "NetEquityFinance",
+      [
+        "citation:Bradshaw, Richardson, Sloan | 2006 | JAE"
+      ]
+    ],
+    [
+      "NetDebtFinance",
+      "XFIN",
+      [
+        "citation:Bradshaw, Richardson, Sloan | 2006 | JAE"
+      ]
+    ],
+    [
+      "NetEquityFinance",
+      "ShareIss5Y",
+      [
+        "mechanism:8"
+      ]
+    ],
+    [
+      "NetEquityFinance",
+      "XFIN",
+      [
+        "citation:Bradshaw, Richardson, Sloan | 2006 | JAE"
+      ]
+    ],
+    [
+      "NetPayoutYield",
+      "PayoutYield",
+      [
+        "citation:Boudoukh et al. | 2007 | JF",
+        "mechanism:5"
+      ]
+    ],
+    [
+      "PriceDelayRsq",
+      "PriceDelaySlope",
+      [
+        "citation:Hou and Moskowitz | 2005 | RFS"
+      ]
+    ],
+    [
+      "PriceDelayRsq",
+      "PriceDelayTstat",
+      [
+        "citation:Hou and Moskowitz | 2005 | RFS"
+      ]
+    ],
+    [
+      "PriceDelaySlope",
+      "PriceDelayTstat",
+      [
+        "citation:Hou and Moskowitz | 2005 | RFS"
+      ]
+    ],
+    [
+      "RIO_Disp",
+      "RIO_MB",
+      [
+        "citation:Nagel | 2005 | JFE"
+      ]
+    ],
+    [
+      "RIO_Disp",
+      "RIO_Turnover",
+      [
+        "citation:Nagel | 2005 | JFE"
+      ]
+    ],
+    [
+      "RIO_Disp",
+      "RIO_Volatility",
+      [
+        "citation:Nagel | 2005 | JFE"
+      ]
+    ],
+    [
+      "RIO_MB",
+      "RIO_Turnover",
+      [
+        "citation:Nagel | 2005 | JFE"
+      ]
+    ],
+    [
+      "RIO_MB",
+      "RIO_Volatility",
+      [
+        "citation:Nagel | 2005 | JFE"
+      ]
+    ],
+    [
+      "RIO_Turnover",
+      "RIO_Volatility",
+      [
+        "citation:Nagel | 2005 | JFE"
+      ]
+    ],
+    [
+      "RealizedVol",
+      "betaVIX",
+      [
+        "citation:Ang et al. | 2006 | JF"
+      ]
+    ],
+    [
+      "RoE",
+      "VarCF",
+      [
+        "citation:Haugen and Baker | 1996 | JFE"
+      ]
+    ],
+    [
+      "RoE",
+      "VolMkt",
+      [
+        "citation:Haugen and Baker | 1996 | JFE"
+      ]
+    ],
+    [
+      "RoE",
+      "VolumeTrend",
+      [
+        "citation:Haugen and Baker | 1996 | JFE"
+      ]
+    ],
+    [
+      "VarCF",
+      "VolMkt",
+      [
+        "citation:Haugen and Baker | 1996 | JFE"
+      ]
+    ],
+    [
+      "VarCF",
+      "VolumeTrend",
+      [
+        "citation:Haugen and Baker | 1996 | JFE"
+      ]
+    ],
+    [
+      "VolMkt",
+      "VolumeTrend",
+      [
+        "citation:Haugen and Baker | 1996 | JFE"
+      ]
+    ],
+    [
+      "VolSD",
+      "std_turn",
+      [
+        "citation:Chordia, Subra, Anshuman | 2001 | JFE"
+      ]
+    ],
+    [
+      "grcapx",
+      "grcapx3y",
+      [
+        "citation:Anderson and Garcia-Feijoo | 2006 | JF",
+        "mechanism:11"
+      ]
+    ],
+    [
+      "zerotrade12M",
+      "zerotrade1M",
+      [
+        "citation:Liu | 2006 | JFE"
+      ]
+    ],
+    [
+      "zerotrade12M",
+      "zerotrade6M",
+      [
+        "citation:Liu | 2006 | JFE"
+      ]
+    ],
+    [
+      "zerotrade1M",
+      "zerotrade6M",
+      [
+        "citation:Liu | 2006 | JFE"
+      ]
+    ]
+  ],
+  "metrics": {
+    "n": 138,
+    "g": 76,
+    "multi": 26,
+    "tv": 0.2955758962623951,
+    "base_effective": 41.043103448275865,
+    "column_hhi": [
+      0.007246376811594203,
+      0.010312788550323176
+    ],
+    "group_hhi": [
+      0.024364629279563118,
+      0.013157894736842105
+    ],
+    "structural_only": true,
+    "synthetic": {
+      "iid": 1.4231648199445983,
+      "shared": 0.5400408348457351,
+      "break_even": "843249/3925049",
+      "target": "347507/1151435"
+    },
+    "group_weights": {
+      "AM": "1/380",
+      "AbnormalAccruals": "1/760",
+      "Accruals": "1/760",
+      "AccrualsBM": "1/760",
+      "Activism1": "1/152",
+      "Activism2": "1/152",
+      "AdExp": "1/152",
+      "AgeIPO": "1/152",
+      "AnalystRevision": "1/228",
+      "AnalystValue": "1/152",
+      "AnnouncementReturn": "1/228",
+      "BM": "1/380",
+      "BMdec": "1/380",
+      "BPEBM": "1/228",
+      "Beta": "1/76",
+      "BetaLiquidityPS": "1/76",
+      "BidAskSpread": "1/76",
+      "BookLeverage": "1/380",
+      "CF": "1/152",
+      "ChForecastAccrual": "1/76",
+      "ChInv": "1/304",
+      "ChInvIA": "1/304",
+      "ChangeInRecommendation": "1/304",
+      "CompEquIss": "1/760",
+      "ConsRecomm": "1/304",
+      "CoskewACX": "1/76",
+      "Coskewness": "1/76",
+      "CredRatDG": "1/76",
+      "DebtIssuance": "1/760",
+      "DelBreadth": "1/76",
+      "DelCOA": "1/760",
+      "DelCOL": "1/760",
+      "DelEqu": "1/760",
+      "DelFINL": "1/760",
+      "DelLTI": "1/760",
+      "DelNetFin": "1/760",
+      "DivInit": "1/152",
+      "DivOmit": "1/152",
+      "DivYieldST": "1/76",
+      "DolVol": "1/76",
+      "DownRecomm": "1/304",
+      "EBM": "1/228",
+      "EP": "1/76",
+      "EarnSupBig": "1/152",
+      "EarningsSurprise": "1/76",
+      "EquityDuration": "1/76",
+      "ExchSwitch": "1/76",
+      "ExclExp": "1/76",
+      "FEPS": "1/76",
+      "FR": "1/76",
+      "FirmAge": "1/76",
+      "FirmAgeMom": "1/76",
+      "ForecastDispersion": "1/76",
+      "Governance": "1/76",
+      "GrLTNOA": "1/76",
+      "GrSaleToGrInv": "1/304",
+      "GrSaleToGrOverhead": "1/304",
+      "Herf": "1/228",
+      "HerfAsset": "1/228",
+      "HerfBE": "1/228",
+      "High52": "1/76",
+      "IO_ShortInterest": "1/152",
+      "IdioVol3F": "1/304",
+      "IdioVolAHT": "1/304",
+      "Illiquidity": "1/76",
+      "IndIPO": "1/152",
+      "IndMom": "1/76",
+      "IndRetBig": "1/152",
+      "IntanBM": "1/760",
+      "IntanCFP": "1/760",
+      "IntanEP": "1/760",
+      "IntanSP": "1/760",
+      "Investment": "1/76",
+      "LRreversal": "1/152",
+      "Leverage": "1/380",
+      "MRreversal": "1/152",
+      "MS": "1/76",
+      "MeanRankRevGrowth": "1/152",
+      "Mom12m": "1/304",
+      "Mom6m": "1/304",
+      "Mom6mJunk": "1/304",
+      "MomRev": "1/76",
+      "MomVol": "1/304",
+      "NOA": "1/76",
+      "NetDebtFinance": "1/760",
+      "NetDebtPrice": "1/228",
+      "NetEquityFinance": "1/760",
+      "NetPayoutYield": "1/152",
+      "OScore": "1/76",
+      "OperProf": "1/76",
+      "OrderBacklog": "1/76",
+      "OrderBacklogChg": "1/76",
+      "PS": "1/76",
+      "PayoutYield": "1/152",
+      "PredictedFE": "1/152",
+      "Price": "1/76",
+      "PriceDelayRsq": "1/228",
+      "PriceDelaySlope": "1/228",
+      "PriceDelayTstat": "1/228",
+      "ProbInformedTrading": "1/76",
+      "RD": "1/152",
+      "RDIPO": "1/76",
+      "REV6": "1/228",
+      "RIO_Disp": "1/304",
+      "RIO_MB": "1/304",
+      "RIO_Turnover": "1/304",
+      "RIO_Volatility": "1/304",
+      "RealizedVol": "1/304",
+      "RevenueSurprise": "1/76",
+      "RoE": "1/304",
+      "SP": "1/76",
+      "STreversal": "1/76",
+      "ShareIss5Y": "1/760",
+      "ShareRepurchase": "1/76",
+      "ShareVol": "1/76",
+      "ShortInterest": "1/152",
+      "Size": "1/76",
+      "Spinoff": "1/76",
+      "SurpriseRD": "1/76",
+      "Tax": "1/76",
+      "TotalAccruals": "1/760",
+      "UpRecomm": "1/304",
+      "VarCF": "1/304",
+      "VolMkt": "1/304",
+      "VolSD": "1/152",
+      "VolumeTrend": "1/304",
+      "XFIN": "1/760",
+      "betaVIX": "1/304",
+      "cfp": "1/76",
+      "dNoa": "1/76",
+      "fgr5yrLag": "1/76",
+      "grcapx": "1/152",
+      "grcapx3y": "1/152",
+      "sfe": "1/76",
+      "std_turn": "1/152",
+      "zerotrade12M": "1/228",
+      "zerotrade1M": "1/228",
+      "zerotrade6M": "1/228"
+    },
+    "base_weight": "1/138"
+  },
+  "exclusions": {
+    "AOP": "AOP_CHRONOLOGY",
+    "AssetGrowth": "LATE",
+    "BetaFP": "LATE",
+    "BetaTailRisk": "LATE",
+    "BrandInvest": "LATE",
+    "CBOperProf": "LATE",
+    "CPVolSpread": "LATE",
+    "Cash": "LATE",
+    "CashProd": "LATE",
+    "ChAssetTurnover": "LATE",
+    "ChEQ": "LATE",
+    "ChNAnalyst": "LATE",
+    "ChNNCOA": "LATE",
+    "ChNWC": "LATE",
+    "ChTax": "LATE",
+    "CitationsRD": "LATE",
+    "CompositeDebtIssuance": "LATE",
+    "ConvDebt": "LATE",
+    "CustomerMomentum": "LATE",
+    "DelDRC": "LATE",
+    "DivSeason": "LATE",
+    "EarningsConsistency": "LATE",
+    "EarningsForecastDisparity": "LATE",
+    "EarningsStreak": "LATE",
+    "EntMult": "LATE",
+    "Frontier": "LATE",
+    "GP": "LATE",
+    "GrAdExp": "LATE",
+    "IntMom": "LATE",
+    "InvGrowth": "LATE",
+    "InvestPPEInv": "LATE",
+    "MaxRet": "LATE",
+    "Mom12mOffSeason": "LATE",
+    "MomOffSeason": "LATE",
+    "MomOffSeason06YrPlus": "LATE",
+    "MomOffSeason11YrPlus": "LATE",
+    "MomOffSeason16YrPlus": "LATE",
+    "MomSeason": "LATE",
+    "MomSeason06YrPlus": "LATE",
+    "MomSeason11YrPlus": "LATE",
+    "MomSeason16YrPlus": "LATE",
+    "MomSeasonShort": "LATE",
+    "NumEarnIncrease": "LATE",
+    "OPLeverage": "LATE",
+    "OperProfRD": "LATE",
+    "OptionVolume1": "LATE",
+    "OptionVolume2": "LATE",
+    "OrgCap": "LATE",
+    "PatentsRD": "LATE",
+    "PctAcc": "LATE",
+    "PctTotAcc": "LATE",
+    "RDAbility": "LATE",
+    "RDS": "LATE",
+    "RDcap": "LATE",
+    "RIVolSpread": "LATE",
+    "Recomm_ShortInterest": "LATE",
+    "ResidualMomentum": "LATE",
+    "ReturnSkew": "LATE",
+    "ReturnSkew3F": "LATE",
+    "ShareIss1Y": "LATE",
+    "SmileSlope": "LATE",
+    "TrendFactor": "LATE",
+    "dCPVolSpread": "LATE",
+    "dVolCall": "LATE",
+    "dVolPut": "LATE",
+    "hire": "LATE",
+    "iomom_cust": "LATE",
+    "iomom_supp": "LATE",
+    "realestate": "LATE",
+    "retConglomerate": "LATE",
+    "roaq": "LATE",
+    "sinAlgo": "LATE",
+    "skew1": "LATE",
+    "tang": "LATE"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id":"W16_06_INDEPENDENT_STRUCTURE_ONLY",
+  "base":"d4b6aeb5d52809adc37a8d2c8dc95c4ef64df12c",
+  "tree":"7ec308a0cf90a7ac46ddd40ccbdc14c60b895f2d",
+  "mode":"no returns, no economic trial, no substitution, metadata audit only. Wave13 complete machine exposure already known",
+  "tag":"Data-Release-2026.10",
+  "revision":"dd1054254c4501776432caa6d7ce5ecd9586f6a9",
+  "file":"Portfolios/Full Sets OP/PredictorLSretWide.parquet",
+  "oid":"fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+  "size":1439671,
+  "catalogue":"1b0c431568b22c25ca851920616a6d36cbac9134f950a9461cdc2691b62677d5",
+  "check":"2d73ec1ff0b836cfb100fccba603a7efbaa0ea9a94c660f8631ef8f354b1d0f2",
+  "probe":"b474136436241e602eb4a98273a7095fd87449093d4eb4556e8b6a717a1aa31a",
+  "period":"2016-01 through 2025-12 inclusive, 120 simultaneous calendar months, no other window",
+  "universe":"all 212 catalogue IDs exact case. Necessary year proxy max(publication,sample end)<=2014. Require dual independent agreement on formal year, sample end, paper identity, exclusive mechanism code, distinct implementation, release mapping and direction for ALL proxy rows. Unresolved conflict blocks entire panel. No filtering on coverage.",
+  "edges":"same canonical original paper OR same mechanism, connected components, no missing codes or duplicate implementations. Require at least 4 components and unequal sizes.",
+  "weights":"monthly fixed 1/N vs 1/(G*n_g), retain published long-short orientation, never sign again",
+  "measure":"monthly simple percentage points / 100 exactly once subject to explicit unit evidence. Ratio of paired sample variances (group/column), report both SDs, correlation and SD of difference. Stop on incomplete data, zero variance or unknown units. Descriptive only.",
+  "cost":"gross only. synthetic one-way 10 bp per absolute dollar traded, no half turnover. No inference on net.",
+  "veto":"any missing authorization including upstream use, any prior machine overlap, absent supervisor clearance, structural or calendar defect. No release path here.",
+  "historical_registrations":61,"denominator":69,"new_trials":0,"real_read_allowed":false
+}

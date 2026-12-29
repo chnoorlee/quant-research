@@ -1,0 +1,39 @@
+{
+  "tag_pointer": {
+    "url": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/Data-Release-2026.10/Portfolios/Full%20Sets%20OP/PredictorLSretWide.parquet",
+    "utc": "2026-12-29T06:35:16.374494+00:00",
+    "status": 200,
+    "commit": "dd1054254c4501776432caa6d7ce5ecd9586f6a9",
+    "oid": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+    "size": 1439671,
+    "sha256": "1fc84af88c99308008cadc21135aaf95812e88425e7bda7e2a8bb6df0fdcb6e6",
+    "length": 132
+  },
+  "tag_card": {
+    "url": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/Data-Release-2026.10/README.md",
+    "utc": "2026-12-29T06:35:19.301971+00:00",
+    "status": 404
+  },
+  "main_card": {
+    "url": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/main/README.md",
+    "utc": "2026-12-29T06:35:22.502954+00:00",
+    "status": 200,
+    "commit": "ad1dfba5a6d80c4ce53ce6b8127f5a949dda1e40",
+    "cc": true,
+    "tag": true,
+    "exact": true,
+    "cc_link": true,
+    "sha256": "a71b0f6fbe4259b4c0b1e77fe3a61a043ebd5ecb5d276c20d3f30cf92142a146",
+    "length": 25179
+  },
+  "main_pointer": {
+    "url": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/raw/main/Portfolios/Full%20Sets%20OP/PredictorLSretWide.parquet",
+    "utc": "2026-12-29T06:35:25.715665+00:00",
+    "status": 200,
+    "commit": "ad1dfba5a6d80c4ce53ce6b8127f5a949dda1e40",
+    "oid": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+    "size": 1439671,
+    "sha256": "1fc84af88c99308008cadc21135aaf95812e88425e7bda7e2a8bb6df0fdcb6e6",
+    "length": 132
+  }
+}

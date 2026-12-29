@@ -1,0 +1,31 @@
+{
+ "conflicts":{
+  "AOP AnalystValue PredictedFE":"Frankel and Lee. Issue predates documented acceptance, Wave15 publication quarantine",
+  "AdExp RD":"Chan et al. 2001. Different documented endpoints within study, 1996 and 1995. Advertising horizon not reconciled",
+  "LRreversal MRreversal":"De Bondt and Thaler. Different study endpoints, 1982 and 1980. Horizon reconciliation outstanding"
+ },
+ "doi_leads":{
+  "AM BMdec BookLeverage":"10.1111/j.1540-6261.1992.tb04398.x",
+  "Activism1 Activism2":"10.1111/j.1540-6261.2005.00819.x",
+  "AgeIPO IndIPO":"10.1111/j.1540-6261.1991.tb03743.x",
+  "AnnouncementReturn REV6":"10.1111/j.1540-6261.1996.tb05222.x",
+  "AdExp RD":"10.1111/0022-1082.00411",
+  "AOP AnalystValue PredictedFE":"10.1016/S0165-4101(98)00026-3"
+ },
+ "mechanisms":{
+  "accrual-persistence":"Accruals AbnormalAccruals TotalAccruals",
+  "coskewness":"CoskewACX Coskewness",
+  "residual-volatility":"IdioVol3F IdioVolAHT",
+  "cash-flow-price":"CF cfp",
+  "zero-trade-horizons":"zerotrade1M zerotrade6M zerotrade12M",
+  "industry-concentration-denominators":"Herf HerfAsset HerfBE",
+  "capital-expenditure-growth-horizons":"grcapx grcapx3y",
+  "price-delay-estimators":"PriceDelayRsq PriceDelaySlope PriceDelayTstat",
+  "momentum-horizons":"Mom6m Mom12m",
+  "payout-yield-variants":"PayoutYield NetPayoutYield",
+  "analyst-eps-revisions":"AnalystRevision REV6",
+  "net-operating-assets-level-change":"NOA dNoa",
+  "ipo-age-indicator":"AgeIPO IndIPO"
+ },
+ "author_aliases":{"Hirshleifer et al.":"Hirshleifer, Hou, Teoh, Zhang"}
+}

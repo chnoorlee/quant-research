@@ -1,0 +1,9 @@
+{
+"scope":"Wave16 reviewer 02 metadata structure only. No economic registration or portfolio access.",
+"version":"OSAP Data-Release-2026.10 SignalDoc.parquet",
+"universe":"All 212 Predictor IDs. For a single fixed 2009-or-later pool require max(Year, SampleEndYear)<=2007 plus conflict and publication screens. Keep explicit exclusions. No later additions. Years only proxies.",
+"edges":"Same normalized authors plus year and journal as paper proxy, exact known DOI and explicit narrowly defined duplicate-mechanism families. Publish reason on every pair. Do not collapse by coarse economic class. Remove uncertain versions before connected components. Keep singleton groups.",
+"weights":"Group 1/G, each member 1/(G*n_g), baseline 1/N. All retained members mandatory throughout. No performance-based exclusion or fallback.",
+"structural_screen":"Require >=20 groups, >=5 nonsingleton groups, inverse HHI of baseline group mass >=10 and total variation of weights >=0.05. No statistical or economic sufficiency claim.",
+"other_gates":"No rights, evaluation span, unread boundary, costs, trial budget or supervisor authorization inferred. No Wave14 admissions."
+}
