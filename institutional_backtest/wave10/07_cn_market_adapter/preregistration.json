@@ -1,0 +1,10 @@
+{
+ "utc":"2026-12-29T02:27:49Z", "id":"CN10_STATUS", "alpha_candidates":[],
+ "scope":"diagnostic only, 601211 (resumption previously seen), 600837 XSHG, 2024-10-08/09/10, same merger cluster",
+ "sources":"SSE calendar, SSE/CNINFO issuer disclosures, public inspection only, no raw redistribution. Allow indexed documents if direct access fails.",
+ "hypothesis":"Recover explicit status for 6/6 security days. Separate eligibility gate needs 6/6 complete records, missing is blocking.",
+ "rule":"Compare Wave9 permissive fixture against strict gate. Fixed 100-share buy request after each preceding close, no carry. Count evidence and refusals only. No returns or optimization.",
+ "lag":"Announcement without time unavailable until next session, never backfill for trading. Require documented pre-auction eligibility and realized opening allocation.",
+ "costs":"2024 sample only, inclusive 3bp min CNY5 hypothetical, transfer 0.1bp both, stamp sell 5bp, additional 10bp slippage.",
+ "tests":"one data diagnostic, engineering regression; 0 new strategies, 49 prior unchanged"
+}

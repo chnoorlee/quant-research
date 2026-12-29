@@ -1,0 +1,90 @@
+{
+  "records": [
+    {
+      "key": "sina600327",
+      "url": "https://money.finance.sina.com.cn/corp/go.php/vMS_MarketHistory/stockid/600327.phtml?year=2024&jidu=4",
+      "utc": "2026-12-29T02:29:35.551064+00:00",
+      "http": 200,
+      "final": "http://finance.sina.com.cn/realstock/company/sh600327/nc.shtml",
+      "sha256": "82a345a07d274685402120cf6aeef05bb927142610be695fc0876529e48b62fb",
+      "dates": []
+    },
+    {
+      "key": "qq600327",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600327,day,2024-11-29,2024-12-03,10,",
+      "utc": "2026-12-29T02:29:45.809577+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "613b34be5ebfe4f0c3274ed9ad8f2205bdf039255c7c99854bf84d777171d8b1",
+      "same_bytes": false,
+      "dates": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ]
+    },
+    {
+      "key": "sina600628",
+      "url": "https://money.finance.sina.com.cn/corp/go.php/vMS_MarketHistory/stockid/600628.phtml?year=2024&jidu=4",
+      "utc": "2026-12-29T02:29:48.586538+00:00",
+      "http": 200,
+      "final": "http://finance.sina.com.cn/realstock/company/sh600628/nc.shtml",
+      "sha256": "94b85eca2467635445cc16136170cc60da9076077d528881c8c7bc78635ef0b2",
+      "dates": []
+    },
+    {
+      "key": "qq600628",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600628,day,2024-11-27,2024-11-29,10,",
+      "utc": "2026-12-29T02:29:57.497935+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "56b8603a83ba11c7d34412532fb776d590397656cbbd4f45c2ad600b676150d2",
+      "same_bytes": false,
+      "dates": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ]
+    },
+    {
+      "key": "sina603777",
+      "url": "https://money.finance.sina.com.cn/corp/go.php/vMS_MarketHistory/stockid/603777.phtml?year=2024&jidu=4",
+      "utc": "2026-12-29T02:30:00.767524+00:00",
+      "http": 200,
+      "final": "http://finance.sina.com.cn/realstock/company/sh603777/nc.shtml",
+      "sha256": "e3025a7609a435ff6a5d0f1783468f6ab2c57eb759643efd2a339d4c46259043",
+      "dates": []
+    },
+    {
+      "key": "qq603777",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603777,day,2024-12-24,2024-12-26,10,",
+      "utc": "2026-12-29T02:30:08.585374+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "214ea248e114e8520434b536fd7b9eb9b2803d99536823295e16b27e949bfaec",
+      "same_bytes": false,
+      "dates": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ]
+    }
+  ],
+  "checks": {
+    "600327": {
+      "2024-11-29": "missing",
+      "2024-12-02": "missing",
+      "2024-12-03": "missing"
+    },
+    "600628": {
+      "2024-11-27": "missing",
+      "2024-11-28": "missing",
+      "2024-11-29": "missing"
+    },
+    "603777": {
+      "2024-12-24": "missing",
+      "2024-12-25": "missing",
+      "2024-12-26": "missing"
+    }
+  }
+}

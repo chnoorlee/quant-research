@@ -1,0 +1,31 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "preregistration_commit": "d2071e3d15fea552955e0c932998dd29be2a9321",
+  "round_b_commit": "1d147794bc30d6d053f112254b686f8b485ef3e7",
+  "python": "3.12.16 stdlib",
+  "source": "requests.jsonl (UTC, URL, size and SHA256); public SEC archives for research only, raw excluded",
+  "commands": [
+    "python fetch.py",
+    "python fetch.py --q2",
+    "python -B sec_cohort.py",
+    "python -B -m unittest -v test_sec_cohort"
+  ],
+  "generated": [
+    "round_b.json",
+    "audit.json",
+    "requests.jsonl"
+  ],
+  "tests": "8 passed; final archive replay twice",
+  "sha256": {
+    "preregistration.json": "3241c52805f7354c72a67a217911b7b3ef8e84fad2287d60f7e49fb3e4bfd87f",
+    "requests.jsonl": "a9483a13b721301f7613e2001404981735dcc5cbafd81ffe39bf67ec1466182b",
+    "round_b.json": "1edcb63873ce04ca98bf580bc485df0794aaa8b05d53ac25f8fb183929bf4580",
+    "audit.json": "7e7b8aa8eced3d43ff9a8db65ece6061005fcf672ee1332d5bebc1cfe65064ae",
+    "candidate_ledger.json": "09ac2b5d75dbba6f6ef00a097894623f5640f8b52366140330373d42e13d80c1",
+    "sec_cohort.py": "b556c577a3a811dacf21e90ff53fd367c400208a11393003cdaae0a6b46e3e34",
+    "fetch.py": "c2f561254e849e8a1f533fee214ecea5f56aa0397701896a3caca2b8b07b9347",
+    "test_sec_cohort.py": "b6b49b3a72385dbe023ba2dfde59ca7e0c3b4f93ab8460080aa0cd59fd51f02c",
+    "../../alpha_acceptance_contract.yaml": "8471d10228fe84fb38d566af232ff58f09bb59a2931f8829bf0c2ce950443a75",
+    "../../next_wave/01_us_sec_fundamentals/candidate_ledger.json": "258aab156958f5e4ca2b758a4fb63062470e0a4fba02d99a94c760a97f52392c"
+  }
+}

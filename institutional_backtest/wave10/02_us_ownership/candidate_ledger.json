@@ -1,0 +1,5 @@
+{
+ "prior_trials":49, "nonbaseline_trials":0, "historical_survivors":0, "alpha_found":false,
+ "candidates":[],
+ "replications":[{"id":"W10_02_2025_coverage","parent":"W9_02_form4_retention_v1","status":"DATA_BLOCKED","reason":"15 of 30 required candidate issuers, unverified public dissemination, PIT and delisting coverage missing","performance":null,"research_only":true,"results":"results.json"}]
+}

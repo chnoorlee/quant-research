@@ -1,0 +1,12 @@
+{
+ "id":"w10_04_cnms_close_lag1","nonbaseline_trials":1,
+ "scope":"research_only; conservative count for timing change even if blocked; no selection",
+ "source":"FINRA CNMS public daily files for noncommercial research only. No raw redistribution. NYSE scheduled normal sessions, Eastern time.",
+ "universe":["XLB","XLE","XLF","XLI","XLK","XLP","XLU","XLV","XLY"],
+ "formula":"Same dealer intermediation hypothesis as rejected w9_04_cnms_intermediation_v1. First trading day D per month. ShortVolume/TotalVolume descending, alphabetical ties. Equal top three long. Last complete valid version actually observed after D close through D+1 close inclusive, never use mtime. Earliest fill D+2 open until next corresponding open. Missing or invalid blocks, no imputation.",
+ "monthly":[["20260901","20260902","20260903"],["20261001","20261002","20261005"],["20261102","20261103","20261104"],["20261201","20261202","20261203"]],
+ "controls":[["20261228","20261229","20261230"],["20270104","20270105","20270106"]],
+ "audit":"One bounded pass of four retrospective months and Dec 28 non-strategy timing control. Jan 4 prospective collector slot only after close. Compare 84 old receipts without returns. Verify content digests and version ordering. No historical proxy backfill.",
+ "gate":"All four dates must have nine unique complete symbols, contemporaneous receipts with independent timestamp anchors and verified calendar before any historical estimate. Four months never suffice for inference. No past holdout rerun.",
+ "null":"No positive net excess vs monthly equal nine with identical timing, cash baseline zero. Reject nonpositive excess or any frozen contract failure. Data failure means unavailable. One-way 0/10/25/50 bp with base 5 commission + 5 slippage. No trading."
+}

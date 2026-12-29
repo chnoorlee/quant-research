@@ -1,0 +1,1 @@
+{"prior_global_trials":49,"prior_survivors":0,"nonbaseline_trials":0,"candidates":[],"audit_id":"W10_06_integrity","status":"research_only","admitted":0,"verified_prospective_days":0,"alpha_found":false,"failures":["test_cost_rewrite","test_placeholder"],"resolution":"retested and fixed, see REVIEW.md"}

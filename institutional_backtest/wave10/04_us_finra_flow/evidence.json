@@ -1,0 +1,165 @@
+{
+  "receipts": [
+    {
+      "day": "20260901",
+      "start": "2026-12-29T02:28:18.487377+00:00",
+      "received": "2026-12-29T02:28:22.724408+00:00",
+      "http": "200",
+      "curl": 0,
+      "mtime_diagnostic": "Tue, 01 Sep 2026 21:18:18 GMT",
+      "sha256": "5e72ce85e33aba1de9565fbf3e2287f7b625865582df186541434c8bb1f26acf",
+      "size": 544940,
+      "quality": "invalid",
+      "verified": true
+    },
+    {
+      "day": "20261001",
+      "start": "2026-12-29T02:28:22.741115+00:00",
+      "received": "2026-12-29T02:28:26.420001+00:00",
+      "http": "200",
+      "curl": 0,
+      "mtime_diagnostic": "Thu, 01 Oct 2026 21:18:27 GMT",
+      "sha256": "e6c819576f572c832ba41cc5d38926fcbeb75b458799944199360e9bb7b568d1",
+      "size": 551730,
+      "quality": "invalid",
+      "verified": true
+    },
+    {
+      "day": "20261102",
+      "start": "2026-12-29T02:28:26.429987+00:00",
+      "received": "2026-12-29T02:28:29.407306+00:00",
+      "http": "200",
+      "curl": 0,
+      "mtime_diagnostic": "Mon, 02 Nov 2026 22:18:42 GMT",
+      "sha256": "d6dfe45a389431bf1878a9f49480d24eb32a8d16b19e1ff961ca09854dac550e",
+      "size": 548542,
+      "quality": "invalid",
+      "verified": true
+    },
+    {
+      "day": "20261201",
+      "start": "2026-12-29T02:28:29.414425+00:00",
+      "received": "2026-12-29T02:28:33.206969+00:00",
+      "http": "200",
+      "curl": 0,
+      "mtime_diagnostic": "Tue, 01 Dec 2026 22:18:25 GMT",
+      "sha256": "70a5039e50d29259c83f2ab31d34e0b644b081c463a92cb11fd9872829531b9b",
+      "size": 552215,
+      "quality": "invalid",
+      "verified": true
+    },
+    {
+      "day": "20261228",
+      "start": "2026-12-29T02:28:33.220835+00:00",
+      "received": "2026-12-29T02:28:38.311666+00:00",
+      "http": "200",
+      "curl": 0,
+      "mtime_diagnostic": "Mon, 28 Dec 2026 22:17:18 GMT",
+      "sha256": "54a669568dda2c9b64a0ecf2892b9e7627edb65ebafa3ae8cc47ddaa11fb1ef2",
+      "size": 549394,
+      "quality": "invalid",
+      "verified": true
+    },
+    {
+      "day": "20261228",
+      "start": "2026-12-29T02:28:55.374623+00:00",
+      "received": "2026-12-29T02:28:58.863024+00:00",
+      "http": "200",
+      "curl": 0,
+      "mtime_diagnostic": "Mon, 28 Dec 2026 22:17:18 GMT",
+      "sha256": "54a669568dda2c9b64a0ecf2892b9e7627edb65ebafa3ae8cc47ddaa11fb1ef2",
+      "size": 549394,
+      "quality": "complete",
+      "verified": true
+    }
+  ],
+  "audit": {
+    "previous": {
+      "total": 84,
+      "mtime_pass": 55,
+      "received_by_next_close": 0
+    },
+    "days": [
+      {
+        "day": "20260901",
+        "role": "monthly",
+        "decision": "2026-09-02T16:00:00-04:00",
+        "earliest_open": "2026-09-03T09:30:00-04:00",
+        "attempts": 1,
+        "verified": 1,
+        "distinct_versions": 1,
+        "local_only": "no_receipt",
+        "receipt_minutes_after_close": [
+          170308.38
+        ]
+      },
+      {
+        "day": "20261001",
+        "role": "monthly",
+        "decision": "2026-10-02T16:00:00-04:00",
+        "earliest_open": "2026-10-05T09:30:00-04:00",
+        "attempts": 1,
+        "verified": 1,
+        "distinct_versions": 1,
+        "local_only": "no_receipt",
+        "receipt_minutes_after_close": [
+          127108.44
+        ]
+      },
+      {
+        "day": "20261102",
+        "role": "monthly",
+        "decision": "2026-11-03T16:00:00-05:00",
+        "earliest_open": "2026-11-04T09:30:00-05:00",
+        "attempts": 1,
+        "verified": 1,
+        "distinct_versions": 1,
+        "local_only": "no_receipt",
+        "receipt_minutes_after_close": [
+          80968.49
+        ]
+      },
+      {
+        "day": "20261201",
+        "role": "monthly",
+        "decision": "2026-12-02T16:00:00-05:00",
+        "earliest_open": "2026-12-03T09:30:00-05:00",
+        "attempts": 1,
+        "verified": 1,
+        "distinct_versions": 1,
+        "local_only": "no_receipt",
+        "receipt_minutes_after_close": [
+          39208.55
+        ]
+      },
+      {
+        "day": "20261228",
+        "role": "control",
+        "decision": "2026-12-29T16:00:00-05:00",
+        "earliest_open": "2026-12-30T09:30:00-05:00",
+        "attempts": 2,
+        "verified": 2,
+        "distinct_versions": 1,
+        "local_only": "54a669568dda2c9b64a0ecf2892b9e7627edb65ebafa3ae8cc47ddaa11fb1ef2",
+        "receipt_minutes_after_close": [
+          328.64,
+          328.98
+        ]
+      },
+      {
+        "day": "20270104",
+        "role": "control",
+        "decision": "2027-01-05T16:00:00-05:00",
+        "earliest_open": "2027-01-06T09:30:00-05:00",
+        "attempts": 0,
+        "verified": 0,
+        "distinct_versions": 0,
+        "local_only": "no_receipt",
+        "receipt_minutes_after_close": []
+      }
+    ],
+    "anchored_months": 0,
+    "performance": null,
+    "status": "data_blocked"
+  }
+}

@@ -1,0 +1,18 @@
+# 2026-12-29 UTC · 基线复核
+
+历史 49 项，幸存 0。新前瞻交易日 0。资本 0。第十批最终复核见 REPORT.md。
+
+|市场|角色|状态|数据|设计|推断|执行|风险|前瞻|
+|---|---|---|---|---|---|---|---|---|
+|US|01_us_sec_fundamentals|CLOSED|UNKNOWN|FAIL|UNKNOWN|UNKNOWN|UNKNOWN|FAIL|
+|US|02_us_ownership|PAUSE_DATA|UNKNOWN|FAIL|UNKNOWN|UNKNOWN|UNKNOWN|FAIL|
+|US|03_us_disclosure_events|CLOSED|UNKNOWN|FAIL|FAIL|UNKNOWN|UNKNOWN|FAIL|
+|US|04_us_finra_flow|CLOSED|FAIL|FAIL|UNKNOWN|UNKNOWN|UNKNOWN|FAIL|
+|US|05_us_eia_events|PAUSE_DATA|UNKNOWN|FAIL|FAIL|UNKNOWN|UNKNOWN|FAIL|
+|US|06_us_pit_quality|DIAGNOSTIC_ONLY|UNKNOWN|FAIL|UNKNOWN|UNKNOWN|UNKNOWN|FAIL|
+|CN|07_cn_market_adapter|DIAGNOSTIC_ONLY|UNKNOWN|FAIL|UNKNOWN|UNKNOWN|UNKNOWN|FAIL|
+|CN|08_cn_disclosure|VETO_DATA|FAIL|FAIL|UNKNOWN|UNKNOWN|UNKNOWN|FAIL|
+|CN|09_cn_market_mechanism|VETO_DATA|FAIL|FAIL|UNKNOWN|UNKNOWN|UNKNOWN|FAIL|
+
+UNKNOWN 为缺证，FAIL 为至少一项不满足。各列独立显示，未进入的阶段不计通过。
+原始裁决不变。允许的补证任务见 REVIEW.md，逐项未满足字段见 audit.json。

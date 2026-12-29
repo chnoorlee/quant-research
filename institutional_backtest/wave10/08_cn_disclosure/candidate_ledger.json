@@ -1,0 +1,1 @@
+{"worker":"08_cn_disclosure","nonbaseline_count":0,"candidates":[],"historical_survivors":0,"alpha_found":false,"replications":[{"candidate_id":"cn08_cash_backed_growth_v1","scope":"metadata_only","status":"BLOCKED_PIT","attempted":12,"identity_verified":12,"verified_release":0,"performance":null,"rejections":"audit.json","failed_probes":"REVIEW.md"}]}

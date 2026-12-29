@@ -1,0 +1,36 @@
+{
+  "commands": [
+    "python cn08_panel.py > observations.json",
+    "python sources08.py > calendar.json",
+    "python corrections08.py > corrections.json",
+    "python gate08.py > audit.json",
+    ".venv/bin/python -m pytest -o addopts='' -q test_w10_cn08.py"
+  ],
+  "generated_files": [
+    "observations.json",
+    "calendar.json",
+    "corrections.json",
+    "audit.json"
+  ],
+  "git_base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "preregistration_commit": "f85ed2b37ca89f3977dabd929de51a1d9f8587bd",
+  "runtime": "Python 3.12.16 Poppler 25.03.0 pytest 9.2.0",
+  "sha256": {
+    "../../next_wave/08_cn_disclosure/evidence.json": "6ef4e49bc5de7b78f01d4dcfe162a15bf7da0fd67c2480bd700eca237ce6d992",
+    "README.md": "1020e548efe5a93475f226c5f81840fe36dd9c581cfe6fab89ece3d68b13b8fa",
+    "REVIEW.md": "663ba0912ce4fdcb1e0c70503341ec9461d9f045a98590161a1eca9b4fede3b8",
+    "audit.json": "8bab6213900855650cf636d03a915c59fd77f112751b2b08f2d8b0d33e33f316",
+    "calendar.json": "7da0e83cfcf3196be8036489e96b620ae348407289b5489a1745a26f5f239d56",
+    "candidate_ledger.json": "4369b8382e2a2fa69ef8a82b48f95f9a7458824d8bd2fefaa8c6c6a1614936f8",
+    "cn08_panel.py": "d59ae44d17a3615c734ee475df7489a603eb668e64c7f59a106368b4c7b2a65d",
+    "corrections.json": "bce01e66b34fb4476e0ed039fd85eec428e823a1fa18bcfdc03555ce821fb6fa",
+    "corrections08.py": "149bff598f13606b44eaa6923b8f96ab1dbf5992fb5a701c2fae214f0e8de4aa",
+    "gate08.py": "f55aece06df37eaa0ffc6751d9df7135c07955863eef5d4f21b0ec03f3bf4055",
+    "observations.json": "c2c16345cd0ecd8bcbb5692aa5e6613af78eb8a2e32d52f31fb66690a3480a44",
+    "preregistration.json": "c529747aef1b8bb1c20f54eacacfa71bb1f6e5729f1fd21cf3ce4b17119908b8",
+    "sources08.py": "f291dcc4dfea33f8a1651489e6af724ee84bfde825f6c349d6e4e374270bf2a9",
+    "test_w10_cn08.py": "aef46e411fd178999f7d56b7cefbf3fbceca7bf4616c130766ae97ae2834cbb6"
+  },
+  "sources": "inputs in observations.json, calendar.json and corrections.json include URL, UTC, request and SHA256 where available. Public read only, redistribution rights unverified. Preliminary diagnostics excluded, see REVIEW.md.",
+  "tests": "5 passed"
+}

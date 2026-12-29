@@ -1,0 +1,8 @@
+{
+ "batch":"wave10_cn09",
+ "nonbaseline_attempts":0,
+ "new_candidates":0,
+ "candidates":[],
+ "replications":[{"candidate_id":"CN09_SSE_CAPPED_CLOSE_V1","status":"data_blocked","attempts":["qq_yahoo","sina_qq","sohu_qq_stability"],"rejected_windows":3,"complete_paths":0,"returns":null,"p_value":null}],
+ "historical_survivors":0,"prospective_days":0,"alpha_found":false,"release":"research_only"
+}

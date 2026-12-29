@@ -1,0 +1,413 @@
+{
+  "events": [
+    {
+      "id": "1219506504",
+      "identity": true,
+      "issues": [],
+      "key": "600519_2023",
+      "observed": 10,
+      "related": [
+        "1219506510",
+        "1219506504",
+        "1219506497"
+      ],
+      "revisions": [],
+      "sha256": "c451a0339e78039723e310f481071f81bfcb94e25e6afde17a0c6d5713bb1ee0",
+      "stamp": "2024-04-03T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1222993909",
+      "identity": true,
+      "issues": [],
+      "key": "600519_2024",
+      "observed": 10,
+      "related": [
+        "1222993920",
+        "1222993912",
+        "1222993909"
+      ],
+      "revisions": [],
+      "sha256": "a7210a641289973f3f7fc4d4a2f3097f18346c5c621af1cc9960e4c9131642db",
+      "stamp": "2025-04-03T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1219873639",
+      "identity": true,
+      "issues": [],
+      "key": "000858_2023",
+      "observed": 15,
+      "related": [
+        "1220225927",
+        "1219873658",
+        "1219873639"
+      ],
+      "revisions": [],
+      "sha256": "a80c71d266cfe0522f565e04ec9c7cbbbc5ef6930b75cb6298d3a9ac2ff83021",
+      "stamp": "2024-04-29T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1223311582",
+      "identity": true,
+      "issues": [],
+      "key": "000858_2024",
+      "observed": 15,
+      "related": [
+        "1223644575",
+        "1223311582",
+        "1223311527"
+      ],
+      "revisions": [],
+      "sha256": "9a7412b7c32c6c8adb0c5bda2fc32b54d49ae4960bad28e2d0521f347cc534f1",
+      "stamp": "2025-04-26T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1219833273",
+      "identity": true,
+      "issues": [],
+      "key": "600809_2023",
+      "observed": 10,
+      "related": [
+        "1219833278",
+        "1219833273"
+      ],
+      "revisions": [],
+      "sha256": "524b72b78f944df910415d3ee3aa01f4404af428db22663e1d4cf076a3835961",
+      "stamp": "2024-04-26T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1223414564",
+      "identity": true,
+      "issues": [],
+      "key": "600809_2024",
+      "observed": 10,
+      "related": [
+        "1223414564",
+        "1223414537"
+      ],
+      "revisions": [],
+      "sha256": "d973a44f18a36b96e9879b4b1352aa777ad5244a2fca378a6e7a3b2b113256a6",
+      "stamp": "2025-04-30T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1219917780",
+      "identity": true,
+      "issues": [],
+      "key": "603369_2023",
+      "observed": 9,
+      "related": [
+        "1219917783",
+        "1219917780"
+      ],
+      "revisions": [],
+      "sha256": "246ca7153a113975a6a33a6015eaeb47e0f7c7f7a722e8189215a815e369353f",
+      "stamp": "2024-04-30T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1223416269",
+      "identity": true,
+      "issues": [],
+      "key": "603369_2024",
+      "observed": 9,
+      "related": [
+        "1223416277",
+        "1223416269"
+      ],
+      "revisions": [],
+      "sha256": "cf1719dcd0992af4945cef265697987bad305035ad8f803fd3db41de1ffbaa32",
+      "stamp": "2025-04-30T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1219873011",
+      "identity": true,
+      "issues": [],
+      "key": "000568_2023",
+      "observed": 17,
+      "related": [
+        "1220035620",
+        "1219873011",
+        "1219872991"
+      ],
+      "revisions": [],
+      "sha256": "16d505eec432e2a5febb65185b04ee48e152b80c6fbfc8db144d6edcf2f51d22",
+      "stamp": "2024-04-27T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1223330076",
+      "identity": true,
+      "issues": [],
+      "key": "000568_2024",
+      "observed": 17,
+      "related": [
+        "1223535052",
+        "1223350383",
+        "1223330076"
+      ],
+      "revisions": [],
+      "sha256": "20a8f822931e3ef30576d4679b2278ef1c05a2ae690b29139b9966746969a113",
+      "stamp": "2025-04-28T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1219873250",
+      "identity": true,
+      "issues": [],
+      "key": "002304_2023",
+      "observed": 16,
+      "related": [
+        "1220245961",
+        "1219873250",
+        "1219873234"
+      ],
+      "revisions": [],
+      "sha256": "519722e0bd94066d2cff08c5117e751dbe54394923c6e5512010a6c945d8fab7",
+      "stamp": "2024-04-27T00:00:00+08:00",
+      "storage_missing": true
+    },
+    {
+      "id": "1223370541",
+      "identity": true,
+      "issues": [],
+      "key": "002304_2024",
+      "observed": 16,
+      "related": [
+        "1223732768",
+        "1223370541",
+        "1223370519"
+      ],
+      "revisions": [],
+      "sha256": "2e5b7f54b4f39b4755627bfe54d58be4a73ef2612bbf994397a8942c7a1c7fb5",
+      "stamp": "2025-04-29T00:00:00+08:00",
+      "storage_missing": true
+    }
+  ],
+  "inputs": {
+    "000568_1": {
+      "modified": null,
+      "params": {
+        "column": "szse",
+        "pageNum": 1,
+        "pageSize": 30,
+        "seDate": "2024-01-01~2025-12-31",
+        "searchkey": "\u5e74\u5ea6\u62a5\u544a",
+        "stock": "000568,gssz0000568",
+        "tabName": "fulltext"
+      },
+      "sha256": "239f5ee71050040b07eb4bc19deb30cdaf65df37dd3dd7b0cb29cf000f43d3c9",
+      "size": 11146,
+      "status": 200,
+      "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+      "utc": "2026-12-29T02:29:07.372887+00:00"
+    },
+    "000568_2023": {
+      "modified": "Fri, 26 Apr 2024 17:17:35 GMT",
+      "params": null,
+      "sha256": "16d505eec432e2a5febb65185b04ee48e152b80c6fbfc8db144d6edcf2f51d22",
+      "size": 315420,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219873011.PDF",
+      "utc": "2026-12-29T02:29:17.548685+00:00"
+    },
+    "000568_2024": {
+      "modified": "Sun, 27 Apr 2025 07:38:27 GMT",
+      "params": null,
+      "sha256": "20a8f822931e3ef30576d4679b2278ef1c05a2ae690b29139b9966746969a113",
+      "size": 217276,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-28/1223330076.PDF",
+      "utc": "2026-12-29T02:29:19.736523+00:00"
+    },
+    "000858_1": {
+      "modified": null,
+      "params": {
+        "column": "szse",
+        "pageNum": 1,
+        "pageSize": 30,
+        "seDate": "2024-01-01~2025-12-31",
+        "searchkey": "\u5e74\u5ea6\u62a5\u544a",
+        "stock": "000858,gssz0000858",
+        "tabName": "fulltext"
+      },
+      "sha256": "64b245c04d10fa8e993dd7cce241d7e1a782a68b396dd7ee7ba9845ca5cf492f",
+      "size": 9645,
+      "status": 200,
+      "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+      "utc": "2026-12-29T02:29:04.621899+00:00"
+    },
+    "000858_2023": {
+      "modified": "Sun, 28 Apr 2024 07:49:09 GMT",
+      "params": null,
+      "sha256": "a80c71d266cfe0522f565e04ec9c7cbbbc5ef6930b75cb6298d3a9ac2ff83021",
+      "size": 482394,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-29/1219873639.PDF",
+      "utc": "2026-12-29T02:29:10.182575+00:00"
+    },
+    "000858_2024": {
+      "modified": "Fri, 25 Apr 2025 12:54:49 GMT",
+      "params": null,
+      "sha256": "9a7412b7c32c6c8adb0c5bda2fc32b54d49ae4960bad28e2d0521f347cc534f1",
+      "size": 450507,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223311582.PDF",
+      "utc": "2026-12-29T02:29:13.797818+00:00"
+    },
+    "002304_1": {
+      "modified": null,
+      "params": {
+        "column": "szse",
+        "pageNum": 1,
+        "pageSize": 30,
+        "seDate": "2024-01-01~2025-12-31",
+        "searchkey": "\u5e74\u5ea6\u62a5\u544a",
+        "stock": "002304,9900008689",
+        "tabName": "fulltext"
+      },
+      "sha256": "5ee2b99af78e8b1c9a26bc116892cc4861197cc039c6997f02777716f391c877",
+      "size": 10332,
+      "status": 200,
+      "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+      "utc": "2026-12-29T02:29:07.707031+00:00"
+    },
+    "002304_2023": {
+      "modified": "Fri, 26 Apr 2024 17:20:41 GMT",
+      "params": null,
+      "sha256": "519722e0bd94066d2cff08c5117e751dbe54394923c6e5512010a6c945d8fab7",
+      "size": 367453,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219873250.PDF",
+      "utc": "2026-12-29T02:29:19.785124+00:00"
+    },
+    "002304_2024": {
+      "modified": "Mon, 28 Apr 2025 13:11:15 GMT",
+      "params": null,
+      "sha256": "2e5b7f54b4f39b4755627bfe54d58be4a73ef2612bbf994397a8942c7a1c7fb5",
+      "size": 295545,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223370541.PDF",
+      "utc": "2026-12-29T02:29:19.911428+00:00"
+    },
+    "600519_1": {
+      "modified": null,
+      "params": {
+        "column": "sse",
+        "pageNum": 1,
+        "pageSize": 30,
+        "seDate": "2024-01-01~2025-12-31",
+        "searchkey": "\u5e74\u5ea6\u62a5\u544a",
+        "stock": "600519,gssh0600519",
+        "tabName": "fulltext"
+      },
+      "sha256": "2389248df9234f4baf30b08684d2d432dec430602fc9be7f596918eb9f45fa1d",
+      "size": 6521,
+      "status": 200,
+      "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+      "utc": "2026-12-29T02:29:04.620703+00:00"
+    },
+    "600519_2023": {
+      "modified": "Tue, 02 Apr 2024 14:20:19 GMT",
+      "params": null,
+      "sha256": "c451a0339e78039723e310f481071f81bfcb94e25e6afde17a0c6d5713bb1ee0",
+      "size": 643069,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-03/1219506504.PDF",
+      "utc": "2026-12-29T02:29:10.181804+00:00"
+    },
+    "600519_2024": {
+      "modified": "Wed, 02 Apr 2025 13:21:13 GMT",
+      "params": null,
+      "sha256": "a7210a641289973f3f7fc4d4a2f3097f18346c5c621af1cc9960e4c9131642db",
+      "size": 546909,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993909.PDF",
+      "utc": "2026-12-29T02:29:10.182315+00:00"
+    },
+    "600809_1": {
+      "modified": null,
+      "params": {
+        "column": "sse",
+        "pageNum": 1,
+        "pageSize": 30,
+        "seDate": "2024-01-01~2025-12-31",
+        "searchkey": "\u5e74\u5ea6\u62a5\u544a",
+        "stock": "600809,gssh0600809",
+        "tabName": "fulltext"
+      },
+      "sha256": "7e0e6bc7e6707d149389357733af0016d1cbead27da5458e0e2a99dd2797519e",
+      "size": 6567,
+      "status": 200,
+      "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+      "utc": "2026-12-29T02:29:04.622496+00:00"
+    },
+    "600809_2023": {
+      "modified": "Thu, 25 Apr 2024 12:59:18 GMT",
+      "params": null,
+      "sha256": "524b72b78f944df910415d3ee3aa01f4404af428db22663e1d4cf076a3835961",
+      "size": 598426,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-26/1219833273.PDF",
+      "utc": "2026-12-29T02:29:14.161940+00:00"
+    },
+    "600809_2024": {
+      "modified": "Tue, 29 Apr 2025 12:31:09 GMT",
+      "params": null,
+      "sha256": "d973a44f18a36b96e9879b4b1352aa777ad5244a2fca378a6e7a3b2b113256a6",
+      "size": 223292,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223414564.PDF",
+      "utc": "2026-12-29T02:29:15.641066+00:00"
+    },
+    "603369_1": {
+      "modified": null,
+      "params": {
+        "column": "sse",
+        "pageNum": 1,
+        "pageSize": 30,
+        "seDate": "2024-01-01~2025-12-31",
+        "searchkey": "\u5e74\u5ea6\u62a5\u544a",
+        "stock": "603369,9900023168",
+        "tabName": "fulltext"
+      },
+      "sha256": "eaef2ee4f2086ee99811bc91e46ed379a5587b742899719306ee78b3a3d2f6b8",
+      "size": 6408,
+      "status": 200,
+      "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+      "utc": "2026-12-29T02:29:07.321027+00:00"
+    },
+    "603369_2023": {
+      "modified": "Mon, 29 Apr 2024 12:54:51 GMT",
+      "params": null,
+      "sha256": "246ca7153a113975a6a33a6015eaeb47e0f7c7f7a722e8189215a815e369353f",
+      "size": 612927,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219917780.PDF",
+      "utc": "2026-12-29T02:29:17.099088+00:00"
+    },
+    "603369_2024": {
+      "modified": "Tue, 29 Apr 2025 13:01:16 GMT",
+      "params": null,
+      "sha256": "cf1719dcd0992af4945cef265697987bad305035ad8f803fd3db41de1ffbaa32",
+      "size": 218184,
+      "status": 200,
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223416269.PDF",
+      "utc": "2026-12-29T02:29:17.457838+00:00"
+    },
+    "issuers": {
+      "modified": "Tue, 29 Dec 2026 02:26:52 GMT",
+      "params": null,
+      "sha256": "7d60c5d7af8be16d7286c83b29b3557a5b5107d7e9685de9b6a8be6cabb2293f",
+      "size": 594098,
+      "status": 200,
+      "url": "https://www.cninfo.com.cn/new/data/szse_stock.json",
+      "utc": "2026-12-29T02:28:58.801142+00:00"
+    }
+  }
+}

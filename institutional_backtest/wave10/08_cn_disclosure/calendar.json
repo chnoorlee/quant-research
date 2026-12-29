@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "detail": null,
+    "sh2024": true,
+    "sh2025": true,
+    "sz2024-04": "111000011111001111100111110011",
+    "sz2024-05": "0000011111001111100111110011111",
+    "sz2025-04": "111000111110011111001111100111",
+    "sz2025-05": "0000011110011111001111100111110"
+  },
+  "inputs": {
+    "detail": {
+      "error": "HTTPError",
+      "failure": "HTTPError",
+      "params": null,
+      "status": 500,
+      "url": "https://www.cninfo.com.cn/new/announcement/bulletin_detail?announceId=1219506504&flag=true",
+      "utc": "2026-12-29T02:30:01.496845+00:00"
+    },
+    "sh2024": {
+      "modified": null,
+      "params": null,
+      "sha256": "168656590f8d3ada12dfbf117cd318b05effacfc951520128f55cdd65e8c6f41",
+      "size": 28896,
+      "status": 200,
+      "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20231226_5733939.shtml",
+      "utc": "2026-12-29T02:29:58.830666+00:00"
+    },
+    "sh2025": {
+      "modified": null,
+      "params": null,
+      "sha256": "6072f2e84520929552b238c63addfad48659ce42ba506bf3901503c59ccde97e",
+      "size": 28908,
+      "status": 200,
+      "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20241223_10767108.shtml",
+      "utc": "2026-12-29T02:29:59.101444+00:00"
+    },
+    "sz2024-04": {
+      "modified": null,
+      "params": null,
+      "sha256": "8980f865b7cb7e346b4c061d98142827c7a3463987b61f15aa7843795a2b7fb9",
+      "size": 1293,
+      "status": 200,
+      "url": "https://www.szse.cn/api/report/exchange/onepersistenthour/monthList?month=2024-04",
+      "utc": "2026-12-29T02:29:55.091676+00:00"
+    },
+    "sz2024-05": {
+      "modified": null,
+      "params": null,
+      "sha256": "2a065d1cba4f7afe53f1fe89da8eff64fb75a99d6a672481bfb147d26596f549",
+      "size": 1335,
+      "status": 200,
+      "url": "https://www.szse.cn/api/report/exchange/onepersistenthour/monthList?month=2024-05",
+      "utc": "2026-12-29T02:29:55.092462+00:00"
+    },
+    "sz2025-04": {
+      "modified": null,
+      "params": null,
+      "sha256": "40d6115fc69bc620050f90140e029b90650364bb3e6a922967b09f25d5716c70",
+      "size": 1293,
+      "status": 200,
+      "url": "https://www.szse.cn/api/report/exchange/onepersistenthour/monthList?month=2025-04",
+      "utc": "2026-12-29T02:29:55.093439+00:00"
+    },
+    "sz2025-05": {
+      "modified": null,
+      "params": null,
+      "sha256": "bc325e7f224224ac5173bde3062d8c78336e7087b78a728830f5f28c7786c2bb",
+      "size": 1335,
+      "status": 200,
+      "url": "https://www.szse.cn/api/report/exchange/onepersistenthour/monthList?month=2025-05",
+      "utc": "2026-12-29T02:29:58.573570+00:00"
+    }
+  }
+}

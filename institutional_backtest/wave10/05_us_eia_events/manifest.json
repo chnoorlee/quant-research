@@ -1,0 +1,30 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "preregistration": "27fc8255375692f996b5c7374502403f9542b4df",
+  "sources": "sources.json",
+  "license": "https://www.eia.gov/about/copyrights_reuse.php",
+  "commands": [
+    "python acquire.py",
+    "python eia_audit.py",
+    "python -m unittest -v test_eia_w10"
+  ],
+  "tests": "4 passed",
+  "runtime": "Python 3.12, curl, Poppler",
+  "outputs": [
+    "sources.json",
+    "audit.json"
+  ],
+  "note": "Initial latest HTML acquired separately via curl -fsS --max-time 45 using sources.json latest URL and .cache/latest. Retrieval timestamp from file mtime. Replay integrated into acquire.py.",
+  "sha256": {
+    "acquire.py": "78b26cb6a710e43c107d9b767d121422f6f55b19c61997937e879e9d03a3b4b6",
+    "README.md": "d07be61097794112602dd3c833d38dae4b98c493b25005515b2b3a718cdd9979",
+    "REVIEW.md": "1970ad6eda97ea84d6974a09e05c0840d2ab2e8444db8872f77f78124f66d2d5",
+    "candidate_ledger.json": "816866f3488d08c33008bc20b6f3022cb083d653fd87f8d91ff1c5e901fcfb72",
+    "audit.json": "fe70bd9306766f4e799a36074dd53857982692c6324549d9471db658dd50a54f",
+    "preregistration.json": "f61a7761c3adb911d30fea5b214ff490827592ee83edcbf5793cc9632f036e8f",
+    "test_eia_w10.py": "a325b438021debba55f71a4447e6c093d0e42f02ec0e45a55036c39ef40e5287",
+    "eia_audit.py": "8ab58914789e800bf9d1ab40bd04907da93fb0a49a8fd631a4fd3e384a5948c5",
+    "sources.json": "c611841efa7412aec0ef512c311627dcc6e144360f641712ebca69ed7790e1b0",
+    ".gitignore": "70a213afeabe5ac38ae4c88b2c7002ce5068b91a3e57a032245ab809dc6fa460"
+  }
+}

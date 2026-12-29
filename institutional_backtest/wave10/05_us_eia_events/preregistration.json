@@ -1,0 +1,10 @@
+{
+ "replication_of":"w9_05_wpsr_draw_v1","new_nonbaseline_count":0,
+ "scope":"All 2025 WPSR release dates in official archive, 52 expected. Historical only. Prior 2024 Q1 excluded, historical ETF universe previously inspected. No selection.",
+ "source":"US EIA WPSR archive PDF issue summaries and table 1, public agency statistics only. https://www.eia.gov/about/copyrights_reuse.php",
+ "rule":"Negative reported weekly change US commercial crude ex SPR indicates possible delayed repricing of producer profits. Long XLE only on draws else zero interest cash. Decide first NYSE close on a session strictly after dated release, enter next open exit one open later.",
+ "controls":"Continuous XLE, every-event XLE, draw SPY, adjusted open returns. Per side 0/10/25/50 bps including base 5 commission + 5 slippage.",
+ "gate":"Require all issues with authenticated original publication timestamps, contemporaneous immutable capture and correction history, valid NYSE calendar and corporate action checked executable prices. No price analysis on failure.",
+ "sample":"At least 20 each draws and others and 40 effective events using n/(1+2 sum positive lag correlations of draw flag at lags 1..4). Require continuous weeks. Diagnostic only.",
+ "null":"Nonpositive draw minus other mean XLE less SPY excess. Require positive gap with lag 4 HAC and global Bonferroni at 5%, and beat both event controls net at 10 bps. No capital qualification."
+}

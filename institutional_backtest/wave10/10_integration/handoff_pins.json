@@ -1,0 +1,47 @@
+{
+  "01_us_sec_fundamentals": {
+    "commit": "d2071e3d15fea552955e0c932998dd29be2a9321",
+    "host_time": "2026-12-28T21:27:42-05:00",
+    "sha256": "3241c52805f7354c72a67a217911b7b3ef8e84fad2287d60f7e49fb3e4bfd87f"
+  },
+  "02_us_ownership": {
+    "commit": "5dab4079358770383506234d09ac0eecc62640e4",
+    "host_time": "2026-12-28T21:27:37-05:00",
+    "sha256": "8daa6e41d2591ab6b97aa73819ccb88c4ee1426ab507934674f0afddf12c4115"
+  },
+  "03_us_disclosure_events": {
+    "commit": "782dc656a3a334cfc494430f1bfa43023fde5b56",
+    "host_time": "2026-12-28T21:27:52-05:00",
+    "sha256": "b6eb00487e06d9febe96fefdd135230ce642994031d9da3286258233644e8162"
+  },
+  "04_us_finra_flow": {
+    "commit": "b911cb25ad9d5b20de4535a066f6018d368e803c",
+    "host_time": "2026-12-28T21:27:51-05:00",
+    "sha256": "dfb7d70e2e344675390bb71afeb1d6dabd48ece839ca43152c85167d020a4608"
+  },
+  "05_us_eia_events": {
+    "commit": "27fc8255375692f996b5c7374502403f9542b4df",
+    "host_time": "2026-12-28T21:27:40-05:00",
+    "sha256": "f61a7761c3adb911d30fea5b214ff490827592ee83edcbf5793cc9632f036e8f"
+  },
+  "06_us_pit_quality": {
+    "commit": "c03bcd65037b7a6bd52958bd277f69c17bb11f66",
+    "host_time": "2026-12-28T21:27:49-05:00",
+    "sha256": "247b684c999796e59d040b0192053586c4860d98e3adbecd4c2dfefb0aaa31be"
+  },
+  "07_cn_market_adapter": {
+    "commit": "0772be47e3918c8ad4d52ac47c287d99296e9ad5",
+    "host_time": "2026-12-28T21:27:49-05:00",
+    "sha256": "7757e978633279cd38bb533f0332e40219143f155a578e02374aee3ab97efb22"
+  },
+  "08_cn_disclosure": {
+    "commit": "f85ed2b37ca89f3977dabd929de51a1d9f8587bd",
+    "host_time": "2026-12-28T21:27:45-05:00",
+    "sha256": "c529747aef1b8bb1c20f54eacacfa71bb1f6e5729f1fd21cf3ce4b17119908b8"
+  },
+  "09_cn_market_mechanism": {
+    "commit": "cb9261327c5cc6509b4b6a3ea1f38c610f79bc1b",
+    "host_time": "2026-12-28T21:27:55-05:00",
+    "sha256": "8ccae86bc400121095100d1bb54dcf345e948cefafad931d1b170d6c9215f878"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "rows": [
+    {
+      "key": "600519_2023",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "prior_matches": true,
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2024-04-08",
+        "2024-04-09",
+        "2024-04-16"
+      ],
+      "delay_days": 5
+    },
+    {
+      "key": "600519_2024",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "prior_matches": true,
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2025-04-07",
+        "2025-04-08",
+        "2025-04-15"
+      ],
+      "delay_days": 4
+    },
+    {
+      "key": "000858_2023",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "prior_matches": true,
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2024-04-30",
+        "2024-05-06",
+        "2024-05-13"
+      ],
+      "delay_days": 1
+    },
+    {
+      "key": "000858_2024",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "prior_matches": true,
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2025-04-28",
+        "2025-04-29",
+        "2025-05-09"
+      ],
+      "delay_days": 2
+    },
+    {
+      "key": "600809_2023",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2024-04-29",
+        "2024-04-30",
+        "2024-05-10"
+      ],
+      "delay_days": 3
+    },
+    {
+      "key": "600809_2024",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2025-05-06",
+        "2025-05-07",
+        "2025-05-14"
+      ],
+      "delay_days": 6
+    },
+    {
+      "key": "603369_2023",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2024-05-06",
+        "2024-05-07",
+        "2024-05-14"
+      ],
+      "delay_days": 6
+    },
+    {
+      "key": "603369_2024",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2025-05-06",
+        "2025-05-07",
+        "2025-05-14"
+      ],
+      "delay_days": 6
+    },
+    {
+      "key": "000568_2023",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": 0,
+      "calendar_only": [
+        "2024-04-29",
+        "2024-04-30",
+        "2024-05-10"
+      ],
+      "delay_days": 2
+    },
+    {
+      "key": "000568_2024",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2025-04-29",
+        "2025-04-30",
+        "2025-05-12"
+      ],
+      "delay_days": 1
+    },
+    {
+      "key": "002304_2023",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": 0,
+      "calendar_only": [
+        "2024-04-29",
+        "2024-04-30",
+        "2024-05-10"
+      ],
+      "delay_days": 2
+    },
+    {
+      "key": "002304_2024",
+      "reasons": [
+        "DATE_ONLY",
+        "NO_BOUND_RECEIPT",
+        "CHAIN_UNPROVEN",
+        "NO_PIT_UNIVERSE",
+        "NO_AUDITED_EXECUTION"
+      ],
+      "modified_day_offset": -1,
+      "calendar_only": [
+        "2025-04-30",
+        "2025-05-06",
+        "2025-05-13"
+      ],
+      "delay_days": 1
+    }
+  ],
+  "eligible": 0,
+  "performance": null
+}

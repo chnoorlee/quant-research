@@ -1,0 +1,38 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "preregistration": "782dc656a3a334cfc494430f1bfa43023fde5b56",
+  "repair_plan": "0f35f959b6003b3804bae15bcf775cb79e952056",
+  "commands": [
+    "python -B acquire.py metadata.json",
+    "python -B replicate.py metadata.json round_b.json",
+    "python -B repair.py metadata.json extended.json",
+    "python -B replicate.py extended.json round_c.json",
+    "python -B -m unittest -v test_wave10_disclosures"
+  ],
+  "tests": "7 passed",
+  "license": "SEC public metadata only. Pinned yfinance internal research only. No raw redistribution.",
+  "sources": "metadata.json and extended.json per issuer URL, UTC, SHA256. round_c.json market download times and SHA256.",
+  "generated": [
+    "metadata.json",
+    "round_b.json",
+    "extended.json",
+    "round_c.json",
+    "candidate_ledger.json",
+    "manifest.json",
+    "WORKER_DONE.md"
+  ],
+  "sha256": {
+    "README.md": "68f05acf471eded9d9bdd01bf6e7ea998090fcc4b80785c01e2a700095a1dc90",
+    "REVIEW.md": "020c5093decc729498abd87c334d043cac7506e9b397bec6cace45bf77bdf303",
+    "acquire.py": "30230312879caf9610a8afc8d8f2cbe41b83d98154291c81f7a691ca6e9019dd",
+    "candidate_ledger.json": "3e8d8ecf75da1016939304156299fd55cab3ee780daf860d89682f958f756584",
+    "extended.json": "0380b2fffb5f299e21b3092826bcf7ab9a254f478b7a3ab5e33556cda2679d1a",
+    "metadata.json": "45e83e134684e9cd066a22de53f4e848fcdc5ed3ce1c5d11add30762abf71abe",
+    "preregistration.json": "b6eb00487e06d9febe96fefdd135230ce642994031d9da3286258233644e8162",
+    "repair.py": "9f55190bf4b69ebae00a9d4668c8821de6d1158655f0783364dc436f61a81238",
+    "replicate.py": "484ec7cf75476e20b30ecc8aadf395e99b0ae1d26944f97665d3524dd8543fc5",
+    "round_b.json": "e5cf92c5929464f5254001a30cc293107d52c567ae15f28c817611b68f82fed9",
+    "round_c.json": "f8858dc1441ea8166fbbde499ac8e7c4c56e3eb75ef924044d4ac9b1d383c859",
+    "test_wave10_disclosures.py": "7d4d4aba9bb99534e49141648df418a050e76011723550ed54173b3bb35d093e"
+  }
+}

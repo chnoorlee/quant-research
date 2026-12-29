@@ -1,0 +1,116 @@
+{
+  "2025q1.zip": {
+    "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q1_form345.zip",
+    "utc": "2026-12-29T02:27:53.979631+00:00",
+    "sha256": "37f6b4287df129b88acf0782498540640d055b1c893320877e329945b534a8c2",
+    "size": 12804783
+  },
+  "2025q2.zip": {
+    "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q2_form345.zip",
+    "utc": "2026-12-29T02:27:58.654375+00:00",
+    "sha256": "64e7f81328933b1281bd8737961048d76d2ab3d5d1d2d7149a32ec061b0e3ff2",
+    "size": 9860984
+  },
+  "2025q3.zip": {
+    "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q3_form345.zip",
+    "utc": "2026-12-29T02:28:03.093680+00:00",
+    "sha256": "9c57f272b7230500771f661bc1fe181527ed6b76a6f45d23a910c7fc7e9fcfa4",
+    "size": 7956025
+  },
+  "2025q4.zip": {
+    "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q4_form345.zip",
+    "utc": "2026-12-29T02:28:06.742820+00:00",
+    "sha256": "6af26a68f5834eab96dff2c568530d9213638d3e6c9d1256e4f6c9f8af1d2d28",
+    "size": 8309708
+  },
+  "2026q1.zip": {
+    "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q1_form345.zip",
+    "utc": "2026-12-29T02:28:10.732131+00:00",
+    "sha256": "3dcb680593f5829bc951cb0969e858b60fc21a6835b094838218093a849592d6",
+    "size": 13874904
+  },
+  "2488.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000002488.json",
+    "utc": "2026-12-29T02:28:33.174105+00:00",
+    "sha256": "52cdbe2a661456d66d72c69bee5104e7ca19bf1317044cf8924f715686827874",
+    "size": 162078
+  },
+  "19617.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+    "utc": "2026-12-29T02:28:36.595663+00:00",
+    "sha256": "bd2a4981a853869ff4f74ff3cc7b6728cf682c120d1bf3f496b8168a6a0b017d",
+    "size": 4672540
+  },
+  "21344.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000021344.json",
+    "utc": "2026-12-29T02:28:41.570513+00:00",
+    "sha256": "bbbc3859ab5f89d1238b05b9ada1dedd47ead60afc48fa1b5b4e19a762b787ab",
+    "size": 158629
+  },
+  "CIK0000019617-submissions-001.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-001.json",
+    "utc": "2026-12-29T02:29:51.859146+00:00",
+    "sha256": "eaa7cc31b1f56642fe0e0108ce60a0c9dcde2a1b9a266ae955897d12951c6ed8",
+    "size": 367400
+  },
+  "CIK0000019617-submissions-002.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-002.json",
+    "utc": "2026-12-29T02:29:56.072134+00:00",
+    "sha256": "a02bc3790c905c7547e0b2a1f2f3327d17084b0204aa9f72e0d66dba8e804454",
+    "size": 369137
+  },
+  "CIK0000019617-submissions-003.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-003.json",
+    "utc": "2026-12-29T02:29:59.894345+00:00",
+    "sha256": "e2bf7c93585d5fbac2dc07839236793c3f0488b44af4a590c3aec368665d79e4",
+    "size": 379907
+  },
+  "CIK0000019617-submissions-004.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-004.json",
+    "utc": "2026-12-29T02:30:04.304711+00:00",
+    "sha256": "f37d0c60aad71c70ce3dabbd54900f60179e6ee39f80128e7f137446c1400afd",
+    "size": 368283
+  },
+  "CIK0000019617-submissions-005.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-005.json",
+    "utc": "2026-12-29T02:30:07.895031+00:00",
+    "sha256": "55c38742f503d8cff50ba2c335b057a9a04af4241698479b390af63491924b8f",
+    "size": 363920
+  },
+  "CIK0000019617-submissions-006.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-006.json",
+    "utc": "2026-12-29T02:30:11.638846+00:00",
+    "sha256": "b62c02c07216e211c4649039181425c6f8d84224fc9deecc4c447edb107494af",
+    "size": 373136
+  },
+  "CIK0000019617-submissions-007.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-007.json",
+    "utc": "2026-12-29T02:30:15.843774+00:00",
+    "sha256": "1910b1aac5a8dc345819a5dc1b13004cf2f4ebcec1d4364ac9001829c5ca0c8c",
+    "size": 382589
+  },
+  "CIK0000019617-submissions-008.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-008.json",
+    "utc": "2026-12-29T02:30:20.338538+00:00",
+    "sha256": "a02210302a22ff4b7f2b6271f2ba5aba4b2c22d2524c42574de610e93794a12a",
+    "size": 363454
+  },
+  "CIK0000019617-submissions-009.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-009.json",
+    "utc": "2026-12-29T02:30:23.786656+00:00",
+    "sha256": "10df2708920a9686d8d8e68d2c763044fb6ea193983c751a6bbc850924080069",
+    "size": 360406
+  },
+  "CIK0000019617-submissions-010.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-010.json",
+    "utc": "2026-12-29T02:30:27.166832+00:00",
+    "sha256": "bbb684de38be5ce24dfff3f53381a260b77d1763d35293c7c231655400aa0658",
+    "size": 368788
+  },
+  "CIK0000019617-submissions-011.json": {
+    "url": "https://data.sec.gov/submissions/CIK0000019617-submissions-011.json",
+    "utc": "2026-12-29T02:30:30.616323+00:00",
+    "sha256": "92979fadd7748ef0e3891ca7c2b0a80ae206c7a77a0e897b1086282e938a8ab6",
+    "size": 368656
+  }
+}

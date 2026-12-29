@@ -1,0 +1,11 @@
+{
+ "utc":"2026-12-29 02:27:37 UTC",
+ "replication_of":"w9_sec_cash_conversion_annual_v1",
+ "new_candidates":0,
+ "scope":"Public SEC Financial Statement Data Sets, research only, aggregate redistribution. First quarters of 2014, 2019, 2024 as fixed five-year spacing. All original FY 10-K CIKs, no survival screen. Earlier stocks may overlap, report counts excluding all original 30 CIKs. Historical filing cohorts only, no claim of virgin returns.",
+ "fallback":"If no usable quarter, use SEC Companyfacts and submissions for config positions 13-30, all FY 10-K at same Q1 filed dates, previously exposed price panel, diagnostics only.",
+ "score":"Higher (NetCashProvidedByUsedInOperatingActivities - NetIncomeLoss)/Assets, USD annual company total, same accession and report end, positive assets, unique facts. No amendments or reprints, first original. Require filed and accepted, strictly before June last session close date, age <=550 days. Separately audit amendment quarantine from visibility date.",
+ "gate":"Each cohort >=500 new CIKs, >=80% scorable, complete original vintage chain and timestamped listing/security links, audited next open and delisting-inclusive prices for every eligible name. No return evidence if any missing.",
+ "null":"Nonpositive mean annual rank IC or net spread. No rescue on three cross-sections. Wave9 full 13 years and all splits still required. Top ceil(n/3) equal long vs all eligible equal, June close then next July first open to following July first open, 0/10/25/50 bps one-way drifted L1 incl entry and exit. All frozen institutional gates remain.",
+ "license":"SEC public access under fair use access rules, no raw republication. Stop on explicit denial."
+}

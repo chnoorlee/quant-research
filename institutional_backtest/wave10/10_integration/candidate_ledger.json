@@ -1,0 +1,20 @@
+{
+  "role": "10_integration",
+  "id": "W10_DIRECTOR_CONTROL_V1",
+  "historical_nonbaseline": 49,
+  "historical_survivors": 0,
+  "nonbaseline_trials": 0,
+  "candidates": [],
+  "diagnostic": "9 Wave 9 packages rechecked. Synthetic self-report challenge initially failed, then passed after adding session-chain controls.",
+  "peer_registration_snapshot": {
+    "new_ids": [
+      "w10_04_cnms_close_lag1"
+    ],
+    "minimum_cumulative_registered": 50,
+    "scope": "Final audit in global_ledger.json. One new timing rule, six replications and two diagnostics."
+  },
+  "prospective_days_verified": 0,
+  "alpha_found": false,
+  "capital": 0,
+  "status": "research_only"
+}

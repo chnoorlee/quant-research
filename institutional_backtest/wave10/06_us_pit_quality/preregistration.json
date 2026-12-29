@@ -1,0 +1,9 @@
+{
+ "registered_host_utc":"2026-12-29T02:27:48Z",
+ "id":"W10_06_integrity", "base":"70118e2bcc120ca8e57282983d8b7072d43774f4",
+ "scope":"All seven previously examined US price panels, legacy paper artifacts and frozen contract. Local yfinance derivatives only, no raw redistribution. No new market sample.",
+ "null":"Legacy evidence insufficient for PIT admission. Missing evidence is a blocker, never a zero return.",
+ "gate":"100% verified files and expected security-session evidence including exited names, positive volume for active observations, point-in-time raw/action/version, independent check. No imputation. Require published <= received <= scheduled close, explicit processing delay. Purge labels crossing split, embargo at least one scheduled session.",
+ "baseline":"No capital or orders. Offline long-only target logging with fixed one-way commission 5 and slippage 5 bp, no performance. No simulated or newly downloaded historical days count as prospective.",
+ "attempts":1, "candidate_ids":[], "nonbaseline_trials":0, "prior":49
+}

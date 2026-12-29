@@ -1,0 +1,168 @@
+{
+  "records": [
+    {
+      "key": "qq600327",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600327,day,2024-11-29,2024-12-03,10,",
+      "utc": "2026-12-29T02:30:37.586289+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "ee149b8508896dc2797f0f9d0570cf45a127cffe6ebb67f240d5e8eddc7cd3b7",
+      "dates": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ],
+      "normalized_sha256": "0f0ec1d93c13cb15ce3f3f1e7bf9fb725c130b938dea5025b0427a5b5eb56b4d"
+    },
+    {
+      "key": "sohu600327",
+      "url": "https://q.stock.sohu.com/hisHq?code=cn_600327&start=20241129&end=20241203&stat=0&order=D&period=d&rt=json",
+      "utc": "2026-12-29T02:30:41.546783+00:00",
+      "http": 200,
+      "final": "https://q.stock.sohu.com/hisHq",
+      "sha256": "ecce137df145e846fe4e2021542d41812c119622833613ee63aea87acf408877",
+      "dates": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ],
+      "normalized_sha256": "0f0ec1d93c13cb15ce3f3f1e7bf9fb725c130b938dea5025b0427a5b5eb56b4d"
+    },
+    {
+      "key": "qq2600327",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600327,day,2024-11-29,2024-12-03,10,",
+      "utc": "2026-12-29T02:30:45.762339+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "97088f7501b3adb29053a3e1356d8544f96305f8d394cf8187c79db5f4854211",
+      "dates": [
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03"
+      ],
+      "normalized_sha256": "0f0ec1d93c13cb15ce3f3f1e7bf9fb725c130b938dea5025b0427a5b5eb56b4d"
+    },
+    {
+      "key": "qq600628",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600628,day,2024-11-27,2024-11-29,10,",
+      "utc": "2026-12-29T02:30:48.575597+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "4e24843f47f0cbeab6f6a4b048cfa0e51cb697837cd5fa9577f6d630bc8d81e6",
+      "dates": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ],
+      "normalized_sha256": "4a7ee66b678bbce3c340b2cafb00054ab5279c2171f7ed7548c518b644e6fc10"
+    },
+    {
+      "key": "sohu600628",
+      "url": "https://q.stock.sohu.com/hisHq?code=cn_600628&start=20241127&end=20241129&stat=0&order=D&period=d&rt=json",
+      "utc": "2026-12-29T02:30:52.517128+00:00",
+      "http": 200,
+      "final": "https://q.stock.sohu.com/hisHq",
+      "sha256": "76c89ec25a739fe4f43c5ca1f1b59c9f69830e5431a2182f397a4c31c5b22d30",
+      "dates": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ],
+      "normalized_sha256": "4a7ee66b678bbce3c340b2cafb00054ab5279c2171f7ed7548c518b644e6fc10"
+    },
+    {
+      "key": "qq2600628",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600628,day,2024-11-27,2024-11-29,10,",
+      "utc": "2026-12-29T02:30:56.096754+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "f1e58ea63479c05892b6d202b33e5776d71c223587eef02775096eda1cc75084",
+      "dates": [
+        "2024-11-27",
+        "2024-11-28",
+        "2024-11-29"
+      ],
+      "normalized_sha256": "4a7ee66b678bbce3c340b2cafb00054ab5279c2171f7ed7548c518b644e6fc10"
+    },
+    {
+      "key": "qq603777",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603777,day,2024-12-24,2024-12-26,10,",
+      "utc": "2026-12-29T02:30:59.529911+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "e7d2cd4d6e2c8d3e9cc39173c1f1a40bf0e51c5a33596e2caf078d3918b6a6c2",
+      "dates": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ],
+      "normalized_sha256": "e92898b290b6dd4ef856f8bfdc9052be7e9918ce07e8ee9e22db3441608c3203"
+    },
+    {
+      "key": "sohu603777",
+      "url": "https://q.stock.sohu.com/hisHq?code=cn_603777&start=20241224&end=20241226&stat=0&order=D&period=d&rt=json",
+      "utc": "2026-12-29T02:31:03.337528+00:00",
+      "http": 200,
+      "final": "https://q.stock.sohu.com/hisHq",
+      "sha256": "86e7259c523ec3215156a5e442283c4de80127a7b71f9e54a721534eab1d9b97",
+      "dates": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ],
+      "normalized_sha256": "e92898b290b6dd4ef856f8bfdc9052be7e9918ce07e8ee9e22db3441608c3203"
+    },
+    {
+      "key": "qq2603777",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603777,day,2024-12-24,2024-12-26,10,",
+      "utc": "2026-12-29T02:31:07.774915+00:00",
+      "http": 200,
+      "final": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "sha256": "0eff9aca97c6b8b66c4f6c3181e75290d53cfe46f8aa973ecbf6e57a7decdba1",
+      "dates": [
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-26"
+      ],
+      "normalized_sha256": "e92898b290b6dd4ef856f8bfdc9052be7e9918ce07e8ee9e22db3441608c3203"
+    }
+  ],
+  "checks": {
+    "600327": {
+      "qq2": [
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "sohu": [
+        "agree",
+        "agree",
+        "agree"
+      ]
+    },
+    "600628": {
+      "qq2": [
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "sohu": [
+        "agree",
+        "agree",
+        "agree"
+      ]
+    },
+    "603777": {
+      "qq2": [
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "sohu": [
+        "agree",
+        "agree",
+        "agree"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"prior_attempts":49,"prior_survivors":0,"candidates":[],"nonbaseline_count":0,"research_only":true,"alpha_found":false,"status":"NO_LIVE_ALPHA_FOUND","diagnostics":[{"id":"CN10_STATUS","retrospective":"6/6","execution":"blocked 0/6","performance":null,"tests":["9/10 reused allocation failure","10/10 after repair"]}]}

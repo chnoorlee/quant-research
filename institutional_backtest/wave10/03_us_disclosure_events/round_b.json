@@ -1,0 +1,21 @@
+{
+  "prior": {
+    "events": 84,
+    "same_name_overlaps": 0,
+    "unmatched": 0,
+    "dates": 81,
+    "controls": 379,
+    "subsequent_peer_signals": 82,
+    "overlap_pairs": 37,
+    "components": 49,
+    "identical_inputs": 7,
+    "duplicates": 0,
+    "same_matching": true
+  },
+  "missing": {
+    "JPM": "coverage",
+    "BAC": "coverage"
+  },
+  "status": "blocked",
+  "alpha_found": false
+}

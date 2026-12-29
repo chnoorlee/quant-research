@@ -1,0 +1,34 @@
+{
+  "base": "70118e2bcc120ca8e57282983d8b7072d43774f4",
+  "preregistration": "3284f728ba3ac4a476690daf41ecf9cbcee83655",
+  "recorded_utc": "2026-12-29T02:39:07.716302+00:00",
+  "runtime": "3.12.16",
+  "commands": [
+    "python3 -B director.py > audit.json",
+    "python3 -B director.py --markdown > DAILY.md",
+    "python3 -B -m unittest -v",
+    "python3 -B -m unittest discover -s ../../next_wave/integration",
+    "python -B run_checks.py",
+    "python -B confirm.py --verify"
+  ],
+  "tests": "Original 73 passed. Wave 9 67 + 13 passed, 1 skipped (01 local panel). Wave 10 66 + 7 passed. Offline replays passed. See REPORT.md.",
+  "sources": "Wave 9 snapshot and nine reviewed handoffs. Peer evidence and local cache replay limits in REPORT.md. No new raw redistribution.",
+  "sha256": {
+    "DAILY.md": "1d2ca65c1a64a59935deeda1e467501ee17e281b49ec56006aff464981e4650d",
+    "README.md": "4df70a959df157e7b4d50502cf123ec3f50401ea1fd8e3eadee624ee3cac2f23",
+    "REPORT.md": "1cdc0d6cabc752f3ecdf0b771912db81e6baadb4b7617f5c1af310e04e58dffc",
+    "REVIEW.md": "1e26801a887995dec3214853c6a1d0df833975b0bf0f78d8b47a156bc0632a67",
+    "audit.json": "ff3834d11bd7fa8ba55d512f071919a71b6ec0ea6b0a9da515d4248afcb61520",
+    "candidate_ledger.json": "77b0b7afa64aa5d8e4f6ee2fe98e06dc167000a2a03492803460f2ea1712b0b8",
+    "confirm.py": "c5a2dacd4b16d32a174521bb3d58c318d2f6b8b315b4443f856281bec08f009d",
+    "director.py": "788ecbb5c921ff763604e2f3e6ed86398195dae6ba95a4fcca7ba166f18c8c97",
+    "forward.py": "7baa623d93e4c34a8fa0a4a3234d998153f3390ba97ddebc2c76f3bbc0e29519",
+    "global_ledger.json": "16ede5983a01182f637f45c81cdafac614b4b4552a3ad856d9c7073df0d7e020",
+    "handoff_pins.json": "c68597b165c4158e288154387353a537c0fd56cff0b56ea5b52f7ee5429be1d1",
+    "peers.json": "5bfa18eeed0537cbb9186d6ec25ea77ede7d7e311b174055a3e1f13d8b4c082a",
+    "preregistration.json": "aa9ebb7620afd2877fc9817644df36a7e4570f0c9308d9c070c2e52a537a8403",
+    "run_checks.py": "bf0e932a36a0a6a562e65d629a79e2dd81fe7dad1ec0e5556863790579954a88",
+    "test_director.py": "feb20e561f20e3b643b49bac7f51e45f887d9b56f7b76a96308e68db43c056a6"
+  },
+  "alpha_found": false
+}

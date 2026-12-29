@@ -1,0 +1,938 @@
+{
+  "as_of_utc": "2026-12-29",
+  "scope": "Wave 9 baseline only",
+  "historical_trials": 49,
+  "historical_survivors": 0,
+  "verified_prospective_days": 0,
+  "wave10_status": "RESEARCH_ONLY_SEE_GLOBAL_LEDGER",
+  "capital": 0,
+  "alpha_found": false,
+  "rows": [
+    {
+      "market": "US",
+      "role": "01_us_sec_fundamentals",
+      "id": "w9_sec_cash_conversion_annual_v1",
+      "prior": "rejected",
+      "evidence": "2013\u201325 annual entries, 10 fixed survivors, no delisting replay",
+      "adjusted_p": null,
+      "state": "CLOSED",
+      "path": [
+        "ARCHIVED",
+        "CLOSED"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "UNKNOWN",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "coverage_threshold",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": []
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "UNKNOWN",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct",
+            "adjusted_p"
+          ],
+          "failed": []
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "US",
+      "role": "02_us_ownership",
+      "id": "W9_02_form4_retention_v1",
+      "prior": "insufficient",
+      "evidence": "Filing dates only, overlapping intervals, no inference",
+      "adjusted_p": null,
+      "state": "PAUSE_DATA",
+      "path": [
+        "REGISTERED",
+        "PAUSE_DATA"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "UNKNOWN",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "coverage_threshold",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": []
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "UNKNOWN",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct",
+            "adjusted_p"
+          ],
+          "failed": []
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "US",
+      "role": "03_us_disclosure_events",
+      "id": "W9_03_SEC202_attention_v1",
+      "prior": "rejected",
+      "evidence": "7 covered issuers, 2023\u201325, historical veto only",
+      "adjusted_p": [
+        0.5518219405220998,
+        1
+      ],
+      "state": "CLOSED",
+      "path": [
+        "ARCHIVED",
+        "CLOSED"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "UNKNOWN",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "coverage_threshold",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": []
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "FAIL",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct"
+          ],
+          "failed": [
+            "adjusted_p"
+          ]
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "US",
+      "role": "04_us_finra_flow",
+      "id": "w9_04_cnms_intermediation_v1",
+      "prior": "rejected",
+      "evidence": "18 ET cutoff after close violates close gate. Last-Modified cannot prove vintage.",
+      "adjusted_p": null,
+      "state": "CLOSED",
+      "path": [
+        "ARCHIVED",
+        "CLOSED"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "FAIL",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "coverage_threshold",
+            "independent_vendor"
+          ],
+          "failed": [
+            "known_at_close"
+          ]
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "UNKNOWN",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct",
+            "adjusted_p"
+          ],
+          "failed": []
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "US",
+      "role": "05_us_eia_events",
+      "id": "w9_05_wpsr_draw_v1",
+      "prior": "exploratory",
+      "evidence": "Unverified first prints. Descriptive only.",
+      "adjusted_p": [
+        0.35664335664335667,
+        1
+      ],
+      "state": "PAUSE_DATA",
+      "path": [
+        "REGISTERED",
+        "PAUSE_DATA"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "UNKNOWN",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "coverage_threshold",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": []
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "FAIL",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct"
+          ],
+          "failed": [
+            "adjusted_p"
+          ]
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "US",
+      "role": "06_us_pit_quality",
+      "id": "06_us_pit_quality_v1",
+      "prior": "diagnostic",
+      "evidence": "No PIT membership or independent replay",
+      "adjusted_p": null,
+      "state": "DIAGNOSTIC_ONLY",
+      "path": [
+        "ARCHIVED",
+        "DIAGNOSTIC_ONLY"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "UNKNOWN",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "coverage_threshold",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": []
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "UNKNOWN",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct",
+            "adjusted_p"
+          ],
+          "failed": []
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "CN",
+      "role": "07_cn_market_adapter",
+      "id": "CN07_EXEC_V1",
+      "prior": "diagnostic",
+      "evidence": "Three sessions. Missing status and corporate actions.",
+      "adjusted_p": null,
+      "state": "DIAGNOSTIC_ONLY",
+      "path": [
+        "ARCHIVED",
+        "DIAGNOSTIC_ONLY"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "UNKNOWN",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "coverage_threshold",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": []
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "UNKNOWN",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct",
+            "adjusted_p"
+          ],
+          "failed": []
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "t_plus_one",
+            "dynamic_limits",
+            "halts",
+            "auction",
+            "dated_fees",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "CN",
+      "role": "08_cn_disclosure",
+      "id": "cn08_cash_backed_growth_v1",
+      "prior": "blocked",
+      "evidence": "Two issuers, FY2023/24. Date-only disclosure, no PIT vintage.",
+      "adjusted_p": null,
+      "state": "VETO_DATA",
+      "path": [
+        "REGISTERED",
+        "VETO_DATA"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "FAIL",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": [
+            "coverage_threshold"
+          ]
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "UNKNOWN",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct",
+            "adjusted_p"
+          ],
+          "failed": []
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "t_plus_one",
+            "dynamic_limits",
+            "halts",
+            "auction",
+            "dated_fees",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    },
+    {
+      "market": "CN",
+      "role": "09_cn_market_mechanism",
+      "id": "CN09_SSE_CAPPED_CLOSE_V1",
+      "prior": "blocked",
+      "evidence": "Convenience sample, no verified auctions, delisting or benchmark paths. 18:00 cutoff cannot certify close.",
+      "adjusted_p": null,
+      "state": "VETO_DATA",
+      "path": [
+        "REGISTERED",
+        "VETO_DATA"
+      ],
+      "matrix": {
+        "DATA": {
+          "score": "FAIL",
+          "missing": [
+            "rights",
+            "raw_hashes",
+            "pit_or_frozen_list",
+            "delistings_or_not_applicable",
+            "corporate_actions",
+            "known_at_close",
+            "independent_vendor"
+          ],
+          "failed": [
+            "coverage_threshold"
+          ]
+        },
+        "DESIGN": {
+          "score": "FAIL",
+          "missing": [
+            "preregistered",
+            "purge_embargo",
+            "cluster_dependence"
+          ],
+          "failed": [
+            "independent_sample"
+          ]
+        },
+        "INFERENCE": {
+          "score": "UNKNOWN",
+          "missing": [
+            "positive_factor_alpha",
+            "bh_within",
+            "bonferroni_global",
+            "all_splits",
+            "pbo",
+            "oos_loss_probability",
+            "net_sharpe",
+            "stress25_sharpe",
+            "drawdown_pct",
+            "adjusted_p"
+          ],
+          "failed": []
+        },
+        "EXECUTION": {
+          "score": "UNKNOWN",
+          "missing": [
+            "next_open",
+            "calendar",
+            "fees_slippage_impact",
+            "borrow_or_long_only",
+            "turnover_liquidity",
+            "stress_0_10_25_50",
+            "t_plus_one",
+            "dynamic_limits",
+            "halts",
+            "auction",
+            "dated_fees",
+            "daily_corr",
+            "equity_gap_pct",
+            "rejects"
+          ],
+          "failed": []
+        },
+        "RISK": {
+          "score": "UNKNOWN",
+          "missing": [
+            "portfolio_limits",
+            "exposures",
+            "capacity_above_plan",
+            "drawdown_controls"
+          ],
+          "failed": []
+        },
+        "FORWARD": {
+          "score": "FAIL",
+          "missing": [
+            "frozen_parameters_universe",
+            "immutable_daily_log",
+            "unchanged_contract",
+            "forward_return",
+            "forward_sharpe",
+            "forward_stress25",
+            "forward_drawdown_pct",
+            "session_chain"
+          ],
+          "failed": [
+            "new_sessions",
+            "days"
+          ]
+        }
+      },
+      "alpha_found": false,
+      "capital": 0
+    }
+  ]
+}

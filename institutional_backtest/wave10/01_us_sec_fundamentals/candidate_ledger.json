@@ -1,0 +1,10 @@
+{
+  "prior_trials":49,
+  "new_candidates":0,
+  "historical_survivors":0,
+  "prospective_days":0,
+  "research_only":true,
+  "alpha_found":false,
+  "candidates":[],
+  "replications":[{"replication_of":"w9_sec_cash_conversion_annual_v1","original_status":"rejected","status":"data_blocked","returns":null,"reason":"2014 coverage below 80%; all cohorts lack complete original chain, listing links and exit returns","evidence":["round_b.json","audit.json"]}]
+}
